@@ -61,8 +61,9 @@ function checkGerman(where, text, names) {
 function germanFields(ex) {
   const out = [];
   switch (ex.type) {
+    // Неверные варианты (choice, dialog) не проверяем: там нарочно бывают несуществующие формы (Eis, Apfels).
     case 'choice':
-      out.push(...ex.options);
+      out.push(ex.options[ex.answer]);
       if (ex.audio) out.push(ex.prompt);
       break;
     case 'pairs':
@@ -91,7 +92,7 @@ function germanFields(ex) {
       out.push(...ex.lines);
       break;
     case 'dialog':
-      for (const t of ex.turns) out.push(t.bot, ...t.replies.map((r) => r.de));
+      for (const t of ex.turns) out.push(t.bot, ...t.replies.filter((r) => r.ok).map((r) => r.de));
       break;
   }
   return out;

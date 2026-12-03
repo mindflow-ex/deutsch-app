@@ -1,0 +1,2819 @@
+{
+ "id": "ch03",
+ "number": 3,
+ "title": "Essen und Trinken",
+ "titleRu": "Еда и напитки",
+ "textbook": "Schritte International Neu A1.1, Lektion 3, стр. 34–45",
+ "names": [
+  "Anna",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Lili",
+  "Lara",
+  "Jonas",
+  "Julia",
+  "Mia",
+  "Leon",
+  "Kim",
+  "Berlin",
+  "Hamburg",
+  "Wien",
+  "Kasan",
+  "Margherita",
+  "Mozzarella",
+  "Cola",
+  "Steak",
+  "Pelmeni",
+  "Borschtsch",
+  "Kefir",
+  "Blini"
+ ],
+ "words": [
+  {
+   "id": "apfel",
+   "de": "Apfel",
+   "ru": "яблоко",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Äpfel"
+  },
+  {
+   "id": "banane",
+   "de": "Banane",
+   "ru": "банан",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Bananen"
+  },
+  {
+   "id": "orange",
+   "de": "Orange",
+   "ru": "апельсин",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Orangen"
+  },
+  {
+   "id": "ei",
+   "de": "Ei",
+   "ru": "яйцо",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Eier"
+  },
+  {
+   "id": "tomate",
+   "de": "Tomate",
+   "ru": "помидор",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Tomaten"
+  },
+  {
+   "id": "kiwi",
+   "de": "Kiwi",
+   "ru": "киви",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Kiwis"
+  },
+  {
+   "id": "birne",
+   "de": "Birne",
+   "ru": "груша",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Birnen"
+  },
+  {
+   "id": "kuchen",
+   "de": "Kuchen",
+   "ru": "пирог, торт",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Kuchen"
+  },
+  {
+   "id": "kaffee",
+   "de": "Kaffee",
+   "ru": "кофе",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Kaffees"
+  },
+  {
+   "id": "saft",
+   "de": "Saft",
+   "ru": "сок",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Säfte"
+  },
+  {
+   "id": "broetchen",
+   "de": "Brötchen",
+   "ru": "булочка",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Brötchen"
+  },
+  {
+   "id": "wuerstchen",
+   "de": "Würstchen",
+   "ru": "сосиска",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Würstchen"
+  },
+  {
+   "id": "schokolade",
+   "de": "Schokolade",
+   "ru": "шоколад",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Schokoladen"
+  },
+  {
+   "id": "kartoffel",
+   "de": "Kartoffel",
+   "ru": "картофелина",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Kartoffeln"
+  },
+  {
+   "id": "zwiebel",
+   "de": "Zwiebel",
+   "ru": "луковица",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Zwiebeln"
+  },
+  {
+   "id": "joghurt",
+   "de": "Joghurt",
+   "ru": "йогурт",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Joghurts"
+  },
+  {
+   "id": "fisch",
+   "de": "Fisch",
+   "ru": "рыба",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Fische"
+  },
+  {
+   "id": "brot",
+   "de": "Brot",
+   "ru": "хлеб",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Brote"
+  },
+  {
+   "id": "pfannkuchen",
+   "de": "Pfannkuchen",
+   "ru": "блин",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Pfannkuchen"
+  },
+  {
+   "id": "fleisch",
+   "de": "Fleisch",
+   "ru": "мясо",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "bier",
+   "de": "Bier",
+   "ru": "пиво",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Biere"
+  },
+  {
+   "id": "kaese",
+   "de": "Käse",
+   "ru": "сыр",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "salz",
+   "de": "Salz",
+   "ru": "соль",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "tee",
+   "de": "Tee",
+   "ru": "чай",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Tees"
+  },
+  {
+   "id": "obst",
+   "de": "Obst",
+   "ru": "фрукты",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "wein",
+   "de": "Wein",
+   "ru": "вино",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Weine"
+  },
+  {
+   "id": "wasser",
+   "de": "Wasser",
+   "ru": "вода",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "mineralwasser",
+   "de": "Mineralwasser",
+   "ru": "минеральная вода",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "reis",
+   "de": "Reis",
+   "ru": "рис",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "zucker",
+   "de": "Zucker",
+   "ru": "сахар",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "gemuese",
+   "de": "Gemüse",
+   "ru": "овощи",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "mehl",
+   "de": "Mehl",
+   "ru": "мука",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "milch",
+   "de": "Milch",
+   "ru": "молоко",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "butter",
+   "de": "Butter",
+   "ru": "сливочное масло",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "oel",
+   "de": "Öl",
+   "ru": "растительное масло",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Öle"
+  },
+  {
+   "id": "salat",
+   "de": "Salat",
+   "ru": "салат",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Salate"
+  },
+  {
+   "id": "suppe",
+   "de": "Suppe",
+   "ru": "суп",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Suppen"
+  },
+  {
+   "id": "pizza",
+   "de": "Pizza",
+   "ru": "пицца",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Pizzas"
+  },
+  {
+   "id": "haehnchen",
+   "de": "Hähnchen",
+   "ru": "курица (блюдо)",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Hähnchen"
+  },
+  {
+   "id": "euro",
+   "de": "Euro",
+   "ru": "евро",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Euro"
+  },
+  {
+   "id": "cent",
+   "de": "Cent",
+   "ru": "цент",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Cent"
+  },
+  {
+   "id": "kilo",
+   "de": "Kilo",
+   "ru": "килограмм",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Kilo"
+  },
+  {
+   "id": "gramm",
+   "de": "Gramm",
+   "ru": "грамм",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Gramm"
+  },
+  {
+   "id": "liter",
+   "de": "Liter",
+   "ru": "литр",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Liter"
+  },
+  {
+   "id": "flasche",
+   "de": "Flasche",
+   "ru": "бутылка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Flaschen"
+  },
+  {
+   "id": "packung",
+   "de": "Packung",
+   "ru": "пачка, упаковка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Packungen"
+  },
+  {
+   "id": "dose",
+   "de": "Dose",
+   "ru": "банка (жестяная)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Dosen"
+  },
+  {
+   "id": "glas",
+   "de": "Glas",
+   "ru": "стакан; банка (стеклянная)",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Gläser"
+  },
+  {
+   "id": "preis",
+   "de": "Preis",
+   "ru": "цена",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Preise"
+  },
+  {
+   "id": "einkaufszettel",
+   "de": "Einkaufszettel",
+   "ru": "список покупок",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Einkaufszettel"
+  },
+  {
+   "id": "lieblingsessen",
+   "de": "Lieblingsessen",
+   "ru": "любимое блюдо",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "essen-n",
+   "de": "Essen",
+   "ru": "еда",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "restaurant",
+   "de": "Restaurant",
+   "ru": "ресторан",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Restaurants"
+  },
+  {
+   "id": "rezept",
+   "de": "Rezept",
+   "ru": "рецепт",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Rezepte"
+  },
+  {
+   "id": "portion",
+   "de": "Portion",
+   "ru": "порция",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Portionen"
+  },
+  {
+   "id": "supermarkt",
+   "de": "Supermarkt",
+   "ru": "супермаркет",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Supermärkte"
+  },
+  {
+   "id": "hunger",
+   "de": "Hunger",
+   "ru": "голод",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "durst",
+   "de": "Durst",
+   "ru": "жажда",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "kein",
+   "de": "kein",
+   "ru": "никакой, не (отрицание существительного)",
+   "pos": "func",
+   "forms": [
+    "keine"
+   ]
+  },
+  {
+   "id": "kein-problem",
+   "de": "Kein Problem!",
+   "ru": "Без проблем! Ничего страшного!",
+   "pos": "phrase"
+  },
+  {
+   "id": "dann",
+   "de": "dann",
+   "ru": "тогда, потом",
+   "pos": "func"
+  },
+  {
+   "id": "heute",
+   "de": "heute",
+   "ru": "сегодня",
+   "pos": "func"
+  },
+  {
+   "id": "machen",
+   "de": "machen",
+   "ru": "делать",
+   "pos": "verb",
+   "forms": [
+    "mache",
+    "machst",
+    "macht",
+    "machen"
+   ]
+  },
+  {
+   "id": "doch",
+   "de": "doch",
+   "ru": "же; да нет же",
+   "pos": "func"
+  },
+  {
+   "id": "natuerlich",
+   "de": "natürlich",
+   "ru": "конечно",
+   "pos": "func"
+  },
+  {
+   "id": "sonst-noch-etwas",
+   "de": "Sonst noch etwas?",
+   "ru": "Что-нибудь ещё?",
+   "pos": "phrase"
+  },
+  {
+   "id": "tut-mir-leid",
+   "de": "Tut mir leid.",
+   "ru": "Мне жаль. Извините.",
+   "pos": "phrase"
+  },
+  {
+   "id": "hier-bitte",
+   "de": "Hier, bitte.",
+   "ru": "Вот, пожалуйста.",
+   "pos": "phrase"
+  },
+  {
+   "id": "etwas",
+   "de": "etwas",
+   "ru": "что-то, немного",
+   "pos": "func"
+  },
+  {
+   "id": "gern",
+   "de": "gern",
+   "ru": "охотно (люблю делать)",
+   "pos": "func"
+  },
+  {
+   "id": "viel",
+   "de": "viel",
+   "ru": "много",
+   "pos": "func",
+   "forms": [
+    "viele"
+   ]
+  },
+  {
+   "id": "wie-viel",
+   "de": "Wie viel …?",
+   "ru": "Сколько …?",
+   "pos": "phrase"
+  },
+  {
+   "id": "lecker",
+   "de": "lecker",
+   "ru": "вкусно",
+   "pos": "adj"
+  },
+  {
+   "id": "teuer",
+   "de": "teuer",
+   "ru": "дорого, дорогой",
+   "pos": "adj"
+  },
+  {
+   "id": "billig",
+   "de": "billig",
+   "ru": "дёшево, дешёвый",
+   "pos": "adj"
+  },
+  {
+   "id": "zu-hause",
+   "de": "zu Hause",
+   "ru": "дома",
+   "pos": "phrase"
+  },
+  {
+   "id": "fuer",
+   "de": "für",
+   "ru": "для, за",
+   "pos": "func"
+  },
+  {
+   "id": "mit",
+   "de": "mit",
+   "ru": "с",
+   "pos": "func"
+  },
+  {
+   "id": "zum-beispiel",
+   "de": "zum Beispiel",
+   "ru": "например",
+   "pos": "phrase"
+  },
+  {
+   "id": "brauchen",
+   "de": "brauchen",
+   "ru": "нуждаться, нужно",
+   "pos": "verb",
+   "forms": [
+    "brauche",
+    "brauchst",
+    "braucht",
+    "brauchen"
+   ]
+  },
+  {
+   "id": "kaufen",
+   "de": "kaufen",
+   "ru": "покупать",
+   "pos": "verb",
+   "forms": [
+    "kaufe",
+    "kaufst",
+    "kauft",
+    "kaufen"
+   ]
+  },
+  {
+   "id": "essen",
+   "de": "essen",
+   "ru": "есть, кушать",
+   "pos": "verb",
+   "forms": [
+    "esse",
+    "isst",
+    "essen",
+    "esst"
+   ]
+  },
+  {
+   "id": "trinken",
+   "de": "trinken",
+   "ru": "пить",
+   "pos": "verb",
+   "forms": [
+    "trinke",
+    "trinkst",
+    "trinkt",
+    "trinken"
+   ]
+  },
+  {
+   "id": "kosten",
+   "de": "kosten",
+   "ru": "стоить",
+   "pos": "verb",
+   "forms": [
+    "kostet",
+    "kosten"
+   ]
+  },
+  {
+   "id": "schmecken",
+   "de": "schmecken",
+   "ru": "быть на вкус, нравиться (о еде)",
+   "pos": "verb",
+   "forms": [
+    "schmeckt",
+    "schmecken"
+   ]
+  },
+  {
+   "id": "kochen",
+   "de": "kochen",
+   "ru": "готовить, варить",
+   "pos": "verb",
+   "forms": [
+    "koche",
+    "kochst",
+    "kocht",
+    "kochen"
+   ]
+  },
+  {
+   "id": "heissen-das",
+   "de": "Wie heißt das auf Deutsch?",
+   "ru": "Как это по-немецки?",
+   "pos": "phrase"
+  },
+  {
+   "id": "dreissig",
+   "de": "dreißig",
+   "ru": "30",
+   "pos": "num"
+  },
+  {
+   "id": "vierzig",
+   "de": "vierzig",
+   "ru": "40",
+   "pos": "num"
+  },
+  {
+   "id": "fuenfzig",
+   "de": "fünfzig",
+   "ru": "50",
+   "pos": "num"
+  },
+  {
+   "id": "sechzig",
+   "de": "sechzig",
+   "ru": "60",
+   "pos": "num"
+  },
+  {
+   "id": "siebzig",
+   "de": "siebzig",
+   "ru": "70",
+   "pos": "num"
+  },
+  {
+   "id": "achtzig",
+   "de": "achtzig",
+   "ru": "80",
+   "pos": "num"
+  },
+  {
+   "id": "neunzig",
+   "de": "neunzig",
+   "ru": "90",
+   "pos": "num"
+  },
+  {
+   "id": "hundert",
+   "de": "hundert",
+   "ru": "100",
+   "pos": "num"
+  },
+  {
+   "id": "zahl-21",
+   "de": "einundzwanzig",
+   "ru": "21 (единицы + und + десятки)",
+   "pos": "num",
+   "forms": [
+    "zweiundzwanzig",
+    "fünfundzwanzig",
+    "neunundzwanzig",
+    "fünfunddreißig",
+    "dreiundvierzig",
+    "neunundvierzig",
+    "fünfundfünfzig",
+    "neunundfünfzig",
+    "neunundsechzig",
+    "fünfundachtzig",
+    "neunundneunzig",
+    "achtundneunzig",
+    "neunundachtzig",
+    "neunundsiebzig",
+    "neunundneunzig"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "ein-kein",
+   "title": "ein / eine и kein / keine",
+   "text": [
+    "ein / eine — неопределённый артикль: «какой-то, один». Мужской и средний род: ein Apfel, ein Ei. Женский: eine Banane.",
+    "Отрицание существительного — kein / keine (а не nicht): Das ist kein Apfel. Das ist keine Tomate.",
+    "kein строится как ein, только с k: ein → kein, eine → keine.",
+    "Во множественном числе ein нет, а отрицание keine: Das sind keine Kiwis."
+   ],
+   "table": {
+    "head": [
+     "",
+     "der",
+     "das",
+     "die",
+     "мн. ч."
+    ],
+    "rows": [
+     [
+      "есть",
+      "ein Apfel",
+      "ein Ei",
+      "eine Banane",
+      "Äpfel"
+     ],
+     [
+      "нет",
+      "kein Apfel",
+      "kein Ei",
+      "keine Banane",
+      "keine Äpfel"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Was ist das? – Das ist ein Ei.",
+     "ru": "Что это? – Это яйцо."
+    },
+    {
+     "de": "Das ist doch kein Ei! Das ist Schokolade.",
+     "ru": "Это же не яйцо! Это шоколад."
+    },
+    {
+     "de": "Das ist keine Orange, das ist eine Tomate.",
+     "ru": "Это не апельсин, это помидор."
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "title": "Множественное число",
+   "text": [
+    "Учите каждое слово сразу с формой мн. числа: der Apfel, die Äpfel.",
+    "Частые модели: -n/-en (Banane → Bananen), -e (Brot → Brote), -er (Ei → Eier), -s (Kiwi → Kiwis), без изменения (Kuchen → Kuchen), часто с умлаутом (Apfel → Äpfel, Saft → Säfte).",
+    "Артикль во мн. числе всегда die: die Äpfel, die Eier.",
+    "Многие продукты не считаются и мн. числа не имеют: Milch, Zucker, Reis, Obst."
+   ],
+   "table": {
+    "head": [
+     "модель",
+     "ед. ч.",
+     "мн. ч."
+    ],
+    "rows": [
+     [
+      "-n / -en",
+      "die Tomate",
+      "die Tomaten"
+     ],
+     [
+      "-e / ¨-e",
+      "der Fisch / der Saft",
+      "die Fische / die Säfte"
+     ],
+     [
+      "-er",
+      "das Ei",
+      "die Eier"
+     ],
+     [
+      "-s",
+      "die Kiwi",
+      "die Kiwis"
+     ],
+     [
+      "- / ¨",
+      "der Kuchen / der Apfel",
+      "die Kuchen / die Äpfel"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wir brauchen zehn Eier.",
+     "ru": "Нам нужно десять яиц."
+    },
+    {
+     "de": "Die Äpfel sind lecker.",
+     "ru": "Яблоки вкусные."
+    },
+    {
+     "de": "Ich kaufe drei Bananen und zwei Kiwis.",
+     "ru": "Я покупаю три банана и два киви."
+    }
+   ]
+  },
+  {
+   "id": "ja-nein",
+   "title": "Вопрос «да/нет»",
+   "text": [
+    "Если в вопросе нет вопросительного слова, глагол ставим на первое место: Haben wir Zucker?",
+    "Порядок: глагол → подлежащее → остальное. Интонация в конце идёт вверх.",
+    "Ответ: Ja. / Nein. Короткие ответы вполне вежливы: Ja, natürlich. / Nein, tut mir leid.",
+    "Сравните: Wo wohnst du? (W-вопрос, глагол второй) — Wohnst du in Berlin? (глагол первый)."
+   ],
+   "table": {
+    "head": [
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "Haben",
+      "wir",
+      "Zucker?"
+     ],
+     [
+      "Brauchst",
+      "du",
+      "Käse?"
+     ],
+     [
+      "Trinken",
+      "Sie",
+      "Kaffee?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Haben Sie Eier? – Ja, natürlich.",
+     "ru": "У Вас есть яйца? – Да, конечно."
+    },
+    {
+     "de": "Brauchst du Milch? – Nein.",
+     "ru": "Тебе нужно молоко? – Нет."
+    },
+    {
+     "de": "Trinkst du gern Tee?",
+     "ru": "Ты любишь чай?"
+    }
+   ]
+  },
+  {
+   "id": "null-artikel",
+   "title": "Без артикля",
+   "text": [
+    "Когда говорим о веществе или о чём-то вообще (не о конкретной штуке), артикль не ставим: Haben wir Zucker? Ich trinke Kaffee.",
+    "Так же после чисел и мер: zwei Kilo Kartoffeln, eine Flasche Wasser, 100 Gramm Käse.",
+    "Во мн. числе «вообще» тоже без артикля: Wir brauchen Eier."
+   ],
+   "examples": [
+    {
+     "de": "Ich esse gern Fisch.",
+     "ru": "Я люблю рыбу."
+    },
+    {
+     "de": "Wir brauchen Mehl, Milch und Eier.",
+     "ru": "Нам нужны мука, молоко и яйца."
+    },
+    {
+     "de": "Eine Flasche Wasser, bitte.",
+     "ru": "Бутылку воды, пожалуйста."
+    }
+   ]
+  },
+  {
+   "id": "zahlen-100",
+   "title": "Числа до 100 и цены",
+   "text": [
+    "Десятки: zwanzig, dreißig (с ß!), vierzig, fünfzig, sechzig (без s), siebzig (без en), achtzig, neunzig, hundert.",
+    "Составные числа читаются задом наперёд и пишутся слитно: 25 = fünfundzwanzig («пять-и-двадцать»).",
+    "Цены: 2,90 € = zwei Euro neunzig. 0,99 € = neunundneunzig Cent.",
+    "Вопрос о цене: Was kostet der Käse? (одна вещь) / Was kosten die Eier? (мн. ч.). Или Wie viel kostet …?"
+   ],
+   "table": {
+    "head": [
+     "цифры",
+     "говорим"
+    ],
+    "rows": [
+     [
+      "21",
+      "einundzwanzig"
+     ],
+     [
+      "35",
+      "fünfunddreißig"
+     ],
+     [
+      "2,49 €",
+      "zwei Euro neunundvierzig"
+     ],
+     [
+      "0,80 €",
+      "achtzig Cent"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Was kostet ein Kilo Äpfel? – Zwei Euro neunundvierzig.",
+     "ru": "Сколько стоит кило яблок? – 2,49 €."
+    },
+    {
+     "de": "Die Eier kosten zwei Euro neunundneunzig.",
+     "ru": "Яйца стоят 2,99 €."
+    },
+    {
+     "de": "Das ist aber teuer!",
+     "ru": "Вот это дорого!"
+    }
+   ]
+  },
+  {
+   "id": "essen-gern",
+   "title": "essen, trinken и gern",
+   "text": [
+    "essen меняет e → i у du и er/sie: du isst, er isst (основа ess- + t, поэтому одна форма для du и er).",
+    "trinken правильный: ich trinke, du trinkst, er trinkt.",
+    "gern = «люблю делать»: Ich esse gern Pizza — я люблю пиццу. Не люблю: Ich esse nicht gern Fisch.",
+    "Любимое блюдо: Mein Lieblingsessen ist … Про вкус: Das schmeckt gut!"
+   ],
+   "table": {
+    "head": [
+     "",
+     "essen",
+     "trinken"
+    ],
+    "rows": [
+     [
+      "ich",
+      "esse",
+      "trinke"
+     ],
+     [
+      "du",
+      "isst",
+      "trinkst"
+     ],
+     [
+      "er/sie",
+      "isst",
+      "trinkt"
+     ],
+     [
+      "wir",
+      "essen",
+      "trinken"
+     ],
+     [
+      "ihr",
+      "esst",
+      "trinkt"
+     ],
+     [
+      "sie/Sie",
+      "essen",
+      "trinken"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Was isst du gern?",
+     "ru": "Что ты любишь есть?"
+    },
+    {
+     "de": "Ich trinke gern Tee, aber nicht gern Kaffee.",
+     "ru": "Я люблю чай, но не люблю кофе."
+    },
+    {
+     "de": "Mein Lieblingsessen ist Pelmeni.",
+     "ru": "Моё любимое блюдо — пельмени."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch03-l1",
+   "title": "Das ist doch kein Ei!",
+   "titleRu": "Это же не яйцо!",
+   "goal": "Спросить, как называется продукт, и поправить: ein / eine, kein / keine.",
+   "textbook": {
+    "part": "A",
+    "pages": "36",
+    "tracks": [
+     "1.56"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о еде и покупках",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "umlaut",
+   "rules": [
+    "ein-kein"
+   ],
+   "words": [
+    "apfel",
+    "banane",
+    "orange",
+    "ei",
+    "tomate",
+    "kiwi",
+    "birne",
+    "kuchen",
+    "broetchen",
+    "wuerstchen",
+    "schokolade",
+    "kein",
+    "doch",
+    "heissen-das"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "apfel",
+      "banane",
+      "ei",
+      "tomate",
+      "kuchen",
+      "broetchen",
+      "schokolade",
+      "birne"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Apfel",
+       "яблоко"
+      ],
+      [
+       "die Birne",
+       "груша"
+      ],
+      [
+       "das Ei",
+       "яйцо"
+      ],
+      [
+       "das Brötchen",
+       "булочка"
+      ],
+      [
+       "das Würstchen",
+       "сосиска"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Das ist ___ Banane.",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": 1,
+     "rule": "ein-kein"
+    },
+    {
+     "type": "choice",
+     "prompt": "Das ist ___ Apfel.",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": 0,
+     "rule": "ein-kein"
+    },
+    {
+     "type": "choice",
+     "prompt": "Это не помидор: Das ist ___ Tomate.",
+     "options": [
+      "nicht",
+      "kein",
+      "keine"
+     ],
+     "answer": 2,
+     "rule": "ein-kein",
+     "explain": "Существительное отрицаем через kein, а Tomate женского рода → keine."
+    },
+    {
+     "type": "fill",
+     "text": "Das ist doch ___ Ei! Das ist Schokolade.",
+     "hint": "kein / keine",
+     "answers": [
+      "kein"
+     ],
+     "rule": "ein-kein"
+    },
+    {
+     "type": "fill",
+     "text": "Das ist ___ Kiwi. (одна)",
+     "hint": "ein / eine",
+     "answers": [
+      "eine"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Как это по-немецки? – Это булочка.",
+     "answer": [
+      "Wie",
+      "heißt",
+      "das",
+      "auf Deutsch?",
+      "Das",
+      "ist",
+      "ein Brötchen."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Это не яблоко, это груша.",
+     "answer": [
+      "Das",
+      "ist",
+      "kein Apfel,",
+      "das",
+      "ist",
+      "eine Birne."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Nein, das ist keine Orange. Das ist eine Tomate.",
+     "question": "Что это на самом деле?",
+     "options": [
+      "апельсин",
+      "помидор",
+      "киви"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Wie heißt das auf Deutsch?",
+     "ru": "Как это по-немецки?"
+    },
+    {
+     "type": "translate",
+     "ru": "Это же не сосиска! Это банан.",
+     "accept": [
+      "Das ist doch kein Würstchen! Das ist eine Banane.",
+      "Das ist doch kein Würstchen. Das ist eine Banane."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Das ist doch kein Ei! Das ist Schokolade.",
+     "ru": "Это же не яйцо! Это шоколад."
+    },
+    {
+     "type": "minimal_pair",
+     "words": [
+      "Kuchen",
+      "Küchen"
+     ],
+     "answer": 0,
+     "ru": [
+      "пирог",
+      "кухни"
+     ],
+     "explain": "u — губы трубочкой, язык назад; ü — язык вперёд, как для «и»."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Угадай продукт",
+    "turns": [
+     {
+      "bot": "Was ist das? Ist das ein Apfel?",
+      "ru": "Что это? Это яблоко?",
+      "replies": [
+       {
+        "de": "Nein, das ist kein Apfel. Das ist eine Tomate.",
+        "ok": true
+       },
+       {
+        "de": "Nein, das ist nicht Apfel.",
+        "ok": false,
+        "feedback": "Существительное отрицаем через kein: kein Apfel."
+       }
+      ],
+      "keywords": [
+       [
+        "kein",
+        "keine",
+        "nein"
+       ]
+      ]
+     },
+     {
+      "bot": "Und das? Wie heißt das auf Deutsch?",
+      "ru": "А это? Как это по-немецки?",
+      "replies": [
+       {
+        "de": "Das ist eine Banane.",
+        "ok": true
+       },
+       {
+        "de": "Das ist ein Banane.",
+        "ok": false,
+        "feedback": "die Banane — женский род, нужно eine."
+       }
+      ],
+      "keywords": [
+       [
+        "banane",
+        "birne",
+        "orange",
+        "kiwi",
+        "ist"
+       ]
+      ]
+     },
+     {
+      "bot": "Super! Ist das ein Brötchen?",
+      "ru": "Супер! А это булочка?",
+      "replies": [
+       {
+        "de": "Ja, das ist ein Brötchen.",
+        "ok": true
+       },
+       {
+        "de": "Ja, das ist eine Brötchen.",
+        "ok": false,
+        "feedback": "das Brötchen — средний род: ein Brötchen."
+       }
+      ],
+      "keywords": [
+       [
+        "brötchen",
+        "ja"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03-l2",
+   "title": "Wir brauchen aber Eier.",
+   "titleRu": "Но нам нужны яйца",
+   "goal": "Назвать продукты во множественном числе и сказать, что нужно: brauchen.",
+   "textbook": {
+    "part": "B",
+    "pages": "37",
+    "tracks": [
+     "1.57"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о покупках",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "umlaut",
+   "rules": [
+    "plural"
+   ],
+   "words": [
+    "brauchen",
+    "kartoffel",
+    "zwiebel",
+    "joghurt",
+    "fisch",
+    "brot",
+    "pfannkuchen",
+    "viel",
+    "supermarkt",
+    "kaufen",
+    "machen"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "die Äpfel",
+       "яблоки"
+      ],
+      [
+       "die Eier",
+       "яйца"
+      ],
+      [
+       "die Brote",
+       "хлеба"
+      ],
+      [
+       "die Kartoffeln",
+       "картошка"
+      ],
+      [
+       "die Zwiebeln",
+       "лук"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: das Ei → die …",
+     "options": [
+      "Eis",
+      "Eier",
+      "Eien"
+     ],
+     "answer": 1,
+     "rule": "plural"
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: der Apfel → die …",
+     "options": [
+      "Apfels",
+      "Äpfel",
+      "Apfeln"
+     ],
+     "answer": 1,
+     "rule": "plural",
+     "explain": "Без окончания, но с умлаутом: Äpfel."
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: die Kiwi → die …",
+     "options": [
+      "Kiwis",
+      "Kiwien",
+      "Kiwi"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "text": "Wir brauchen zehn ___. (das Ei)",
+     "hint": "мн. ч.",
+     "answers": [
+      "Eier"
+     ],
+     "rule": "plural"
+    },
+    {
+     "type": "fill",
+     "text": "Ich kaufe drei ___. (die Banane)",
+     "hint": "мн. ч.",
+     "answers": [
+      "Bananen"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "___ du Kartoffeln? (brauchen)",
+     "hint": "du …",
+     "answers": [
+      "Brauchst"
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "kartoffel",
+      "zwiebel",
+      "joghurt",
+      "fisch",
+      "brot",
+      "pfannkuchen",
+      "supermarkt"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Но нам ведь нужны яйца.",
+     "answer": [
+      "Wir",
+      "brauchen",
+      "aber",
+      "Eier."
+     ],
+     "verbIndex": 1,
+     "explain": "aber здесь — «но ведь, всё-таки»."
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ich kaufe vier Kartoffeln, zwei Zwiebeln und Fisch.",
+     "question": "Сколько луковиц?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Wir brauchen Eier, Milch und Mehl.",
+     "ru": "Нам нужны яйца, молоко и мука."
+    },
+    {
+     "type": "translate",
+     "ru": "Я покупаю два хлеба и шесть булочек.",
+     "accept": [
+      "Ich kaufe zwei Brote und sechs Brötchen."
+     ]
+    },
+    {
+     "type": "dictation",
+     "text": "Die Äpfel sind lecker.",
+     "accept": [
+      "Die Aepfel sind lecker."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Wir kaufen viel Obst und Gemüse.",
+     "ru": "Мы покупаем много фруктов и овощей."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Печём блины",
+    "turns": [
+     {
+      "bot": "Wir machen Pfannkuchen! Was brauchen wir?",
+      "ru": "Мы делаем блины! Что нам нужно?",
+      "replies": [
+       {
+        "de": "Wir brauchen Eier, Milch und Mehl.",
+        "ok": true
+       },
+       {
+        "de": "Wir braucht Eier.",
+        "ok": false,
+        "feedback": "wir + -en: wir brauchen."
+       }
+      ],
+      "keywords": [
+       [
+        "eier",
+        "milch",
+        "mehl",
+        "brauchen"
+       ]
+      ]
+     },
+     {
+      "bot": "Wie viele Eier?",
+      "ru": "Сколько яиц?",
+      "replies": [
+       {
+        "de": "Drei Eier.",
+        "ok": true
+       },
+       {
+        "de": "Drei Ei.",
+        "ok": false,
+        "feedback": "После числа больше одного — мн. число: drei Eier."
+       }
+      ],
+      "keywords": [
+       [
+        "eier",
+        "zwei",
+        "drei",
+        "vier",
+        "fünf",
+        "sechs"
+       ]
+      ]
+     },
+     {
+      "bot": "Und Zucker?",
+      "ru": "А сахар?",
+      "replies": [
+       {
+        "de": "Ja, wir brauchen auch Zucker.",
+        "ok": true
+       },
+       {
+        "de": "Ja, wir brauchen Zuckers.",
+        "ok": false,
+        "feedback": "Zucker не считается, мн. числа нет: Zucker."
+       }
+      ],
+      "keywords": [
+       [
+        "zucker",
+        "ja",
+        "nein",
+        "auch"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03-l3",
+   "title": "Haben wir Zucker?",
+   "titleRu": "У нас есть сахар?",
+   "goal": "Задать вопрос «да/нет», спросить в магазине, составить список покупок.",
+   "textbook": {
+    "part": "C",
+    "pages": "38",
+    "tracks": [
+     "1.58",
+     "1.59"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии «В магазине»",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "ch-ich",
+   "rules": [
+    "ja-nein",
+    "null-artikel"
+   ],
+   "words": [
+    "fleisch",
+    "bier",
+    "kaese",
+    "salz",
+    "tee",
+    "obst",
+    "wein",
+    "mineralwasser",
+    "reis",
+    "zucker",
+    "gemuese",
+    "mehl",
+    "milch",
+    "butter",
+    "einkaufszettel",
+    "natuerlich",
+    "sonst-noch-etwas",
+    "tut-mir-leid",
+    "hier-bitte"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "fleisch",
+      "kaese",
+      "salz",
+      "tee",
+      "obst",
+      "wein",
+      "milch",
+      "butter",
+      "reis",
+      "gemuese"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "das Fleisch",
+       "мясо"
+      ],
+      [
+       "der Käse",
+       "сыр"
+      ],
+      [
+       "das Gemüse",
+       "овощи"
+      ],
+      [
+       "die Milch",
+       "молоко"
+      ],
+      [
+       "das Mehl",
+       "мука"
+      ],
+      [
+       "der Zucker",
+       "сахар"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как правильно спросить?",
+     "options": [
+      "Wir haben Zucker?",
+      "Haben wir Zucker?",
+      "Zucker wir haben?"
+     ],
+     "answer": 1,
+     "rule": "ja-nein",
+     "explain": "В вопросе да/нет глагол на первом месте."
+    },
+    {
+     "type": "choice",
+     "prompt": "Haben Sie Milch?",
+     "audio": true,
+     "options": [
+      "Ja, natürlich. Hier, bitte.",
+      "Ich heiße Milch.",
+      "Ja, ich bin Milch."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "ru": "Тебе нужен сыр?",
+     "answer": [
+      "Brauchst",
+      "du",
+      "Käse?"
+     ],
+     "verbIndex": 0,
+     "rule": "ja-nein"
+    },
+    {
+     "type": "order",
+     "ru": "Извините, у Вас есть яйца?",
+     "answer": [
+      "Entschuldigung,",
+      "haben",
+      "Sie",
+      "Eier?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "fill",
+     "text": "___ du Tee? – Nein, ich trinke Kaffee.",
+     "hint": "trinken",
+     "answers": [
+      "Trinkst"
+     ],
+     "rule": "ja-nein"
+    },
+    {
+     "type": "choice",
+     "prompt": "«Я пью кофе» — нужен ли артикль?",
+     "options": [
+      "Ich trinke Kaffee.",
+      "Ich trinke ein Kaffee.",
+      "Ich trinke der Kaffee."
+     ],
+     "answer": 0,
+     "rule": "null-artikel"
+    },
+    {
+     "type": "listen_choice",
+     "text": "Haben Sie Butter? – Nein, tut mir leid.",
+     "question": "Есть ли масло?",
+     "options": [
+      "да",
+      "нет",
+      "только молоко"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "reading",
+     "title": "Einkaufszettel",
+     "lines": [
+      "Einkaufszettel:",
+      "Milch – zwei Liter",
+      "Eier – zehn",
+      "Käse",
+      "Brot",
+      "Tomaten, Zwiebeln",
+      "Mineralwasser – sechs Flaschen",
+      "Kaffee? – Nein, wir haben Kaffee."
+     ],
+     "questions": [
+      {
+       "q": "Сколько бутылок воды?",
+       "options": [
+        "2",
+        "6",
+        "10"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Надо ли покупать кофе?",
+       "options": [
+        "да",
+        "нет",
+        "не сказано"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Entschuldigung, haben Sie Eier?",
+     "ru": "Извините, у Вас есть яйца?"
+    },
+    {
+     "type": "translate",
+     "ru": "У нас есть рис? – Нет.",
+     "accept": [
+      "Haben wir Reis? – Nein.",
+      "Haben wir Reis? Nein.",
+      "Haben wir Reis? - Nein."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ja, natürlich. Sonst noch etwas?",
+     "ru": "Да, конечно. Что-нибудь ещё?"
+    },
+    {
+     "type": "minimal_pair",
+     "words": [
+      "mich",
+      "misch"
+     ],
+     "answer": 0,
+     "ru": [
+      "меня",
+      "смешивай"
+     ],
+     "explain": "ich-Laut — мягкое «хь», язык не касается зубов. Не путайте с «ш»."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "В маленьком магазине",
+    "turns": [
+     {
+      "bot": "Guten Tag! Bitte?",
+      "ru": "Здравствуйте! Что Вам?",
+      "replies": [
+       {
+        "de": "Guten Tag! Haben Sie Eier?",
+        "ok": true
+       },
+       {
+        "de": "Guten Tag! Sie haben Eier?",
+        "ok": false,
+        "feedback": "В вопросе да/нет глагол первым: Haben Sie Eier?"
+       }
+      ],
+      "keywords": [
+       [
+        "haben",
+        "eier",
+        "milch",
+        "käse",
+        "brot"
+       ]
+      ]
+     },
+     {
+      "bot": "Eier? Ja, natürlich. Hier, bitte. Sonst noch etwas?",
+      "ru": "Яйца? Да, конечно. Вот, пожалуйста. Что-нибудь ещё?",
+      "replies": [
+       {
+        "de": "Und haben Sie auch Milch?",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe Milch.",
+        "ok": false,
+        "feedback": "Вас спрашивают, что ещё вам нужно. Спросите: Haben Sie auch Milch?"
+       }
+      ],
+      "keywords": [
+       [
+        "milch",
+        "haben",
+        "butter",
+        "käse",
+        "nein",
+        "danke"
+       ]
+      ]
+     },
+     {
+      "bot": "Nein, tut mir leid.",
+      "ru": "Нет, к сожалению.",
+      "replies": [
+       {
+        "de": "Kein Problem. Danke!",
+        "ok": true
+       },
+       {
+        "de": "Danke, gut!",
+        "ok": false,
+        "feedback": "Danke, gut — ответ на «как дела». Здесь: Danke! или Schade."
+       }
+      ],
+      "keywords": [
+       [
+        "danke",
+        "schade",
+        "kein"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03-l4",
+   "title": "Was kostet das?",
+   "titleRu": "Цены и количества",
+   "goal": "Понять цену, спросить «сколько стоит», назвать количество: Kilo, Liter, Flasche.",
+   "textbook": {
+    "part": "D",
+    "pages": "39",
+    "tracks": [
+     "1.60",
+     "1.61",
+     "1.62",
+     "1.63"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о покупках и ценах",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "z-zw",
+   "rules": [
+    "zahlen-100",
+    "null-artikel"
+   ],
+   "words": [
+    "kosten",
+    "euro",
+    "cent",
+    "kilo",
+    "gramm",
+    "liter",
+    "flasche",
+    "packung",
+    "dose",
+    "glas",
+    "preis",
+    "teuer",
+    "billig",
+    "dreissig",
+    "fuenfzig",
+    "hundert"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "dreißig",
+       "30"
+      ],
+      [
+       "fünfzig",
+       "50"
+      ],
+      [
+       "sechzig",
+       "60"
+      ],
+      [
+       "siebzig",
+       "70"
+      ],
+      [
+       "hundert",
+       "100"
+      ]
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "fünfundzwanzig",
+     "question": "Какое число?",
+     "options": [
+      "52",
+      "25",
+      "55"
+     ],
+     "answer": 1,
+     "rule": "zahlen-100",
+     "explain": "fünf-und-zwanzig: сначала единицы, потом десятки."
+    },
+    {
+     "type": "listen_choice",
+     "text": "Das kostet zwei Euro neunundvierzig.",
+     "question": "Сколько стоит?",
+     "options": [
+      "2,94 €",
+      "2,49 €",
+      "4,29 €"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choice",
+     "prompt": "Was ___ die Eier?",
+     "options": [
+      "kostet",
+      "kosten"
+     ],
+     "answer": 1,
+     "rule": "zahlen-100",
+     "explain": "Eier — мн. число, поэтому kosten."
+    },
+    {
+     "type": "choice",
+     "prompt": "Was ___ der Käse?",
+     "options": [
+      "kostet",
+      "kosten"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "text": "35 = fünfund___",
+     "hint": "30",
+     "answers": [
+      "dreißig",
+      "dreissig"
+     ],
+     "rule": "zahlen-100"
+    },
+    {
+     "type": "article",
+     "words": [
+      "kilo",
+      "liter",
+      "flasche",
+      "packung",
+      "dose",
+      "glas",
+      "euro"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "eine Flasche",
+       "бутылка"
+      ],
+      [
+       "eine Packung",
+       "пачка"
+      ],
+      [
+       "eine Dose",
+       "банка"
+      ],
+      [
+       "ein Kilo",
+       "килограмм"
+      ],
+      [
+       "ein Glas",
+       "стакан"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Сколько стоит килограмм яблок?",
+     "answer": [
+      "Was",
+      "kostet",
+      "ein Kilo",
+      "Äpfel?"
+     ],
+     "verbIndex": 1,
+     "rule": "null-artikel"
+    },
+    {
+     "type": "order",
+     "ru": "Это очень дорого!",
+     "answer": [
+      "Das",
+      "ist",
+      "sehr",
+      "teuer!"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "speak",
+     "text": "Was kostet ein Kilo Tomaten?",
+     "ru": "Сколько стоит килограмм помидоров?"
+    },
+    {
+     "type": "translate",
+     "ru": "Бутылка воды стоит 89 центов.",
+     "accept": [
+      "Eine Flasche Wasser kostet neunundachtzig Cent.",
+      "Eine Flasche Wasser kostet 89 Cent.",
+      "Eine Flasche Mineralwasser kostet neunundachtzig Cent."
+     ]
+    },
+    {
+     "type": "dictation",
+     "text": "Das kostet fünfzig Cent.",
+     "accept": [
+      "Das kostet 50 Cent."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Hundert Gramm Käse, bitte.",
+     "ru": "Сто граммов сыра, пожалуйста."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "На рынке",
+    "turns": [
+     {
+      "bot": "Hallo! Was brauchen Sie?",
+      "ru": "Здравствуйте! Что Вам нужно?",
+      "replies": [
+       {
+        "de": "Ein Kilo Äpfel, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Ein Kilo Apfel, bitte.",
+        "ok": false,
+        "feedback": "Кило яблок — их много: ein Kilo Äpfel."
+       }
+      ],
+      "keywords": [
+       [
+        "kilo",
+        "äpfel",
+        "tomaten",
+        "kartoffeln",
+        "bitte"
+       ]
+      ]
+     },
+     {
+      "bot": "Gern. Sonst noch etwas?",
+      "ru": "Охотно. Что-нибудь ещё?",
+      "replies": [
+       {
+        "de": "Was kosten die Bananen?",
+        "ok": true
+       },
+       {
+        "de": "Was kostet die Bananen?",
+        "ok": false,
+        "feedback": "Bananen — мн. число, глагол kosten."
+       }
+      ],
+      "keywords": [
+       [
+        "kosten",
+        "kostet",
+        "was",
+        "wie",
+        "viel"
+       ]
+      ]
+     },
+     {
+      "bot": "Ein Kilo kostet zwei Euro neunundneunzig.",
+      "ru": "Кило стоит 2,99 €.",
+      "replies": [
+       {
+        "de": "Gut, dann ein Kilo Bananen, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Das ist aber billig! Ein Kilo, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Danke, gut.",
+        "ok": false,
+        "feedback": "Это ответ на «как дела». Скажите, что берёте: Ein Kilo, bitte."
+       }
+      ],
+      "keywords": [
+       [
+        "kilo",
+        "bitte",
+        "gut",
+        "billig",
+        "teuer"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03-l5",
+   "title": "Mein Lieblingsessen",
+   "titleRu": "Моё любимое блюдо",
+   "goal": "Рассказать, что любишь есть и пить: essen, trinken, gern.",
+   "textbook": {
+    "part": "E",
+    "pages": "40–41",
+    "tracks": [
+     "1.64",
+     "1.65",
+     "1.66",
+     "1.67"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о еде и любимых блюдах",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "umlaut",
+   "rules": [
+    "essen-gern"
+   ],
+   "words": [
+    "essen",
+    "trinken",
+    "gern",
+    "lieblingsessen",
+    "schmecken",
+    "lecker",
+    "salat",
+    "suppe",
+    "pizza",
+    "haehnchen",
+    "restaurant",
+    "zu-hause",
+    "hunger",
+    "durst"
+   ],
+   "exercises": [
+    {
+     "type": "conjugation",
+     "verb": "essen",
+     "ru": "есть",
+     "forms": {
+      "ich": "esse",
+      "du": "isst",
+      "er/sie": "isst",
+      "wir": "essen",
+      "ihr": "esst",
+      "sie/Sie": "essen"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "essen-gern"
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Salat",
+       "салат"
+      ],
+      [
+       "die Suppe",
+       "суп"
+      ],
+      [
+       "das Hähnchen",
+       "курица"
+      ],
+      [
+       "lecker",
+       "вкусно"
+      ],
+      [
+       "der Hunger",
+       "голод"
+      ],
+      [
+       "der Durst",
+       "жажда"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Was ___ du gern?",
+     "options": [
+      "esst",
+      "isst",
+      "esse"
+     ],
+     "answer": 1,
+     "rule": "essen-gern"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «я люблю рыбу»?",
+     "options": [
+      "Ich liebe gern Fisch.",
+      "Ich esse gern Fisch.",
+      "Ich gern esse Fisch."
+     ],
+     "answer": 1,
+     "rule": "essen-gern",
+     "explain": "«Люблю есть» = essen + gern, глагол на втором месте."
+    },
+    {
+     "type": "fill",
+     "text": "Maria ___ gern Tee.",
+     "hint": "trinken",
+     "answers": [
+      "trinkt"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Mein ___ ist Pizza.",
+     "hint": "любимое блюдо",
+     "answers": [
+      "Lieblingsessen"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Я не люблю кофе.",
+     "answer": [
+      "Ich",
+      "trinke",
+      "nicht",
+      "gern",
+      "Kaffee."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Суп очень вкусный!",
+     "answer": [
+      "Die Suppe",
+      "schmeckt",
+      "sehr",
+      "gut!"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ich esse gern Hähnchen mit Salat. Und ich trinke gern Wasser.",
+     "question": "Что человек любит пить?",
+     "options": [
+      "вино",
+      "воду",
+      "сок"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "reading",
+     "title": "Was esst ihr gern?",
+     "lines": [
+      "Kim: Ich esse sehr gern Pizza. Mein Lieblingsessen ist Pizza Margherita.",
+      "Jonas: Ich esse nicht gern Fleisch. Ich esse gern Gemüse und Suppe.",
+      "Olga: Mein Lieblingsessen ist Pelmeni. Das schmeckt super! Ich trinke auch gern Kefir."
+     ],
+     "questions": [
+      {
+       "q": "Кто не любит мясо?",
+       "options": [
+        "Ким",
+        "Йонас",
+        "Ольга"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Что Ольга пьёт к пельменям?",
+       "options": [
+        "кефир",
+        "чай",
+        "пиво"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Mein Lieblingsessen ist Pelmeni.",
+     "ru": "Моё любимое блюдо — пельмени."
+    },
+    {
+     "type": "translate",
+     "ru": "Что ты любишь пить? – Я люблю чай.",
+     "accept": [
+      "Was trinkst du gern? – Ich trinke gern Tee.",
+      "Was trinkst du gern? Ich trinke gern Tee.",
+      "Was trinkst du gern? - Ich trinke gern Tee."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich habe Hunger! Und ich habe Durst.",
+     "ru": "Я голоден! И хочу пить."
+    },
+    {
+     "type": "dictation",
+     "text": "Das schmeckt sehr gut.",
+     "accept": [
+      "Das schmeckt sehr gut"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Ужин с другом",
+    "turns": [
+     {
+      "bot": "Ich habe Hunger! Was isst du gern?",
+      "ru": "Я голоден! Что ты любишь есть?",
+      "replies": [
+       {
+        "de": "Ich esse gern Pizza.",
+        "ok": true
+       },
+       {
+        "de": "Ich isst gern Pizza.",
+        "ok": false,
+        "feedback": "isst — для du и er/sie. С ich: esse."
+       }
+      ],
+      "keywords": [
+       [
+        "esse",
+        "gern",
+        "pizza",
+        "fisch",
+        "salat",
+        "suppe"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was trinkst du gern?",
+      "ru": "А что ты любишь пить?",
+      "replies": [
+       {
+        "de": "Ich trinke gern Tee.",
+        "ok": true
+       },
+       {
+        "de": "Ich gern trinke Tee.",
+        "ok": false,
+        "feedback": "Глагол на втором месте: Ich trinke gern Tee."
+       }
+      ],
+      "keywords": [
+       [
+        "trinke",
+        "tee",
+        "kaffee",
+        "wasser",
+        "saft",
+        "wein",
+        "bier"
+       ]
+      ]
+     },
+     {
+      "bot": "Was ist dein Lieblingsessen?",
+      "ru": "Какое твоё любимое блюдо?",
+      "replies": [
+       {
+        "de": "Mein Lieblingsessen ist Borschtsch.",
+        "ok": true
+       },
+       {
+        "de": "Meine Lieblingsessen ist Borschtsch.",
+        "ok": false,
+        "feedback": "das Lieblingsessen — средний род: mein."
+       }
+      ],
+      "keywords": [
+       [
+        "lieblingsessen",
+        "ist",
+        "mein"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch03-l6",
+   "title": "Ein einfaches Rezept",
+   "titleRu": "Простой рецепт + повторение",
+   "goal": "Прочитать рецепт и список покупок, повторить ein/kein, мн. число и цены.",
+   "textbook": {
+    "part": "E + Grammatik",
+    "pages": "41–43",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о еде для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "ch-ich",
+   "rules": [
+    "ein-kein",
+    "plural",
+    "ja-nein",
+    "essen-gern"
+   ],
+   "words": [
+    "rezept",
+    "portion",
+    "kochen",
+    "oel",
+    "essen-n",
+    "fuer",
+    "mit",
+    "etwas",
+    "zum-beispiel",
+    "heute",
+    "dann",
+    "kein-problem"
+   ],
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Rezept: Pfannkuchen",
+     "lines": [
+      "Pfannkuchen – für vier Portionen:",
+      "200 Gramm Mehl",
+      "drei Eier",
+      "0,5 Liter Milch",
+      "etwas Salz und etwas Zucker",
+      "etwas Öl oder Butter",
+      "Das ist billig, und es schmeckt super – zum Beispiel mit Obst oder mit Käse."
+     ],
+     "questions": [
+      {
+       "q": "Сколько яиц?",
+       "options": [
+        "2",
+        "3",
+        "4"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Сколько порций?",
+       "options": [
+        "2",
+        "4",
+        "200"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Блины дорогие?",
+       "options": [
+        "да",
+        "нет"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "das Rezept",
+       "рецепт"
+      ],
+      [
+       "die Portion",
+       "порция"
+      ],
+      [
+       "kochen",
+       "готовить"
+      ],
+      [
+       "das Öl",
+       "масло (раст.)"
+      ],
+      [
+       "etwas",
+       "немного"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Das ist ___ Würstchen, das ist eine Banane!",
+     "options": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "answer": 0,
+     "rule": "ein-kein"
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: das Brötchen → die …",
+     "options": [
+      "Brötchens",
+      "Brötchen",
+      "Brötchenen"
+     ],
+     "answer": 1,
+     "rule": "plural",
+     "explain": "Слова на -chen во мн. числе не меняются."
+    },
+    {
+     "type": "fill",
+     "text": "___ Sie gern Fisch? (essen, вопрос)",
+     "hint": "Sie …",
+     "answers": [
+      "Essen"
+     ],
+     "rule": "ja-nein"
+    },
+    {
+     "type": "fill",
+     "text": "Er ___ gern Kuchen.",
+     "hint": "essen",
+     "answers": [
+      "isst"
+     ],
+     "rule": "essen-gern"
+    },
+    {
+     "type": "article",
+     "words": [
+      "rezept",
+      "portion",
+      "oel",
+      "essen-n",
+      "restaurant",
+      "salat",
+      "suppe"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Я охотно готовлю дома.",
+     "answer": [
+      "Ich",
+      "koche",
+      "gern",
+      "zu Hause."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Wir brauchen keine Eier, aber wir brauchen Milch.",
+     "question": "Что нужно?",
+     "options": [
+      "яйца",
+      "молоко",
+      "яйца и молоко"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Wir kochen heute zusammen.",
+     "ru": "Мы сегодня готовим вместе."
+    },
+    {
+     "type": "translate",
+     "ru": "Нам нужны мука, молоко и три яйца.",
+     "accept": [
+      "Wir brauchen Mehl, Milch und drei Eier."
+     ]
+    },
+    {
+     "type": "dictation",
+     "text": "Haben wir Butter?",
+     "accept": [
+      "Haben wir Butter"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Pfannkuchen mit Obst schmecken super!",
+     "ru": "Блины с фруктами — супер!"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как спросить продавца про цену сыра?",
+     "options": [
+      "Was kosten der Käse?",
+      "Was kostet der Käse?",
+      "Wie viel Käse?"
+     ],
+     "answer": 1,
+     "rule": "zahlen-100"
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Что приготовим?",
+    "turns": [
+     {
+      "bot": "Wir kochen heute! Was kochen wir?",
+      "ru": "Мы сегодня готовим! Что приготовим?",
+      "replies": [
+       {
+        "de": "Wir kochen Suppe.",
+        "ok": true
+       },
+       {
+        "de": "Wir kocht Suppe.",
+        "ok": false,
+        "feedback": "wir + -en: wir kochen."
+       }
+      ],
+      "keywords": [
+       [
+        "suppe",
+        "pfannkuchen",
+        "pizza",
+        "salat",
+        "kochen"
+       ]
+      ]
+     },
+     {
+      "bot": "Haben wir Gemüse?",
+      "ru": "У нас есть овощи?",
+      "replies": [
+       {
+        "de": "Nein, wir haben kein Gemüse.",
+        "ok": true
+       },
+       {
+        "de": "Nein, wir haben nicht Gemüse.",
+        "ok": false,
+        "feedback": "Нет существительного — kein: kein Gemüse."
+       }
+      ],
+      "keywords": [
+       [
+        "kein",
+        "nein",
+        "ja",
+        "gemüse"
+       ]
+      ]
+     },
+     {
+      "bot": "Gut. Ich kaufe Gemüse. Brauchen wir auch Brot?",
+      "ru": "Ладно. Я куплю овощей. Нам ещё нужен хлеб?",
+      "replies": [
+       {
+        "de": "Ja, und auch Butter, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Ja, wir brauchen Brots.",
+        "ok": false,
+        "feedback": "Мн. число от Brot — Brote, но здесь хлеб «вообще»: Brot."
+       }
+      ],
+      "keywords": [
+       [
+        "ja",
+        "nein",
+        "brot",
+        "butter",
+        "auch"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
