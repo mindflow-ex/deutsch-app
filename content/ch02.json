@@ -1,0 +1,2863 @@
+{
+ "id": "ch02",
+ "number": 2,
+ "title": "Meine Familie",
+ "titleRu": "Моя семья",
+ "textbook": "Schritte International Neu A1.1, Lektion 2, стр. 22–33",
+ "names": [
+  "Anna",
+  "Lara",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Luca",
+  "Marta",
+  "Lili",
+  "Walter",
+  "Luise",
+  "Tobias",
+  "Jansen",
+  "Baumann",
+  "Peter",
+  "Klaus",
+  "Julia",
+  "Leon",
+  "Mia",
+  "Jonas",
+  "Hamburg",
+  "München",
+  "Köln",
+  "Stuttgart",
+  "Heidelberg",
+  "Kiel",
+  "Basel",
+  "Bern",
+  "Linz",
+  "Salzburg",
+  "Genf",
+  "Lublin",
+  "Poznań",
+  "Kanada",
+  "Japan",
+  "USA",
+  "Ventura",
+  "Hauptstraße",
+  "Bahnhofstraße",
+  "Gartenweg",
+  "Wien",
+  "Berlin",
+  "Zürich",
+  "Moskau",
+  "Graz",
+  "Sankt",
+  "Petersburg",
+  "Kasan",
+  "Petrova",
+  "Ivanov"
+ ],
+ "words": [
+  {
+   "id": "wie-gehts",
+   "de": "Wie geht's?",
+   "ru": "Как дела? (на «ты»)",
+   "pos": "phrase"
+  },
+  {
+   "id": "wie-geht-es-ihnen",
+   "de": "Wie geht es Ihnen?",
+   "ru": "Как у Вас дела?",
+   "pos": "phrase"
+  },
+  {
+   "id": "und-dir",
+   "de": "Und dir?",
+   "ru": "А у тебя?",
+   "pos": "phrase"
+  },
+  {
+   "id": "und-ihnen",
+   "de": "Und Ihnen?",
+   "ru": "А у Вас?",
+   "pos": "phrase"
+  },
+  {
+   "id": "es-geht",
+   "de": "Es geht.",
+   "ru": "Так себе.",
+   "pos": "phrase"
+  },
+  {
+   "id": "na-ja",
+   "de": "Na ja.",
+   "ru": "Ну, так…",
+   "pos": "phrase"
+  },
+  {
+   "id": "nicht-so-gut",
+   "de": "nicht so gut",
+   "ru": "не очень хорошо",
+   "pos": "phrase"
+  },
+  {
+   "id": "ach",
+   "de": "ach",
+   "ru": "ах, ох (вздох)",
+   "pos": "func"
+  },
+  {
+   "id": "nicht",
+   "de": "nicht",
+   "ru": "не",
+   "pos": "func"
+  },
+  {
+   "id": "so",
+   "de": "so",
+   "ru": "так",
+   "pos": "func"
+  },
+  {
+   "id": "schlecht",
+   "de": "schlecht",
+   "ru": "плохо, плохой",
+   "pos": "adj"
+  },
+  {
+   "id": "schade",
+   "de": "schade",
+   "ru": "жаль",
+   "pos": "func"
+  },
+  {
+   "id": "toll",
+   "de": "toll",
+   "ru": "классно, отлично",
+   "pos": "adj"
+  },
+  {
+   "id": "es",
+   "de": "es",
+   "ru": "оно; безличное «это»",
+   "pos": "pron"
+  },
+  {
+   "id": "er",
+   "de": "er",
+   "ru": "он",
+   "pos": "pron"
+  },
+  {
+   "id": "sie-sg",
+   "de": "sie",
+   "ru": "она",
+   "pos": "pron"
+  },
+  {
+   "id": "wir",
+   "de": "wir",
+   "ru": "мы",
+   "pos": "pron"
+  },
+  {
+   "id": "ihr-pl",
+   "de": "ihr",
+   "ru": "вы (несколько друзей)",
+   "pos": "pron"
+  },
+  {
+   "id": "sie-pl",
+   "de": "sie",
+   "ru": "они",
+   "pos": "pron"
+  },
+  {
+   "id": "dir",
+   "de": "dir",
+   "ru": "тебе",
+   "pos": "pron"
+  },
+  {
+   "id": "ihnen",
+   "de": "Ihnen",
+   "ru": "Вам",
+   "pos": "pron"
+  },
+  {
+   "id": "meine",
+   "de": "meine",
+   "ru": "моя, мои",
+   "pos": "pron"
+  },
+  {
+   "id": "dein",
+   "de": "dein",
+   "ru": "твой",
+   "pos": "pron",
+   "forms": [
+    "deine"
+   ]
+  },
+  {
+   "id": "ihre-formal",
+   "de": "Ihre",
+   "ru": "Ваша, Ваши",
+   "pos": "pron"
+  },
+  {
+   "id": "familie",
+   "de": "Familie",
+   "ru": "семья",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Familien"
+  },
+  {
+   "id": "vater",
+   "de": "Vater",
+   "ru": "отец",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Väter"
+  },
+  {
+   "id": "mutter",
+   "de": "Mutter",
+   "ru": "мать",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Mütter"
+  },
+  {
+   "id": "eltern",
+   "de": "Eltern",
+   "ru": "родители (только мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Eltern"
+  },
+  {
+   "id": "bruder",
+   "de": "Bruder",
+   "ru": "брат",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Brüder"
+  },
+  {
+   "id": "schwester",
+   "de": "Schwester",
+   "ru": "сестра",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Schwestern"
+  },
+  {
+   "id": "geschwister",
+   "de": "Geschwister",
+   "ru": "братья и сёстры (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Geschwister"
+  },
+  {
+   "id": "sohn",
+   "de": "Sohn",
+   "ru": "сын",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Söhne"
+  },
+  {
+   "id": "tochter",
+   "de": "Tochter",
+   "ru": "дочь",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Töchter"
+  },
+  {
+   "id": "kind",
+   "de": "Kind",
+   "ru": "ребёнок",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Kinder"
+  },
+  {
+   "id": "mann",
+   "de": "Mann",
+   "ru": "мужчина; муж",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Männer"
+  },
+  {
+   "id": "ehefrau",
+   "de": "Ehefrau",
+   "ru": "жена (официально)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Ehefrauen"
+  },
+  {
+   "id": "grossvater",
+   "de": "Großvater",
+   "ru": "дедушка",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Großväter"
+  },
+  {
+   "id": "grossmutter",
+   "de": "Großmutter",
+   "ru": "бабушка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Großmütter"
+  },
+  {
+   "id": "opa",
+   "de": "Opa",
+   "ru": "дедушка (разг.)",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Opas"
+  },
+  {
+   "id": "oma",
+   "de": "Oma",
+   "ru": "бабушка (разг.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Omas"
+  },
+  {
+   "id": "grosseltern",
+   "de": "Großeltern",
+   "ru": "бабушка и дедушка (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Großeltern"
+  },
+  {
+   "id": "enkel",
+   "de": "Enkel",
+   "ru": "внук",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Enkel"
+  },
+  {
+   "id": "enkelin",
+   "de": "Enkelin",
+   "ru": "внучка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Enkelinnen"
+  },
+  {
+   "id": "freund",
+   "de": "Freund",
+   "ru": "друг; парень",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Freunde"
+  },
+  {
+   "id": "freundin",
+   "de": "Freundin",
+   "ru": "подруга; девушка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Freundinnen"
+  },
+  {
+   "id": "partner",
+   "de": "Partner",
+   "ru": "партнёр, спутник жизни",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Partner"
+  },
+  {
+   "id": "partnerin",
+   "de": "Partnerin",
+   "ru": "партнёрша, спутница жизни",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Partnerinnen"
+  },
+  {
+   "id": "foto",
+   "de": "Foto",
+   "ru": "фото",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Fotos"
+  },
+  {
+   "id": "haben",
+   "de": "haben",
+   "ru": "иметь",
+   "pos": "verb",
+   "forms": [
+    "habe",
+    "hast",
+    "hat",
+    "haben",
+    "habt"
+   ]
+  },
+  {
+   "id": "leben",
+   "de": "leben",
+   "ru": "жить",
+   "pos": "verb",
+   "forms": [
+    "lebe",
+    "lebst",
+    "lebt",
+    "leben"
+   ]
+  },
+  {
+   "id": "wohnen",
+   "de": "wohnen",
+   "ru": "жить, проживать (где)",
+   "pos": "verb",
+   "forms": [
+    "wohne",
+    "wohnst",
+    "wohnt",
+    "wohnen"
+   ]
+  },
+  {
+   "id": "liegen",
+   "de": "liegen",
+   "ru": "лежать, располагаться",
+   "pos": "verb",
+   "forms": [
+    "liegt",
+    "liegen"
+   ]
+  },
+  {
+   "id": "sein-alle",
+   "de": "sein",
+   "ru": "быть: все лица",
+   "pos": "verb",
+   "forms": [
+    "bin",
+    "bist",
+    "ist",
+    "sind",
+    "seid"
+   ]
+  },
+  {
+   "id": "kommen-alle",
+   "de": "kommen",
+   "ru": "приходить, быть родом: все лица",
+   "pos": "verb",
+   "forms": [
+    "komme",
+    "kommst",
+    "kommt",
+    "kommen"
+   ]
+  },
+  {
+   "id": "heissen-alle",
+   "de": "heißen",
+   "ru": "называться: все лица",
+   "pos": "verb",
+   "forms": [
+    "heiße",
+    "heißt",
+    "heißen"
+   ]
+  },
+  {
+   "id": "sprechen-alle",
+   "de": "sprechen",
+   "ru": "говорить: все лица",
+   "pos": "verb",
+   "forms": [
+    "spreche",
+    "sprichst",
+    "spricht",
+    "sprechen",
+    "sprecht"
+   ]
+  },
+  {
+   "id": "in",
+   "de": "in",
+   "ru": "в (где?)",
+   "pos": "func"
+  },
+  {
+   "id": "wo",
+   "de": "wo",
+   "ru": "где",
+   "pos": "func"
+  },
+  {
+   "id": "alt",
+   "de": "alt",
+   "ru": "старый; … лет",
+   "pos": "adj"
+  },
+  {
+   "id": "wie-alt",
+   "de": "Wie alt …?",
+   "ru": "Сколько лет …?",
+   "pos": "phrase"
+  },
+  {
+   "id": "jahr",
+   "de": "Jahr",
+   "ru": "год",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Jahre"
+  },
+  {
+   "id": "ein-2",
+   "de": "ein",
+   "ru": "один, одна (подробно в главе 3)",
+   "pos": "num",
+   "forms": [
+    "eine"
+   ]
+  },
+  {
+   "id": "aber",
+   "de": "aber",
+   "ru": "но, а",
+   "pos": "func"
+  },
+  {
+   "id": "oder",
+   "de": "oder",
+   "ru": "или",
+   "pos": "func"
+  },
+  {
+   "id": "zusammen",
+   "de": "zusammen",
+   "ru": "вместе",
+   "pos": "func"
+  },
+  {
+   "id": "jetzt",
+   "de": "jetzt",
+   "ru": "сейчас",
+   "pos": "func"
+  },
+  {
+   "id": "hier",
+   "de": "hier",
+   "ru": "здесь",
+   "pos": "func"
+  },
+  {
+   "id": "noch",
+   "de": "noch",
+   "ru": "ещё",
+   "pos": "func"
+  },
+  {
+   "id": "genau",
+   "de": "genau",
+   "ru": "точно, именно",
+   "pos": "func"
+  },
+  {
+   "id": "richtig",
+   "de": "richtig",
+   "ru": "правильно",
+   "pos": "adj"
+  },
+  {
+   "id": "falsch",
+   "de": "falsch",
+   "ru": "неправильно",
+   "pos": "adj"
+  },
+  {
+   "id": "ledig",
+   "de": "ledig",
+   "ru": "холост, не замужем",
+   "pos": "adj"
+  },
+  {
+   "id": "verheiratet",
+   "de": "verheiratet",
+   "ru": "женат, замужем",
+   "pos": "adj"
+  },
+  {
+   "id": "geschieden",
+   "de": "geschieden",
+   "ru": "разведён(а)",
+   "pos": "adj"
+  },
+  {
+   "id": "geboren",
+   "de": "geboren",
+   "ru": "родился, родилась",
+   "pos": "adj"
+  },
+  {
+   "id": "wohnort",
+   "de": "Wohnort",
+   "ru": "место жительства",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Wohnorte"
+  },
+  {
+   "id": "heimatland",
+   "de": "Heimatland",
+   "ru": "родная страна",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Heimatländer"
+  },
+  {
+   "id": "geburtsort",
+   "de": "Geburtsort",
+   "ru": "место рождения",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Geburtsorte"
+  },
+  {
+   "id": "telefonnummer",
+   "de": "Telefonnummer",
+   "ru": "номер телефона",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Telefonnummern"
+  },
+  {
+   "id": "familienstand",
+   "de": "Familienstand",
+   "ru": "семейное положение",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "alter",
+   "de": "Alter",
+   "ru": "возраст",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "formular",
+   "de": "Formular",
+   "ru": "анкета, бланк",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Formulare"
+  },
+  {
+   "id": "hauptstadt",
+   "de": "Hauptstadt",
+   "ru": "столица",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Hauptstädte"
+  },
+  {
+   "id": "null",
+   "de": "null",
+   "ru": "0",
+   "pos": "num"
+  },
+  {
+   "id": "eins",
+   "de": "eins",
+   "ru": "1",
+   "pos": "num"
+  },
+  {
+   "id": "zwei",
+   "de": "zwei",
+   "ru": "2",
+   "pos": "num"
+  },
+  {
+   "id": "drei",
+   "de": "drei",
+   "ru": "3",
+   "pos": "num"
+  },
+  {
+   "id": "vier",
+   "de": "vier",
+   "ru": "4",
+   "pos": "num"
+  },
+  {
+   "id": "fuenf",
+   "de": "fünf",
+   "ru": "5",
+   "pos": "num"
+  },
+  {
+   "id": "sechs",
+   "de": "sechs",
+   "ru": "6",
+   "pos": "num"
+  },
+  {
+   "id": "sieben",
+   "de": "sieben",
+   "ru": "7",
+   "pos": "num"
+  },
+  {
+   "id": "acht",
+   "de": "acht",
+   "ru": "8",
+   "pos": "num"
+  },
+  {
+   "id": "neun",
+   "de": "neun",
+   "ru": "9",
+   "pos": "num"
+  },
+  {
+   "id": "zehn",
+   "de": "zehn",
+   "ru": "10",
+   "pos": "num"
+  },
+  {
+   "id": "elf",
+   "de": "elf",
+   "ru": "11",
+   "pos": "num"
+  },
+  {
+   "id": "zwoelf",
+   "de": "zwölf",
+   "ru": "12",
+   "pos": "num"
+  },
+  {
+   "id": "dreizehn",
+   "de": "dreizehn",
+   "ru": "13",
+   "pos": "num"
+  },
+  {
+   "id": "vierzehn",
+   "de": "vierzehn",
+   "ru": "14",
+   "pos": "num"
+  },
+  {
+   "id": "fuenfzehn",
+   "de": "fünfzehn",
+   "ru": "15",
+   "pos": "num"
+  },
+  {
+   "id": "sechzehn",
+   "de": "sechzehn",
+   "ru": "16",
+   "pos": "num"
+  },
+  {
+   "id": "siebzehn",
+   "de": "siebzehn",
+   "ru": "17",
+   "pos": "num"
+  },
+  {
+   "id": "achtzehn",
+   "de": "achtzehn",
+   "ru": "18",
+   "pos": "num"
+  },
+  {
+   "id": "neunzehn",
+   "de": "neunzehn",
+   "ru": "19",
+   "pos": "num"
+  },
+  {
+   "id": "zwanzig",
+   "de": "zwanzig",
+   "ru": "20",
+   "pos": "num"
+  },
+  {
+   "id": "kanada-w",
+   "de": "Kanada",
+   "ru": "Канада",
+   "pos": "country"
+  },
+  {
+   "id": "japan-w",
+   "de": "Japan",
+   "ru": "Япония",
+   "pos": "country"
+  }
+ ],
+ "rules": [
+  {
+   "id": "wie-gehts",
+   "title": "Как дела?",
+   "text": [
+    "С другом: Wie geht's? (это сокращение от Wie geht es dir?). С незнакомым или старшим: Wie geht es Ihnen?",
+    "Ответ по шкале: Super! / Sehr gut. / Gut, danke. / Es geht. / Nicht so gut.",
+    "Вопрос в ответ: Und dir? (на «ты») или Und Ihnen? (на «Вы»).",
+    "Немцы отвечают честно: Es geht или Nicht so gut — нормальные ответы, не грубость."
+   ],
+   "table": {
+    "head": [
+     "",
+     "на «ты»",
+     "на «Вы»"
+    ],
+    "rows": [
+     [
+      "вопрос",
+      "Wie geht's? / Wie geht es dir?",
+      "Wie geht es Ihnen?"
+     ],
+     [
+      "вопрос в ответ",
+      "Und dir?",
+      "Und Ihnen?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Hallo, Tim! Wie geht's?",
+     "ru": "Привет, Тим! Как дела?"
+    },
+    {
+     "de": "Danke, gut. Und dir?",
+     "ru": "Спасибо, хорошо. А у тебя?"
+    },
+    {
+     "de": "Guten Tag, Frau Weber! Wie geht es Ihnen?",
+     "ru": "Здравствуйте, госпожа Вебер! Как у Вас дела?"
+    }
+   ]
+  },
+  {
+   "id": "possessiv",
+   "title": "Мой, твой, Ваш: mein / dein / Ihr",
+   "text": [
+    "Притяжательное слово согласуется с существительным, а не с владельцем.",
+    "Мужской и средний род: mein Bruder, mein Kind. Женский род и множественное число: + e: meine Schwester, meine Kinder.",
+    "Так же dein / deine (твой) и Ihr / Ihre (Ваш, всегда с большой буквы).",
+    "Подсказка: если перед словом стоит die, нужна форма на -e."
+   ],
+   "table": {
+    "head": [
+     "",
+     "der",
+     "das",
+     "die",
+     "мн. ч. (die)"
+    ],
+    "rows": [
+     [
+      "ich",
+      "mein Bruder",
+      "mein Kind",
+      "meine Tochter",
+      "meine Kinder"
+     ],
+     [
+      "du",
+      "dein Bruder",
+      "dein Kind",
+      "deine Tochter",
+      "deine Kinder"
+     ],
+     [
+      "Sie",
+      "Ihr Bruder",
+      "Ihr Kind",
+      "Ihre Tochter",
+      "Ihre Kinder"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Das ist mein Bruder Leon.",
+     "ru": "Это мой брат Леон."
+    },
+    {
+     "de": "Ist das deine Mutter?",
+     "ru": "Это твоя мама?"
+    },
+    {
+     "de": "Sind das Ihre Kinder?",
+     "ru": "Это Ваши дети?"
+    }
+   ]
+  },
+  {
+   "id": "pronomen",
+   "title": "Он, она, мы, вы, они",
+   "text": [
+    "er — он, sie — она, es — оно. wir — мы, ihr — вы (несколько друзей, на «ты»), sie — они.",
+    "sie (она) и sie (они) пишутся одинаково, различаем по глаголу: sie lebt (она), sie leben (они).",
+    "Sie с большой буквы — вежливое «Вы», глагол как у «они»: Sie leben.",
+    "ihr — это не Ihr (Ваш). ihr = вы, ребята: Wo wohnt ihr?"
+   ],
+   "examples": [
+    {
+     "de": "Das ist Tim. Er lebt in Hamburg.",
+     "ru": "Это Тим. Он живёт в Гамбурге."
+    },
+    {
+     "de": "Lara und Tim leben jetzt in München.",
+     "ru": "Лара и Тим теперь живут в Мюнхене."
+    },
+    {
+     "de": "Wir kommen aus Russland. Und ihr?",
+     "ru": "Мы из России. А вы?"
+    }
+   ]
+  },
+  {
+   "id": "konj-2",
+   "title": "Спряжение: все лица",
+   "text": [
+    "У большинства глаголов окончания одни и те же: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+    "wir и sie/Sie всегда совпадают с инфинитивом: wir wohnen, sie wohnen.",
+    "sprechen меняет e → i у du и er/sie: du sprichst, er spricht.",
+    "sein неправильный: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+   ],
+   "table": {
+    "head": [
+     "",
+     "wohnen",
+     "sprechen",
+     "sein"
+    ],
+    "rows": [
+     [
+      "ich",
+      "wohne",
+      "spreche",
+      "bin"
+     ],
+     [
+      "du",
+      "wohnst",
+      "sprichst",
+      "bist"
+     ],
+     [
+      "er/sie/es",
+      "wohnt",
+      "spricht",
+      "ist"
+     ],
+     [
+      "wir",
+      "wohnen",
+      "sprechen",
+      "sind"
+     ],
+     [
+      "ihr",
+      "wohnt",
+      "sprecht",
+      "seid"
+     ],
+     [
+      "sie/Sie",
+      "wohnen",
+      "sprechen",
+      "sind"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wir wohnen in Berlin.",
+     "ru": "Мы живём в Берлине."
+    },
+    {
+     "de": "Woher kommt ihr?",
+     "ru": "Откуда вы (ребята)?"
+    },
+    {
+     "de": "Sie spricht Deutsch und Englisch.",
+     "ru": "Она говорит по-немецки и по-английски."
+    }
+   ]
+  },
+  {
+   "id": "haben",
+   "title": "Глагол haben (иметь)",
+   "text": [
+    "haben почти правильный, но у du и er/sie выпадает b: du hast, er hat.",
+    "По-русски «у меня есть», по-немецки «я имею»: Ich habe zwei Kinder.",
+    "Возраст говорим через sein, а не haben: Ich bin 30 Jahre alt."
+   ],
+   "table": {
+    "head": [
+     "лицо",
+     "haben"
+    ],
+    "rows": [
+     [
+      "ich",
+      "habe"
+     ],
+     [
+      "du",
+      "hast"
+     ],
+     [
+      "er/sie/es",
+      "hat"
+     ],
+     [
+      "wir",
+      "haben"
+     ],
+     [
+      "ihr",
+      "habt"
+     ],
+     [
+      "sie/Sie",
+      "haben"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Hast du Geschwister?",
+     "ru": "У тебя есть братья или сёстры?"
+    },
+    {
+     "de": "Maria hat eine Tochter.",
+     "ru": "У Марии есть дочь."
+    },
+    {
+     "de": "Wie alt ist dein Sohn? – Er ist sieben.",
+     "ru": "Сколько лет твоему сыну? – Семь."
+    }
+   ]
+  },
+  {
+   "id": "in-stadt",
+   "title": "Где живёшь: in + город, страна",
+   "text": [
+    "Где? — in: Ich wohne in Hamburg. Er lebt in Österreich.",
+    "Откуда? — aus (глава 1): Ich komme aus Russland, aber ich lebe in Deutschland.",
+    "Страны с артиклем: in der Schweiz, in der Türkei, in der Ukraine.",
+    "wohnen и leben здесь значат одно и то же: «жить где-то»."
+   ],
+   "examples": [
+    {
+     "de": "Ich komme aus Polen. Jetzt lebe ich in Berlin.",
+     "ru": "Я из Польши. Сейчас живу в Берлине."
+    },
+    {
+     "de": "Wo wohnst du? – In Köln.",
+     "ru": "Где ты живёшь? – В Кёльне."
+    },
+    {
+     "de": "Meine Eltern leben in der Schweiz.",
+     "ru": "Мои родители живут в Швейцарии."
+    }
+   ]
+  },
+  {
+   "id": "zahlen-20",
+   "title": "Числа 0–20",
+   "text": [
+    "0–12 надо выучить: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.",
+    "13–19: число + zehn: dreizehn, vierzehn. Внимание: sechzehn (без s), siebzehn (без en).",
+    "20 — zwanzig. z читается «ц»: zwei [цвай], zehn [цэ:н].",
+    "Телефон диктуют по одной или по две цифры: 0 1 7 6 – 12 20 18."
+   ],
+   "examples": [
+    {
+     "de": "Meine Telefonnummer ist null eins sieben sechs.",
+     "ru": "Мой номер: 0 1 7 6."
+    },
+    {
+     "de": "Mein Sohn ist sechzehn.",
+     "ru": "Моему сыну шестнадцать."
+    },
+    {
+     "de": "Wie alt ist deine Tochter? – Elf.",
+     "ru": "Сколько лет твоей дочке? – Одиннадцать."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch02-l1",
+   "title": "Wie geht's?",
+   "titleRu": "Как дела?",
+   "goal": "Спросить, как дела, на «ты» и на «Вы» и честно ответить.",
+   "textbook": {
+    "part": "A",
+    "pages": "24",
+    "tracks": [
+     "1.35",
+     "1.36",
+     "1.37"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о знакомстве и самочувствии",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "betonung",
+   "rules": [
+    "wie-gehts"
+   ],
+   "words": [
+    "wie-gehts",
+    "wie-geht-es-ihnen",
+    "und-dir",
+    "und-ihnen",
+    "es-geht",
+    "na-ja",
+    "nicht-so-gut",
+    "schlecht",
+    "toll",
+    "nicht",
+    "ach"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "Super!",
+       "Отлично!"
+      ],
+      [
+       "Es geht.",
+       "Так себе."
+      ],
+      [
+       "nicht so gut",
+       "не очень"
+      ],
+      [
+       "schlecht",
+       "плохо"
+      ],
+      [
+       "Und dir?",
+       "А у тебя?"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Вы встретили друга. Как спросить, как дела?",
+     "options": [
+      "Wie geht's?",
+      "Wie geht es Ihnen?",
+      "Wie heißen Sie?"
+     ],
+     "answer": 0,
+     "rule": "wie-gehts"
+    },
+    {
+     "type": "choice",
+     "prompt": "Вы встретили соседа, господина Вебера. Как спросить?",
+     "options": [
+      "Wie geht's, Herr Weber?",
+      "Wie geht es Ihnen, Herr Weber?",
+      "Und dir, Herr Weber?"
+     ],
+     "answer": 1,
+     "rule": "wie-gehts",
+     "explain": "С господином Вебером на «Вы»: Wie geht es Ihnen?"
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ach, nicht so gut.",
+     "question": "Как у человека дела?",
+     "options": [
+      "отлично",
+      "не очень",
+      "хорошо"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "ru": "Спасибо, хорошо. А у тебя?",
+     "answer": [
+      "Danke,",
+      "gut.",
+      "Und",
+      "dir?"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Как у Вас дела, госпожа Мюллер?",
+     "answer": [
+      "Wie",
+      "geht",
+      "es",
+      "Ihnen,",
+      "Frau Müller?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "fill",
+     "text": "Danke, sehr gut. Und ___? (на «Вы»)",
+     "hint": "Вам",
+     "answers": [
+      "Ihnen"
+     ],
+     "rule": "wie-gehts"
+    },
+    {
+     "type": "fill",
+     "text": "Hallo, Lara! Wie ___ es dir?",
+     "hint": "gehen → es …",
+     "answers": [
+      "geht"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Hallo, Tim! Wie geht's?",
+     "ru": "Привет, Тим! Как дела?"
+    },
+    {
+     "type": "choice",
+     "prompt": "Wie geht's?",
+     "audio": true,
+     "options": [
+      "Danke, gut. Und dir?",
+      "Ich heiße Tim.",
+      "Ich komme aus Polen."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "text": "Es geht.",
+     "accept": [
+      "Es geht"
+     ]
+    },
+    {
+     "type": "translate",
+     "ru": "Как у Вас дела? – Спасибо, очень хорошо.",
+     "accept": [
+      "Wie geht es Ihnen? – Danke, sehr gut.",
+      "Wie geht es Ihnen? Danke, sehr gut.",
+      "Wie geht es Ihnen? - Danke, sehr gut."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Danke, sehr gut. Und Ihnen?",
+     "ru": "Спасибо, очень хорошо. А у Вас?"
+    },
+    {
+     "type": "choice",
+     "prompt": "Подруга отвечает: «Nicht so gut». Что уместно сказать?",
+     "options": [
+      "Super!",
+      "Ach, schade …",
+      "Toll!"
+     ],
+     "answer": 1,
+     "explain": "Ach, schade — «ох, жаль». Super и toll прозвучат как насмешка."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Встреча в коридоре",
+    "turns": [
+     {
+      "bot": "Hallo! Wie geht's?",
+      "ru": "Привет! Как дела?",
+      "replies": [
+       {
+        "de": "Danke, gut. Und dir?",
+        "ok": true
+       },
+       {
+        "de": "Danke, gut. Und Ihnen?",
+        "ok": false,
+        "feedback": "Вас спросили на «ты» (Wie geht's?), отвечаем так же: Und dir?"
+       }
+      ],
+      "keywords": [
+       [
+        "gut",
+        "super",
+        "geht",
+        "toll",
+        "schlecht"
+       ]
+      ]
+     },
+     {
+      "bot": "Super, danke!",
+      "ru": "Отлично, спасибо!",
+      "replies": [
+       {
+        "de": "Toll! Bis später!",
+        "ok": true
+       },
+       {
+        "de": "Wie heißt du?",
+        "ok": false,
+        "feedback": "Вы уже знакомы, спросить имя странно. Можно попрощаться: Bis später!"
+       }
+      ],
+      "keywords": [
+       [
+        "toll",
+        "super",
+        "später",
+        "tschüs",
+        "bis"
+       ]
+      ]
+     },
+     {
+      "bot": "Tschüs!",
+      "ru": "Пока!",
+      "replies": [
+       {
+        "de": "Tschüs!",
+        "ok": true
+       },
+       {
+        "de": "Guten Morgen!",
+        "ok": false,
+        "feedback": "Это приветствие, а вас провожают. Ответьте Tschüs!"
+       }
+      ],
+      "keywords": [
+       [
+        "tschüs",
+        "tschüss",
+        "bis"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02-l2",
+   "title": "Das ist mein Bruder.",
+   "titleRu": "Это мой брат",
+   "goal": "Назвать членов семьи и показать фото: mein / meine, dein / deine.",
+   "textbook": {
+    "part": "B",
+    "pages": "25",
+    "tracks": [
+     "1.38",
+     "1.39"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о семье",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "betonung",
+   "rules": [
+    "possessiv"
+   ],
+   "words": [
+    "familie",
+    "vater",
+    "mutter",
+    "eltern",
+    "bruder",
+    "schwester",
+    "sohn",
+    "tochter",
+    "kind",
+    "mann",
+    "meine",
+    "dein"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "vater",
+      "mutter",
+      "bruder",
+      "schwester",
+      "kind",
+      "sohn",
+      "tochter",
+      "familie"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Vater",
+       "отец"
+      ],
+      [
+       "die Mutter",
+       "мать"
+      ],
+      [
+       "der Bruder",
+       "брат"
+      ],
+      [
+       "die Schwester",
+       "сестра"
+      ],
+      [
+       "die Tochter",
+       "дочь"
+      ],
+      [
+       "der Sohn",
+       "сын"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Das ist ___ Schwester.",
+     "options": [
+      "mein",
+      "meine"
+     ],
+     "answer": 1,
+     "rule": "possessiv",
+     "explain": "die Schwester — женский род, значит meine."
+    },
+    {
+     "type": "choice",
+     "prompt": "Das ist ___ Kind.",
+     "options": [
+      "mein",
+      "meine"
+     ],
+     "answer": 0,
+     "rule": "possessiv",
+     "explain": "das Kind — средний род, окончания нет: mein Kind."
+    },
+    {
+     "type": "fill",
+     "text": "Sind das ___ Eltern, Tim? (твои)",
+     "hint": "dein / deine",
+     "answers": [
+      "deine"
+     ],
+     "rule": "possessiv",
+     "explain": "Eltern — множественное число, нужно -e."
+    },
+    {
+     "type": "fill",
+     "text": "Ist das ___ Vater, Lara? (твой)",
+     "hint": "dein / deine",
+     "answers": [
+      "dein"
+     ],
+     "rule": "possessiv"
+    },
+    {
+     "type": "order",
+     "ru": "Это мой брат Тобиас.",
+     "answer": [
+      "Das",
+      "ist",
+      "mein Bruder",
+      "Tobias."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Кто это? Это твоя мама?",
+     "answer": [
+      "Wer",
+      "ist",
+      "das?",
+      "Ist",
+      "das",
+      "deine Mutter?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Das ist meine Tochter Lili.",
+     "question": "Кто такая Лили?",
+     "options": [
+      "сестра",
+      "дочь",
+      "мама"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Das ist meine Familie.",
+     "ru": "Это моя семья."
+    },
+    {
+     "type": "translate",
+     "ru": "Это мой сын, а это моя дочь.",
+     "accept": [
+      "Das ist mein Sohn und das ist meine Tochter.",
+      "Das ist mein Sohn, und das ist meine Tochter.",
+      "Das ist mein Sohn, das ist meine Tochter."
+     ]
+    },
+    {
+     "type": "dictation",
+     "text": "Das ist mein Vater.",
+     "accept": [
+      "Das ist mein Vater"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ist das dein Bruder? – Nein, das ist mein Mann.",
+     "ru": "Это твой брат? – Нет, это мой муж."
+    },
+    {
+     "type": "choice",
+     "prompt": "Как по-немецки «родители»?",
+     "options": [
+      "die Eltern",
+      "die Geschwister",
+      "die Kinder"
+     ],
+     "answer": 0
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Смотрим фото",
+    "turns": [
+     {
+      "bot": "Wer ist das? Ist das dein Bruder?",
+      "ru": "Кто это? Это твой брат?",
+      "replies": [
+       {
+        "de": "Nein, das ist mein Mann.",
+        "ok": true
+       },
+       {
+        "de": "Nein, das ist meine Mann.",
+        "ok": false,
+        "feedback": "der Mann — мужской род: mein Mann, без -e."
+       }
+      ],
+      "keywords": [
+       [
+        "mann",
+        "bruder",
+        "vater",
+        "sohn"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wer ist das?",
+      "ru": "А это кто?",
+      "replies": [
+       {
+        "de": "Das ist meine Tochter.",
+        "ok": true
+       },
+       {
+        "de": "Das ist mein Tochter.",
+        "ok": false,
+        "feedback": "die Tochter — женский род: meine Tochter."
+       }
+      ],
+      "keywords": [
+       [
+        "tochter",
+        "schwester",
+        "mutter",
+        "sohn",
+        "kind"
+       ]
+      ]
+     },
+     {
+      "bot": "Schön! Und sind das deine Eltern?",
+      "ru": "Здорово! А это твои родители?",
+      "replies": [
+       {
+        "de": "Ja, das sind meine Eltern.",
+        "ok": true
+       },
+       {
+        "de": "Ja, das ist mein Eltern.",
+        "ok": false,
+        "feedback": "Eltern — множественное число: das sind meine Eltern."
+       }
+      ],
+      "keywords": [
+       [
+        "eltern",
+        "ja",
+        "sind"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02-l3",
+   "title": "Er lebt in Poznań.",
+   "titleRu": "Он живёт в Познани",
+   "goal": "Рассказать, где живут члены семьи: er / sie, leben, wohnen, in.",
+   "textbook": {
+    "part": "C",
+    "pages": "26",
+    "tracks": [
+     "1.40"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии «Где ты живёшь?»",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "betonung",
+   "rules": [
+    "pronomen",
+    "in-stadt"
+   ],
+   "words": [
+    "er",
+    "sie-sg",
+    "sie-pl",
+    "leben",
+    "wohnen",
+    "in",
+    "wo",
+    "jetzt",
+    "zusammen",
+    "aber",
+    "grossvater",
+    "grossmutter",
+    "oma",
+    "opa"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "er",
+       "он"
+      ],
+      [
+       "sie lebt",
+       "она живёт"
+      ],
+      [
+       "sie leben",
+       "они живут"
+      ],
+      [
+       "jetzt",
+       "сейчас"
+      ],
+      [
+       "zusammen",
+       "вместе"
+      ]
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "grossvater",
+      "grossmutter",
+      "oma",
+      "opa",
+      "eltern",
+      "bruder"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Lara ___ in München.",
+     "options": [
+      "lebe",
+      "lebst",
+      "lebt"
+     ],
+     "answer": 2,
+     "rule": "pronomen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Lara und Tim ___ in München.",
+     "options": [
+      "lebt",
+      "leben",
+      "lebst"
+     ],
+     "answer": 1,
+     "rule": "pronomen",
+     "explain": "Двое = sie (они), окончание -en."
+    },
+    {
+     "type": "fill",
+     "text": "Das ist mein Opa. ___ lebt in Graz.",
+     "hint": "он",
+     "answers": [
+      "Er"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Das ist meine Oma. ___ wohnt in Wien.",
+     "hint": "она",
+     "answers": [
+      "Sie"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Wo ___ du? – In Hamburg.",
+     "hint": "wohnen",
+     "answers": [
+      "wohnst"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Мои родители живут в Казани.",
+     "answer": [
+      "Meine Eltern",
+      "leben",
+      "in",
+      "Kasan."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Он из Польши, но сейчас живёт в Берлине.",
+     "answer": [
+      "Er",
+      "kommt",
+      "aus Polen,",
+      "aber",
+      "er",
+      "lebt",
+      "jetzt",
+      "in Berlin."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Tim kommt aus Kanada. Er lebt jetzt in München.",
+     "question": "Где сейчас живёт Тим?",
+     "options": [
+      "в Канаде",
+      "в Мюнхене",
+      "в Гамбурге"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Meine Eltern leben in Russland.",
+     "ru": "Мои родители живут в России."
+    },
+    {
+     "type": "translate",
+     "ru": "Где живёт твоя сестра? – В Вене.",
+     "accept": [
+      "Wo wohnt deine Schwester? – In Wien.",
+      "Wo lebt deine Schwester? – In Wien.",
+      "Wo wohnt deine Schwester? In Wien.",
+      "Wo lebt deine Schwester? In Wien."
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "wohnen",
+     "ru": "жить",
+     "forms": {
+      "ich": "wohne",
+      "du": "wohnst",
+      "er/sie": "wohnt",
+      "sie/Sie": "wohnen"
+     },
+     "given": [
+      "ich"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Wir wohnen jetzt zusammen in Berlin.",
+     "ru": "Мы теперь живём вместе в Берлине."
+    },
+    {
+     "type": "dictation",
+     "text": "Wo wohnst du?",
+     "accept": [
+      "Wo wohnst du"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Где живёт семья?",
+    "turns": [
+     {
+      "bot": "Wo wohnst du?",
+      "ru": "Где ты живёшь?",
+      "replies": [
+       {
+        "de": "Ich wohne in Berlin.",
+        "ok": true
+       },
+       {
+        "de": "Ich wohne aus Berlin.",
+        "ok": false,
+        "feedback": "aus — «откуда», а где живёшь: in Berlin."
+       }
+      ],
+      "keywords": [
+       [
+        "wohne",
+        "lebe",
+        "in"
+       ]
+      ]
+     },
+     {
+      "bot": "Und deine Eltern? Wo leben sie?",
+      "ru": "А твои родители? Где они живут?",
+      "replies": [
+       {
+        "de": "Sie leben in Sankt Petersburg.",
+        "ok": true
+       },
+       {
+        "de": "Sie lebt in Sankt Petersburg.",
+        "ok": false,
+        "feedback": "Родители — «они»: sie leben, с -en."
+       }
+      ],
+      "keywords": [
+       [
+        "leben",
+        "wohnen",
+        "in"
+       ]
+      ]
+     },
+     {
+      "bot": "Und dein Bruder?",
+      "ru": "А твой брат?",
+      "replies": [
+       {
+        "de": "Er wohnt jetzt in Kasan.",
+        "ok": true
+       },
+       {
+        "de": "Sie wohnt jetzt in Kasan.",
+        "ok": false,
+        "feedback": "Брат — «он»: er wohnt."
+       }
+      ],
+      "keywords": [
+       [
+        "er",
+        "wohnt",
+        "lebt"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02-l4",
+   "title": "Wir kommen aus Genf.",
+   "titleRu": "Мы из Женевы",
+   "goal": "Говорить о себе вдвоём и спрашивать пары: wir / ihr, все формы глагола.",
+   "textbook": {
+    "part": "C",
+    "pages": "26",
+    "tracks": [
+     "1.41"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о знакомстве в группе",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "betonung",
+   "rules": [
+    "konj-2",
+    "pronomen"
+   ],
+   "words": [
+    "wir",
+    "ihr-pl",
+    "sein-alle",
+    "kommen-alle",
+    "sprechen-alle",
+    "heissen-alle",
+    "freund",
+    "freundin",
+    "partner",
+    "partnerin"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "wir sind",
+       "мы есть"
+      ],
+      [
+       "ihr seid",
+       "вы (ребята) есть"
+      ],
+      [
+       "sie sind",
+       "они есть"
+      ],
+      [
+       "ihr kommt",
+       "вы приходите"
+      ],
+      [
+       "wir sprechen",
+       "мы говорим"
+      ]
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "sein",
+     "ru": "быть",
+     "forms": {
+      "ich": "bin",
+      "du": "bist",
+      "er/sie": "ist",
+      "wir": "sind",
+      "ihr": "seid",
+      "sie/Sie": "sind"
+     },
+     "given": [
+      "ich",
+      "er/sie"
+     ],
+     "rule": "konj-2"
+    },
+    {
+     "type": "conjugation",
+     "verb": "kommen",
+     "ru": "приходить, быть родом",
+     "forms": {
+      "ich": "komme",
+      "du": "kommst",
+      "er/sie": "kommt",
+      "wir": "kommen",
+      "ihr": "kommt",
+      "sie/Sie": "kommen"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "konj-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Wer ___ ihr?",
+     "options": [
+      "seid",
+      "sind",
+      "ist"
+     ],
+     "answer": 0,
+     "rule": "konj-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Wir ___ aus Genf.",
+     "options": [
+      "kommt",
+      "kommen",
+      "komme"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "text": "Woher ___ ihr? – Wir kommen aus Russland.",
+     "hint": "kommen",
+     "answers": [
+      "kommt"
+     ],
+     "rule": "konj-2"
+    },
+    {
+     "type": "fill",
+     "text": "Anna und Paul ___ Freunde.",
+     "hint": "sein",
+     "answers": [
+      "sind"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Er ___ Russisch und Deutsch.",
+     "hint": "sprechen",
+     "answers": [
+      "spricht"
+     ],
+     "explain": "sprechen: у er/sie e → i: er spricht."
+    },
+    {
+     "type": "order",
+     "ru": "Мы Антон и Мария. Мы из России.",
+     "answer": [
+      "Wir",
+      "sind",
+      "Anton und Maria.",
+      "Wir",
+      "kommen",
+      "aus Russland."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Вы говорите по-английски, ребята?",
+     "answer": [
+      "Sprecht",
+      "ihr",
+      "Englisch?"
+     ],
+     "verbIndex": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "Hallo! Wir sind Luca und Marta. Wir kommen aus Italien.",
+     "question": "Откуда Лука и Марта?",
+     "options": [
+      "из Испании",
+      "из Италии",
+      "из Франции"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Wir sind Anton und Maria. Wir kommen aus Russland.",
+     "ru": "Мы Антон и Мария. Мы из России."
+    },
+    {
+     "type": "translate",
+     "ru": "Кто вы, ребята? – Мы друзья.",
+     "accept": [
+      "Wer seid ihr? – Wir sind Freunde.",
+      "Wer seid ihr? Wir sind Freunde."
+     ],
+     "selfCheck": true
+    },
+    {
+     "type": "speak",
+     "text": "Woher kommt ihr?",
+     "ru": "Откуда вы (ребята)?"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как спросить пару незнакомых пожилых людей, откуда они?",
+     "options": [
+      "Woher kommt ihr?",
+      "Woher kommen Sie?",
+      "Woher kommst du?"
+     ],
+     "answer": 1,
+     "rule": "pronomen",
+     "explain": "Незнакомым — на «Вы» (Sie), даже если их двое."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Знакомство с парой на курсе",
+    "turns": [
+     {
+      "bot": "Hallo! Wer seid ihr?",
+      "ru": "Привет! Кто вы?",
+      "replies": [
+       {
+        "de": "Wir sind Anton und Maria.",
+        "ok": true
+       },
+       {
+        "de": "Wir seid Anton und Maria.",
+        "ok": false,
+        "feedback": "seid только с ihr. С wir: wir sind."
+       }
+      ],
+      "keywords": [
+       [
+        "wir",
+        "sind"
+       ]
+      ]
+     },
+     {
+      "bot": "Woher kommt ihr?",
+      "ru": "Откуда вы?",
+      "replies": [
+       {
+        "de": "Wir kommen aus Russland. Und ihr?",
+        "ok": true
+       },
+       {
+        "de": "Wir kommt aus Russland.",
+        "ok": false,
+        "feedback": "wir + -en: wir kommen."
+       }
+      ],
+      "keywords": [
+       [
+        "kommen",
+        "aus",
+        "russland"
+       ]
+      ]
+     },
+     {
+      "bot": "Wir kommen aus Italien. Sprecht ihr Italienisch?",
+      "ru": "Мы из Италии. Вы говорите по-итальянски?",
+      "replies": [
+       {
+        "de": "Nein, wir sprechen Russisch, Deutsch und ein bisschen Englisch.",
+        "ok": true
+       },
+       {
+        "de": "Nein, wir spricht Russisch.",
+        "ok": false,
+        "feedback": "spricht — для er/sie. С wir: sprechen."
+       }
+      ],
+      "keywords": [
+       [
+        "sprechen",
+        "nein",
+        "russisch",
+        "englisch",
+        "deutsch"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02-l5",
+   "title": "Zahlen und Personalien",
+   "titleRu": "Числа и личные данные",
+   "goal": "Считать до 20, назвать телефон и возраст, заполнить анкету: haben.",
+   "textbook": {
+    "part": "D",
+    "pages": "27",
+    "tracks": [
+     "1.42",
+     "1.43",
+     "1.44"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии с числами и анкетами",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "z-zw",
+   "rules": [
+    "zahlen-20",
+    "haben"
+   ],
+   "words": [
+    "haben",
+    "alt",
+    "wie-alt",
+    "jahr",
+    "telefonnummer",
+    "ledig",
+    "verheiratet",
+    "geschieden",
+    "geboren",
+    "wohnort",
+    "formular",
+    "alter",
+    "zwoelf",
+    "zwanzig"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "drei",
+       "3"
+      ],
+      [
+       "sieben",
+       "7"
+      ],
+      [
+       "zwölf",
+       "12"
+      ],
+      [
+       "sechzehn",
+       "16"
+      ],
+      [
+       "zwanzig",
+       "20"
+      ],
+      [
+       "elf",
+       "11"
+      ]
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "siebzehn",
+     "question": "Какое число?",
+     "options": [
+      "7",
+      "17",
+      "70"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "null eins sieben sechs, zwölf, zwanzig",
+     "question": "Какой номер?",
+     "options": [
+      "0176 12 20",
+      "0176 20 12",
+      "0167 12 20"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "text": "16 = ___",
+     "hint": "напишите словом",
+     "answers": [
+      "sechzehn"
+     ],
+     "rule": "zahlen-20",
+     "explain": "В sechzehn s выпадает. Так же siebzehn без en."
+    },
+    {
+     "type": "conjugation",
+     "verb": "haben",
+     "ru": "иметь",
+     "forms": {
+      "ich": "habe",
+      "du": "hast",
+      "er/sie": "hat",
+      "wir": "haben",
+      "ihr": "habt",
+      "sie/Sie": "haben"
+     },
+     "given": [
+      "ich",
+      "wir"
+     ],
+     "rule": "haben"
+    },
+    {
+     "type": "fill",
+     "text": "___ du Kinder?",
+     "hint": "haben",
+     "answers": [
+      "Hast"
+     ],
+     "rule": "haben"
+    },
+    {
+     "type": "fill",
+     "text": "Maria ___ zwei Söhne.",
+     "hint": "haben",
+     "answers": [
+      "hat"
+     ],
+     "rule": "haben"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «мне 30 лет»?",
+     "options": [
+      "Ich habe 30 Jahre.",
+      "Ich bin 30 Jahre alt.",
+      "Ich bin 30 Jahre."
+     ],
+     "answer": 1,
+     "rule": "haben",
+     "explain": "Возраст — через sein и alt: Ich bin … Jahre alt."
+    },
+    {
+     "type": "order",
+     "ru": "Сколько лет твоей дочке?",
+     "answer": [
+      "Wie",
+      "alt",
+      "ist",
+      "deine Tochter?"
+     ],
+     "verbIndex": 2
+    },
+    {
+     "type": "reading",
+     "title": "Formular",
+     "lines": [
+      "Familienname: Petrova",
+      "Vorname: Olga",
+      "Heimatland: Russland",
+      "Wohnort: Hamburg",
+      "Telefonnummer: 0176 18 12 20",
+      "Familienstand: verheiratet",
+      "Kinder: ja, zwei (vier und sieben Jahre alt)"
+     ],
+     "questions": [
+      {
+       "q": "Где живёт Ольга?",
+       "options": [
+        "в России",
+        "в Гамбурге",
+        "в Вене"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Ольга замужем?",
+       "options": [
+        "да",
+        "нет",
+        "разведена"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Сколько лет младшему ребёнку?",
+       "options": [
+        "4",
+        "7",
+        "14"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich bin verheiratet und habe ein Kind.",
+     "ru": "Я женат (замужем), у меня один ребёнок."
+    },
+    {
+     "type": "translate",
+     "ru": "У тебя есть дети? – Нет.",
+     "accept": [
+      "Hast du Kinder? – Nein.",
+      "Hast du Kinder? Nein.",
+      "Hast du Kinder? - Nein."
+     ]
+    },
+    {
+     "type": "dictation",
+     "text": "Ich bin zwanzig Jahre alt.",
+     "accept": [
+      "Ich bin 20 Jahre alt."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Meine Telefonnummer ist null eins sieben sechs, zwölf, zwanzig.",
+     "ru": "Мой номер: 0176 12 20."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Анкета в языковой школе",
+    "turns": [
+     {
+      "bot": "Wie ist Ihr Familienname?",
+      "ru": "Ваша фамилия?",
+      "replies": [
+       {
+        "de": "Mein Familienname ist Ivanov.",
+        "ok": true
+       },
+       {
+        "de": "Ich heiße Familienname Ivanov.",
+        "ok": false,
+        "feedback": "Проще: Mein Familienname ist … или просто фамилию."
+       }
+      ],
+      "keywords": [
+       [
+        "familienname",
+        "ist",
+        "ivanov",
+        "name"
+       ]
+      ]
+     },
+     {
+      "bot": "Sind Sie verheiratet?",
+      "ru": "Вы женаты?",
+      "replies": [
+       {
+        "de": "Ja, ich bin verheiratet.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe verheiratet.",
+        "ok": false,
+        "feedback": "verheiratet — состояние, говорим через sein: ich bin verheiratet."
+       }
+      ],
+      "keywords": [
+       [
+        "verheiratet",
+        "ledig",
+        "geschieden",
+        "ja",
+        "nein"
+       ]
+      ]
+     },
+     {
+      "bot": "Haben Sie Kinder?",
+      "ru": "У Вас есть дети?",
+      "replies": [
+       {
+        "de": "Nein.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe ein Kind.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich hat ein Kind.",
+        "ok": false,
+        "feedback": "hat — для er/sie. С ich: ich habe."
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "haben",
+        "kind",
+        "kinder",
+        "nein",
+        "ja"
+       ]
+      ]
+     },
+     {
+      "bot": "Und Ihre Telefonnummer?",
+      "ru": "А Ваш номер телефона?",
+      "replies": [
+       {
+        "de": "Null eins sieben sechs, zwölf, zwanzig.",
+        "ok": true
+       },
+       {
+        "de": "Ich bin null eins sieben sechs.",
+        "ok": false,
+        "feedback": "Номер — это не «я есть». Скажите просто цифры или Meine Nummer ist …"
+       }
+      ],
+      "keywords": [
+       [
+        "null",
+        "eins",
+        "zwei",
+        "drei",
+        "vier",
+        "fünf",
+        "sechs",
+        "sieben",
+        "acht",
+        "neun",
+        "zehn",
+        "zwölf",
+        "zwanzig",
+        "nummer"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch02-l6",
+   "title": "Deutschsprachige Länder",
+   "titleRu": "Немецкоязычные страны + повторение",
+   "goal": "Прочитать рассказ о семье, назвать столицы D-A-CH, повторить главу.",
+   "textbook": {
+    "part": "E",
+    "pages": "28–29",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии глав «семья» для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "betonung",
+   "rules": [
+    "possessiv",
+    "konj-2",
+    "haben",
+    "in-stadt"
+   ],
+   "words": [
+    "hauptstadt",
+    "liegen",
+    "geschwister",
+    "enkel",
+    "enkelin",
+    "grosseltern",
+    "ehefrau",
+    "ihre-formal",
+    "richtig",
+    "falsch",
+    "heimatland",
+    "geburtsort"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "die Hauptstadt",
+       "столица"
+      ],
+      [
+       "die Geschwister",
+       "братья и сёстры"
+      ],
+      [
+       "der Enkel",
+       "внук"
+      ],
+      [
+       "die Großeltern",
+       "бабушка с дедушкой"
+      ],
+      [
+       "richtig",
+       "верно"
+      ],
+      [
+       "falsch",
+       "неверно"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Wien ist die Hauptstadt von …",
+     "options": [
+      "Deutschland",
+      "Österreich",
+      "der Schweiz"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choice",
+     "prompt": "Berlin liegt in …",
+     "options": [
+      "Deutschland",
+      "Österreich",
+      "der Schweiz"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choice",
+     "prompt": "Bern ist die Hauptstadt von …",
+     "options": [
+      "Österreich",
+      "der Schweiz",
+      "Deutschland"
+     ],
+     "answer": 1,
+     "explain": "Не Цюрих и не Женева: столица Швейцарии — Берн."
+    },
+    {
+     "type": "reading",
+     "title": "Familie Weber",
+     "lines": [
+      "Hallo! Ich heiße Peter Weber.",
+      "Ich bin 62 Jahre alt und verheiratet.",
+      "Meine Frau heißt Luise. Wir leben in Stuttgart.",
+      "Wir haben zwei Kinder: Jonas und Julia.",
+      "Jonas lebt in Köln. Er ist ledig.",
+      "Julia ist verheiratet und hat eine Tochter, Mia. Mia ist vier.",
+      "Julia und ihre Familie leben in Basel, in der Schweiz."
+     ],
+     "questions": [
+      {
+       "q": "Где живут Петер и Луиза?",
+       "options": [
+        "в Кёльне",
+        "в Штутгарте",
+        "в Базеле"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Йонас женат?",
+       "options": [
+        "да",
+        "нет",
+        "разведён"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Кто такая Миа для Петера?",
+       "options": [
+        "дочь",
+        "внучка",
+        "сестра"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "hauptstadt",
+      "enkel",
+      "enkelin",
+      "heimatland",
+      "geburtsort",
+      "grosseltern"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Herr Weber, ist das ___ Enkelin? (Ваша)",
+     "hint": "Ihr / Ihre",
+     "answers": [
+      "Ihre"
+     ],
+     "rule": "possessiv"
+    },
+    {
+     "type": "fill",
+     "text": "Wo ___ Salzburg? – In Österreich.",
+     "hint": "liegen",
+     "answers": [
+      "liegt"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Мой брат живёт в Швейцарии.",
+     "answer": [
+      "Mein Bruder",
+      "lebt",
+      "in",
+      "der Schweiz."
+     ],
+     "verbIndex": 1,
+     "rule": "in-stadt"
+    },
+    {
+     "type": "listen_choice",
+     "text": "Wir haben drei Kinder und zwei Enkel.",
+     "question": "Сколько внуков?",
+     "options": [
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Ich habe zwei Brüder.",
+     "ru": "У меня два брата."
+    },
+    {
+     "type": "translate",
+     "ru": "Мы живём в Германии, а мои родители — в России.",
+     "accept": [
+      "Wir leben in Deutschland, aber meine Eltern leben in Russland.",
+      "Wir wohnen in Deutschland, aber meine Eltern wohnen in Russland.",
+      "Wir leben in Deutschland und meine Eltern in Russland."
+     ],
+     "selfCheck": true
+    },
+    {
+     "type": "speak",
+     "text": "Das sind meine Großeltern. Sie leben in Kasan.",
+     "ru": "Это мои бабушка и дедушка. Они живут в Казани."
+    },
+    {
+     "type": "dictation",
+     "text": "Wo liegt Linz?",
+     "accept": [
+      "Wo liegt Linz"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Расскажи о своей семье",
+    "turns": [
+     {
+      "bot": "Hast du Geschwister?",
+      "ru": "У тебя есть братья, сёстры?",
+      "replies": [
+       {
+        "de": "Ja, ich habe zwei Schwestern.",
+        "ok": true
+       },
+       {
+        "de": "Nein.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich bin eine Schwester.",
+        "ok": false,
+        "feedback": "«У меня есть» — ich habe, а не ich bin."
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "schwester",
+        "bruder",
+        "geschwister",
+        "nein"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wo leben deine Eltern?",
+      "ru": "А где живут твои родители?",
+      "replies": [
+       {
+        "de": "Sie leben in Russland.",
+        "ok": true
+       },
+       {
+        "de": "Sie lebt aus Russland.",
+        "ok": false,
+        "feedback": "Родители — они: sie leben. Где — in Russland."
+       }
+      ],
+      "keywords": [
+       [
+        "leben",
+        "wohnen",
+        "in"
+       ]
+      ]
+     },
+     {
+      "bot": "Und du? Bist du verheiratet?",
+      "ru": "А ты? Ты женат / замужем?",
+      "replies": [
+       {
+        "de": "Ja, ich bin verheiratet.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe verheiratet.",
+        "ok": false,
+        "feedback": "Семейное положение — через sein: ich bin verheiratet."
+       }
+      ],
+      "keywords": [
+       [
+        "verheiratet",
+        "ledig",
+        "ja",
+        "nein",
+        "bin"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
