@@ -232,6 +232,33 @@
           "zwar"
         ]
       ]
+    },
+    {
+      "id": "komposita",
+      "title": "Ударение в сложных словах",
+      "tip": "В сложном слове главное ударение падает на первую часть: KÜHLschrank, SCHLAFzimmer, WOHNzimmer, BAdewanne. Вторая часть звучит чуть слабее, но гласные в ней не «съедаем»: Kühl-schrank, а не Кюльшр'нк. Потренируйтесь хлопать в ладоши на первом слоге.",
+      "examples": [
+        "Kühlschrank",
+        "Schlafzimmer",
+        "Wohnzimmer",
+        "Schreibtisch",
+        "Waschmaschine",
+        "Badewanne"
+      ],
+      "pairs": [
+        [
+          "Küche",
+          "Kuchen"
+        ],
+        [
+          "Bad",
+          "Bett"
+        ],
+        [
+          "Stuhl",
+          "Stühle"
+        ]
+      ]
     }
   ]
 }
