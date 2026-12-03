@@ -50,9 +50,9 @@ function checkGerman(where, text, names) {
     const n = nouns.get(noun);
     if (!n) continue;
     if (art !== n.article && !(art === 'die' && noun === n.plural)) {
-      // «aus der Schweiz» и т. п. — датив женского рода допустим после aus
-      const before = text.slice(Math.max(0, m.index - 4), m.index).toLowerCase();
-      if (art === 'der' && n.article === 'die' && before.includes('aus')) continue;
+      // «aus der Schweiz», «in der Nacht», «mit der Familie» — датив женского рода после предлога
+      const before = text.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
+      if (art === 'der' && n.article === 'die' && /\b(aus|in|mit|von|bei|nach|zu)\s+$/.test(before)) continue;
       err(where, `артикль «${art} ${m[2]}», а в словаре ${n.article}`);
     }
   }

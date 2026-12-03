@@ -1,0 +1,2654 @@
+{
+ "id": "ch05",
+ "number": 5,
+ "title": "Mein Tag",
+ "titleRu": "Мой день",
+ "textbook": "Schritte International Neu A1.1, Lektion 5, стр. 58–69",
+ "names": [
+  "Anna",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Lili",
+  "Lara",
+  "Jonas",
+  "Julia",
+  "Mia",
+  "Leon",
+  "Kim",
+  "Felix",
+  "Robert",
+  "Berlin",
+  "Hamburg",
+  "Wien",
+  "Köln",
+  "München",
+  "Kasan",
+  "Café",
+  "Sonne",
+  "Fernsehturm",
+  "Pergamonmuseum",
+  "Spree",
+  "Tierpark",
+  "Stadtmuseum"
+ ],
+ "words": [
+  {
+   "id": "aufstehen",
+   "de": "aufstehen",
+   "ru": "вставать",
+   "pos": "verb",
+   "forms": [
+    "stehe auf",
+    "stehst auf",
+    "steht auf",
+    "stehen auf"
+   ]
+  },
+  {
+   "id": "fruehstuecken",
+   "de": "frühstücken",
+   "ru": "завтракать",
+   "pos": "verb",
+   "forms": [
+    "frühstücke",
+    "frühstückst",
+    "frühstückt",
+    "frühstücken"
+   ]
+  },
+  {
+   "id": "arbeiten",
+   "de": "arbeiten",
+   "ru": "работать",
+   "pos": "verb",
+   "forms": [
+    "arbeite",
+    "arbeitest",
+    "arbeitet",
+    "arbeiten"
+   ]
+  },
+  {
+   "id": "einkaufen",
+   "de": "einkaufen",
+   "ru": "делать покупки",
+   "pos": "verb",
+   "forms": [
+    "kaufe ein",
+    "kaufst ein",
+    "kauft ein",
+    "kaufen ein"
+   ]
+  },
+  {
+   "id": "aufraeumen",
+   "de": "aufräumen",
+   "ru": "убирать (комнату)",
+   "pos": "verb",
+   "forms": [
+    "räume auf",
+    "räumst auf",
+    "räumt auf",
+    "räumen auf"
+   ]
+  },
+  {
+   "id": "fernsehen",
+   "de": "fernsehen",
+   "ru": "смотреть телевизор",
+   "pos": "verb",
+   "forms": [
+    "sehe fern",
+    "siehst fern",
+    "sieht fern",
+    "sehen fern"
+   ]
+  },
+  {
+   "id": "anrufen",
+   "de": "anrufen",
+   "ru": "звонить (кому-то)",
+   "pos": "verb",
+   "forms": [
+    "rufe an",
+    "rufst an",
+    "ruft an",
+    "rufen an"
+   ]
+  },
+  {
+   "id": "anfangen",
+   "de": "anfangen",
+   "ru": "начинаться, начинать",
+   "pos": "verb",
+   "forms": [
+    "fange an",
+    "fängst an",
+    "fängt an",
+    "fangen an"
+   ]
+  },
+  {
+   "id": "schlafen",
+   "de": "schlafen",
+   "ru": "спать",
+   "pos": "verb",
+   "forms": [
+    "schlafe",
+    "schläfst",
+    "schläft",
+    "schlafen"
+   ]
+  },
+  {
+   "id": "lernen",
+   "de": "lernen",
+   "ru": "учить, учиться",
+   "pos": "verb",
+   "forms": [
+    "lerne",
+    "lernst",
+    "lernt",
+    "lernen"
+   ]
+  },
+  {
+   "id": "spielen",
+   "de": "spielen",
+   "ru": "играть",
+   "pos": "verb",
+   "forms": [
+    "spiele",
+    "spielst",
+    "spielt",
+    "spielen"
+   ]
+  },
+  {
+   "id": "gehen",
+   "de": "gehen",
+   "ru": "идти, ходить",
+   "pos": "verb",
+   "forms": [
+    "gehe",
+    "gehst",
+    "geht",
+    "gehen"
+   ]
+  },
+  {
+   "id": "hoeren",
+   "de": "hören",
+   "ru": "слушать, слышать",
+   "pos": "verb",
+   "forms": [
+    "höre",
+    "hörst",
+    "hört",
+    "hören"
+   ]
+  },
+  {
+   "id": "spazieren-gehen",
+   "de": "spazieren gehen",
+   "ru": "гулять",
+   "pos": "phrase",
+   "forms": [
+    "spazieren"
+   ]
+  },
+  {
+   "id": "sport-machen",
+   "de": "Sport machen",
+   "ru": "заниматься спортом",
+   "pos": "phrase"
+  },
+  {
+   "id": "sport",
+   "de": "Sport",
+   "ru": "спорт",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "musik",
+   "de": "Musik",
+   "ru": "музыка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "ins-bett",
+   "de": "ins Bett gehen",
+   "ru": "ложиться спать",
+   "pos": "phrase",
+   "forms": [
+    "ins"
+   ]
+  },
+  {
+   "id": "kino",
+   "de": "Kino",
+   "ru": "кино(театр)",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Kinos"
+  },
+  {
+   "id": "film",
+   "de": "Film",
+   "ru": "фильм",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Filme"
+  },
+  {
+   "id": "party",
+   "de": "Party",
+   "ru": "вечеринка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Partys"
+  },
+  {
+   "id": "deutschkurs",
+   "de": "Deutschkurs",
+   "ru": "курс немецкого",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Deutschkurse"
+  },
+  {
+   "id": "kurs-w",
+   "de": "Kurs",
+   "ru": "курс",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Kurse"
+  },
+  {
+   "id": "arbeit",
+   "de": "Arbeit",
+   "ru": "работа",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Arbeiten"
+  },
+  {
+   "id": "zeit",
+   "de": "Zeit",
+   "ru": "время",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Zeiten"
+  },
+  {
+   "id": "hast-du-zeit",
+   "de": "Hast du Zeit?",
+   "ru": "У тебя есть время?",
+   "pos": "phrase"
+  },
+  {
+   "id": "das-passt",
+   "de": "Das passt.",
+   "ru": "Подходит. Мне удобно.",
+   "pos": "phrase",
+   "forms": [
+    "passt"
+   ]
+  },
+  {
+   "id": "uhr",
+   "de": "Uhr",
+   "ru": "часы; … часов",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Uhren"
+  },
+  {
+   "id": "wie-spaet",
+   "de": "Wie spät ist es?",
+   "ru": "Который час?",
+   "pos": "phrase",
+   "forms": [
+    "spät"
+   ]
+  },
+  {
+   "id": "wie-viel-uhr",
+   "de": "Wie viel Uhr ist es?",
+   "ru": "Который час?",
+   "pos": "phrase"
+  },
+  {
+   "id": "viertel",
+   "de": "Viertel",
+   "ru": "четверть",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Viertel"
+  },
+  {
+   "id": "halb",
+   "de": "halb",
+   "ru": "половина (halb drei = 2:30)",
+   "pos": "func"
+  },
+  {
+   "id": "vor",
+   "de": "vor",
+   "ru": "без (о времени); перед",
+   "pos": "func"
+  },
+  {
+   "id": "nach",
+   "de": "nach",
+   "ru": "после, … минут после",
+   "pos": "func"
+  },
+  {
+   "id": "kurz",
+   "de": "kurz",
+   "ru": "коротко; почти (kurz vor)",
+   "pos": "adj"
+  },
+  {
+   "id": "gleich",
+   "de": "gleich",
+   "ru": "сейчас, вот-вот",
+   "pos": "func"
+  },
+  {
+   "id": "erst",
+   "de": "erst",
+   "ru": "только (ещё рано)",
+   "pos": "func"
+  },
+  {
+   "id": "schon",
+   "de": "schon",
+   "ru": "уже",
+   "pos": "func"
+  },
+  {
+   "id": "wann",
+   "de": "wann",
+   "ru": "когда",
+   "pos": "func"
+  },
+  {
+   "id": "um",
+   "de": "um",
+   "ru": "в (во сколько)",
+   "pos": "func"
+  },
+  {
+   "id": "am",
+   "de": "am",
+   "ru": "в (день, часть дня)",
+   "pos": "func"
+  },
+  {
+   "id": "von-bis",
+   "de": "von … bis",
+   "ru": "с … до",
+   "pos": "func",
+   "forms": [
+    "von",
+    "bis"
+   ]
+  },
+  {
+   "id": "frueh",
+   "de": "früh",
+   "ru": "рано",
+   "pos": "adj"
+  },
+  {
+   "id": "spaet",
+   "de": "spät",
+   "ru": "поздно",
+   "pos": "adj"
+  },
+  {
+   "id": "jeden-tag",
+   "de": "jeden Tag",
+   "ru": "каждый день",
+   "pos": "phrase",
+   "forms": [
+    "jeden"
+   ]
+  },
+  {
+   "id": "immer",
+   "de": "immer",
+   "ru": "всегда",
+   "pos": "func"
+  },
+  {
+   "id": "montag",
+   "de": "Montag",
+   "ru": "понедельник",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Montage"
+  },
+  {
+   "id": "dienstag",
+   "de": "Dienstag",
+   "ru": "вторник",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Dienstage"
+  },
+  {
+   "id": "mittwoch",
+   "de": "Mittwoch",
+   "ru": "среда",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Mittwoche"
+  },
+  {
+   "id": "donnerstag",
+   "de": "Donnerstag",
+   "ru": "четверг",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Donnerstage"
+  },
+  {
+   "id": "freitag",
+   "de": "Freitag",
+   "ru": "пятница",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Freitage"
+  },
+  {
+   "id": "samstag",
+   "de": "Samstag",
+   "ru": "суббота",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Samstage"
+  },
+  {
+   "id": "sonntag",
+   "de": "Sonntag",
+   "ru": "воскресенье",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Sonntage"
+  },
+  {
+   "id": "woche",
+   "de": "Woche",
+   "ru": "неделя",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Wochen"
+  },
+  {
+   "id": "wochenende",
+   "de": "Wochenende",
+   "ru": "выходные",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Wochenenden"
+  },
+  {
+   "id": "vormittag",
+   "de": "Vormittag",
+   "ru": "первая половина дня (до 12)",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Vormittage"
+  },
+  {
+   "id": "mittag",
+   "de": "Mittag",
+   "ru": "полдень, обед",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Mittage"
+  },
+  {
+   "id": "nachmittag",
+   "de": "Nachmittag",
+   "ru": "вторая половина дня",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Nachmittage"
+  },
+  {
+   "id": "oeffnungszeiten",
+   "de": "Öffnungszeiten",
+   "ru": "часы работы (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Öffnungszeiten"
+  },
+  {
+   "id": "geoeffnet",
+   "de": "geöffnet",
+   "ru": "открыто",
+   "pos": "adj"
+  },
+  {
+   "id": "geschlossen",
+   "de": "geschlossen",
+   "ru": "закрыто",
+   "pos": "adj"
+  },
+  {
+   "id": "taeglich",
+   "de": "täglich",
+   "ru": "ежедневно",
+   "pos": "adj"
+  },
+  {
+   "id": "museum",
+   "de": "Museum",
+   "ru": "музей",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Museen"
+  },
+  {
+   "id": "schiff",
+   "de": "Schiff",
+   "ru": "корабль, теплоход",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Schiffe"
+  },
+  {
+   "id": "tour",
+   "de": "Tour",
+   "ru": "экскурсия, поездка",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Touren"
+  },
+  {
+   "id": "mit-dem",
+   "de": "mit dem Schiff / mit dem Fahrrad",
+   "ru": "на теплоходе / на велосипеде",
+   "pos": "phrase"
+  },
+  {
+   "id": "fruehstueck",
+   "de": "Frühstück",
+   "ru": "завтрак",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Frühstücke"
+  },
+  {
+   "id": "idee",
+   "de": "Idee",
+   "ru": "идея",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Ideen"
+  },
+  {
+   "id": "lange",
+   "de": "lange",
+   "ru": "долго",
+   "pos": "func"
+  },
+  {
+   "id": "fahrrad",
+   "de": "Fahrrad",
+   "ru": "велосипед",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Fahrräder"
+  },
+  {
+   "id": "zahl-uhr",
+   "de": "zwanzig nach",
+   "ru": "время цифрами для объявлений",
+   "pos": "num",
+   "forms": [
+    "dreizehn",
+    "vierzehn",
+    "fünfzehn",
+    "sechzehn",
+    "siebzehn",
+    "achtzehn",
+    "neunzehn",
+    "dreißig",
+    "fünfundvierzig",
+    "einundzwanzig",
+    "zweiundzwanzig",
+    "dreiundzwanzig",
+    "vierundzwanzig"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "trennbar",
+   "title": "Глаголы с отделяемой приставкой",
+   "text": [
+    "У некоторых глаголов есть приставка, которая в предложении уходит в самый конец: aufstehen → Ich stehe früh auf.",
+    "Спрягаемая часть стоит на 2-м месте, приставка — последней. Вместе они образуют «рамку».",
+    "Частые приставки: auf-, ein-, an-, fern-. В словаре: auf|stehen.",
+    "Ударение всегда на приставке: AUFstehen, EINkaufen, FERNsehen."
+   ],
+   "table": {
+    "head": [
+     "инфинитив",
+     "2-е место",
+     "…",
+     "конец"
+    ],
+    "rows": [
+     [
+      "aufstehen",
+      "Lara steht",
+      "um sieben",
+      "auf."
+     ],
+     [
+      "einkaufen",
+      "Sie kauft",
+      "im Supermarkt",
+      "ein."
+     ],
+     [
+      "fernsehen",
+      "Er sieht",
+      "am Abend",
+      "fern."
+     ],
+     [
+      "anrufen",
+      "Ich rufe",
+      "meine Mutter",
+      "an."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Ich stehe jeden Tag um sechs Uhr auf.",
+     "ru": "Я каждый день встаю в шесть."
+    },
+    {
+     "de": "Paul räumt die Küche auf.",
+     "ru": "Пауль убирает кухню."
+    },
+    {
+     "de": "Wann rufst du deine Mutter an?",
+     "ru": "Когда ты позвонишь маме?"
+    }
+   ]
+  },
+  {
+   "id": "konj-3",
+   "title": "Особые глаголы этой главы",
+   "text": [
+    "arbeiten: основа на -t, поэтому вставляем -e-: du arbeitest, er arbeitet.",
+    "schlafen и anfangen меняют a → ä у du и er/sie: du schläfst, er schläft; der Kurs fängt an.",
+    "fernsehen меняет e → ie: du siehst fern, er sieht fern.",
+    "Остальное по обычной схеме: ich -e, wir/sie -en."
+   ],
+   "table": {
+    "head": [
+     "",
+     "arbeiten",
+     "schlafen",
+     "fernsehen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "arbeite",
+      "schlafe",
+      "sehe fern"
+     ],
+     [
+      "du",
+      "arbeitest",
+      "schläfst",
+      "siehst fern"
+     ],
+     [
+      "er/sie",
+      "arbeitet",
+      "schläft",
+      "sieht fern"
+     ],
+     [
+      "wir",
+      "arbeiten",
+      "schlafen",
+      "sehen fern"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Arbeitest du am Samstag?",
+     "ru": "Ты работаешь в субботу?"
+    },
+    {
+     "de": "Am Sonntag schläft Tim lange.",
+     "ru": "В воскресенье Тим долго спит."
+    },
+    {
+     "de": "Siehst du gern fern?",
+     "ru": "Ты любишь смотреть телевизор?"
+    }
+   ]
+  },
+  {
+   "id": "uhr-inoff",
+   "title": "Который час? (в разговоре)",
+   "text": [
+    "Вопрос: Wie spät ist es? или Wie viel Uhr ist es?",
+    "В разговоре используем 12 часов: 15:00 = drei (Uhr).",
+    "nach — после: Viertel nach drei (3:15), zehn nach drei (3:10). vor — без: Viertel vor vier (3:45), fünf vor vier (3:55).",
+    "halb + СЛЕДУЮЩИЙ час: halb vier = 3:30 («половина четвёртого», как в русском!)."
+   ],
+   "table": {
+    "head": [
+     "время",
+     "говорим"
+    ],
+    "rows": [
+     [
+      "3:00",
+      "drei (Uhr)"
+     ],
+     [
+      "3:10",
+      "zehn nach drei"
+     ],
+     [
+      "3:15",
+      "Viertel nach drei"
+     ],
+     [
+      "3:30",
+      "halb vier"
+     ],
+     [
+      "3:45",
+      "Viertel vor vier"
+     ],
+     [
+      "3:55",
+      "fünf vor vier"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wie spät ist es? – Es ist Viertel nach zwölf.",
+     "ru": "Который час? – Четверть первого."
+    },
+    {
+     "de": "Es ist schon halb neun!",
+     "ru": "Уже половина девятого!"
+    },
+    {
+     "de": "Ist es schon zwölf? – Nein, es ist erst Viertel vor zwölf.",
+     "ru": "Уже двенадцать? – Нет, только без четверти."
+    }
+   ]
+  },
+  {
+   "id": "uhr-off",
+   "title": "Официальное время",
+   "text": [
+    "По радио, в расписаниях, в объявлениях — 24 часа и минуты после слова Uhr.",
+    "19:30 = neunzehn Uhr dreißig. 8:15 = acht Uhr fünfzehn.",
+    "Одно и то же время: 19:30 = neunzehn Uhr dreißig (официально) = halb acht (в разговоре).",
+    "Uhr в единственном числе: drei Uhr, а не drei Uhren."
+   ],
+   "table": {
+    "head": [
+     "",
+     "официально",
+     "в разговоре"
+    ],
+    "rows": [
+     [
+      "8:30",
+      "acht Uhr dreißig",
+      "halb neun"
+     ],
+     [
+      "13:15",
+      "dreizehn Uhr fünfzehn",
+      "Viertel nach eins"
+     ],
+     [
+      "19:45",
+      "neunzehn Uhr fünfundvierzig",
+      "Viertel vor acht"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Das Museum ist von zehn Uhr bis achtzehn Uhr geöffnet.",
+     "ru": "Музей открыт с 10 до 18 часов."
+    },
+    {
+     "de": "Der Kurs fängt um achtzehn Uhr dreißig an.",
+     "ru": "Курс начинается в 18:30."
+    },
+    {
+     "de": "Montag bis Freitag geöffnet, Sonntag geschlossen.",
+     "ru": "Открыто с понедельника по пятницу, в воскресенье закрыто."
+    }
+   ]
+  },
+  {
+   "id": "zeit-praep",
+   "title": "Когда? am, um, von … bis",
+   "text": [
+    "um — точное время: um acht Uhr, um halb drei.",
+    "am — день и часть дня: am Montag, am Wochenende, am Morgen, am Abend. Но: in der Nacht.",
+    "von … bis — с … до: von Montag bis Freitag, von neun bis fünf.",
+    "Вопрос «когда?» — wann: Wann fängt der Kurs an?"
+   ],
+   "table": {
+    "head": [
+     "предлог",
+     "с чем",
+     "пример"
+    ],
+    "rows": [
+     [
+      "um",
+      "время",
+      "um 7 Uhr"
+     ],
+     [
+      "am",
+      "день недели",
+      "am Montag"
+     ],
+     [
+      "am",
+      "часть дня",
+      "am Abend"
+     ],
+     [
+      "in der",
+      "ночь",
+      "in der Nacht"
+     ],
+     [
+      "von … bis",
+      "промежуток",
+      "von 9 bis 17 Uhr"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Am Montag arbeite ich von acht bis vier.",
+     "ru": "В понедельник я работаю с восьми до четырёх."
+    },
+    {
+     "de": "Wann fängt die Party an? – Um sieben.",
+     "ru": "Когда начинается вечеринка? – В семь."
+    },
+    {
+     "de": "In der Nacht schlafe ich.",
+     "ru": "Ночью я сплю."
+    }
+   ]
+  },
+  {
+   "id": "verb-zweit-2",
+   "title": "Глагол на 2-м месте, даже если начать с времени",
+   "text": [
+    "Предложение можно начать не с подлежащего, а со времени. Глагол всё равно остаётся на 2-м месте, а подлежащее встаёт сразу после него.",
+    "Robert macht am Nachmittag Sport. → Am Nachmittag macht Robert Sport.",
+    "Частая ошибка: «Am Abend ich sehe fern». Правильно: Am Abend sehe ich fern.",
+    "Отделяемая приставка всё равно в конце: Am Morgen stehe ich früh auf."
+   ],
+   "table": {
+    "head": [
+     "1",
+     "2 (глагол)",
+     "3",
+     "…"
+    ],
+    "rows": [
+     [
+      "Ich",
+      "stehe",
+      "um sechs",
+      "auf."
+     ],
+     [
+      "Um sechs",
+      "stehe",
+      "ich",
+      "auf."
+     ],
+     [
+      "Am Abend",
+      "sieht",
+      "Paul",
+      "fern."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Am Wochenende schlafe ich lange.",
+     "ru": "На выходных я долго сплю."
+    },
+    {
+     "de": "Um acht Uhr frühstücken wir.",
+     "ru": "В восемь мы завтракаем."
+    },
+    {
+     "de": "Heute räume ich die Wohnung auf.",
+     "ru": "Сегодня я убираю квартиру."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch05-l1",
+   "title": "Ich räume mein Zimmer auf.",
+   "titleRu": "Я убираю свою комнату",
+   "goal": "Рассказать, что делаешь за день: глаголы с отделяемой приставкой.",
+   "textbook": {
+    "part": "A",
+    "pages": "60",
+    "tracks": [
+     "2.9"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о распорядке дня",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "praefix",
+   "rules": [
+    "trennbar",
+    "konj-3"
+   ],
+   "words": [
+    "aufstehen",
+    "fruehstuecken",
+    "arbeiten",
+    "einkaufen",
+    "aufraeumen",
+    "fernsehen",
+    "anrufen",
+    "frueh",
+    "jeden-tag",
+    "immer"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "aufstehen",
+       "вставать"
+      ],
+      [
+       "einkaufen",
+       "делать покупки"
+      ],
+      [
+       "aufräumen",
+       "убирать"
+      ],
+      [
+       "fernsehen",
+       "смотреть ТВ"
+      ],
+      [
+       "anrufen",
+       "звонить"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Lara ___ früh ___.",
+     "options": [
+      "aufsteht … –",
+      "steht … auf",
+      "steht auf … –"
+     ],
+     "answer": 1,
+     "rule": "trennbar",
+     "explain": "Приставка уходит в конец: Lara steht früh auf."
+    },
+    {
+     "type": "choice",
+     "prompt": "Er ___ am Abend fern.",
+     "options": [
+      "seht",
+      "sieht",
+      "siehst"
+     ],
+     "answer": 1,
+     "rule": "konj-3"
+    },
+    {
+     "type": "fill",
+     "text": "Ich räume die Küche ___.",
+     "hint": "приставка",
+     "answers": [
+      "auf"
+     ],
+     "rule": "trennbar"
+    },
+    {
+     "type": "fill",
+     "text": "Sie kauft im Supermarkt ___.",
+     "hint": "приставка",
+     "answers": [
+      "ein"
+     ],
+     "rule": "trennbar"
+    },
+    {
+     "type": "fill",
+     "text": "Du ___ sehr viel. (arbeiten)",
+     "hint": "du …",
+     "answers": [
+      "arbeitest"
+     ],
+     "rule": "konj-3"
+    },
+    {
+     "type": "order",
+     "ru": "Я встаю рано.",
+     "answer": [
+      "Ich",
+      "stehe",
+      "früh",
+      "auf."
+     ],
+     "verbIndex": 1,
+     "rule": "trennbar"
+    },
+    {
+     "type": "order",
+     "ru": "Мария звонит своей маме.",
+     "answer": [
+      "Maria",
+      "ruft",
+      "ihre Mutter",
+      "an."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Tim steht früh auf und frühstückt. Dann räumt er die Küche auf.",
+     "question": "Что Тим делает после завтрака?",
+     "options": [
+      "смотрит ТВ",
+      "убирает кухню",
+      "звонит маме"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Ich stehe jeden Tag früh auf.",
+     "ru": "Я каждый день встаю рано."
+    },
+    {
+     "type": "translate",
+     "ru": "Ты смотришь телевизор?",
+     "accept": [
+      "Siehst du fern?"
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "fernsehen",
+     "ru": "смотреть телевизор",
+     "forms": {
+      "ich": "sehe fern",
+      "du": "siehst fern",
+      "er/sie": "sieht fern",
+      "wir": "sehen fern"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "konj-3"
+    },
+    {
+     "type": "speak",
+     "text": "Paul kauft im Supermarkt ein.",
+     "ru": "Пауль делает покупки в супермаркете."
+    },
+    {
+     "type": "dictation",
+     "text": "Ich räume auf.",
+     "accept": [
+      "Ich raeume auf."
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Что ты делаешь сегодня?",
+    "turns": [
+     {
+      "bot": "Was machst du heute?",
+      "ru": "Что ты сегодня делаешь?",
+      "replies": [
+       {
+        "de": "Ich räume die Wohnung auf.",
+        "ok": true
+       },
+       {
+        "de": "Ich aufräume die Wohnung.",
+        "ok": false,
+        "feedback": "Приставка уходит в конец: ich räume … auf."
+       }
+      ],
+      "keywords": [
+       [
+        "räume",
+        "kaufe",
+        "koche",
+        "arbeite",
+        "auf",
+        "ein"
+       ]
+      ]
+     },
+     {
+      "bot": "Und am Abend?",
+      "ru": "А вечером?",
+      "replies": [
+       {
+        "de": "Am Abend sehe ich fern.",
+        "ok": true
+       },
+       {
+        "de": "Am Abend ich sehe fern.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Am Abend sehe ich fern."
+       }
+      ],
+      "keywords": [
+       [
+        "sehe",
+        "fern",
+        "koche",
+        "schlafe",
+        "lerne"
+       ]
+      ]
+     },
+     {
+      "bot": "Stehst du gern früh auf?",
+      "ru": "Ты любишь рано вставать?",
+      "replies": [
+       {
+        "de": "Nein, ich stehe nicht gern früh auf.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich stehe gern früh auf.",
+        "ok": true
+       },
+       {
+        "de": "Nein, ich nicht gern aufstehe.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте, приставка в конце: ich stehe nicht gern früh auf."
+       }
+      ],
+      "keywords": [
+       [
+        "stehe",
+        "auf",
+        "gern",
+        "nein",
+        "ja"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05-l2",
+   "title": "Wie spät ist es jetzt?",
+   "titleRu": "Который час?",
+   "goal": "Спросить и назвать время в разговоре: halb, Viertel, vor, nach.",
+   "textbook": {
+    "part": "B",
+    "pages": "61",
+    "tracks": [
+     "2.10",
+     "2.11",
+     "2.12",
+     "2.13",
+     "2.14"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии про время",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "intonation",
+   "rules": [
+    "uhr-inoff"
+   ],
+   "words": [
+    "uhr",
+    "wie-spaet",
+    "wie-viel-uhr",
+    "viertel",
+    "halb",
+    "vor",
+    "nach",
+    "kurz",
+    "gleich",
+    "erst",
+    "schon"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "halb vier",
+       "3:30"
+      ],
+      [
+       "Viertel nach drei",
+       "3:15"
+      ],
+      [
+       "Viertel vor vier",
+       "3:45"
+      ],
+      [
+       "zehn nach drei",
+       "3:10"
+      ],
+      [
+       "fünf vor vier",
+       "3:55"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Сколько это: halb acht?",
+     "options": [
+      "8:30",
+      "7:30",
+      "8:00"
+     ],
+     "answer": 1,
+     "rule": "uhr-inoff",
+     "explain": "halb + следующий час: половина восьмого = 7:30."
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать 9:45?",
+     "options": [
+      "Viertel nach neun",
+      "Viertel vor zehn",
+      "halb zehn"
+     ],
+     "answer": 1,
+     "rule": "uhr-inoff"
+    },
+    {
+     "type": "listen_choice",
+     "text": "Es ist zwanzig nach elf.",
+     "question": "Который час?",
+     "options": [
+      "10:40",
+      "11:20",
+      "11:40"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Es ist kurz vor zwölf.",
+     "question": "Который час?",
+     "options": [
+      "около 11:58",
+      "12:05",
+      "11:30"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "text": "5:30 = halb ___",
+     "hint": "число",
+     "answers": [
+      "sechs"
+     ],
+     "rule": "uhr-inoff"
+    },
+    {
+     "type": "fill",
+     "text": "2:15 = Viertel ___ zwei",
+     "hint": "vor / nach",
+     "answers": [
+      "nach"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Который час? – Уже половина девятого.",
+     "answer": [
+      "Wie",
+      "spät",
+      "ist",
+      "es?",
+      "Es",
+      "ist",
+      "schon",
+      "halb neun."
+     ],
+     "verbIndex": 2
+    },
+    {
+     "type": "order",
+     "ru": "Нет, только без четверти двенадцать.",
+     "answer": [
+      "Nein,",
+      "es",
+      "ist",
+      "erst",
+      "Viertel vor zwölf."
+     ],
+     "verbIndex": 2
+    },
+    {
+     "type": "speak",
+     "text": "Wie spät ist es?",
+     "ru": "Который час?"
+    },
+    {
+     "type": "translate",
+     "ru": "Сейчас четверть пятого.",
+     "accept": [
+      "Es ist Viertel nach vier.",
+      "Es ist jetzt Viertel nach vier.",
+      "Jetzt ist es Viertel nach vier."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Es ist gleich zwölf.",
+     "ru": "Сейчас будет двенадцать."
+    },
+    {
+     "type": "dictation",
+     "text": "Es ist halb drei.",
+     "accept": [
+      "Es ist halb drei"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Ist es schon zwölf?",
+     "audio": true,
+     "options": [
+      "Nein, es ist erst Viertel vor zwölf.",
+      "Nein, ich bin zwölf.",
+      "Ja, ich habe zwölf."
+     ],
+     "answer": 0
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Утром в спешке",
+    "turns": [
+     {
+      "bot": "Wie spät ist es?",
+      "ru": "Который час?",
+      "replies": [
+       {
+        "de": "Es ist Viertel nach sieben.",
+        "ok": true
+       },
+       {
+        "de": "Es ist sieben Uhr fünfzehn.",
+        "ok": true
+       },
+       {
+        "de": "Ich bin sieben.",
+        "ok": false,
+        "feedback": "Время — es ist …: Es ist Viertel nach sieben."
+       }
+      ],
+      "keywords": [
+       [
+        "es",
+        "ist",
+        "uhr",
+        "viertel",
+        "halb",
+        "nach",
+        "vor"
+       ]
+      ]
+     },
+     {
+      "bot": "Was? Ist es schon halb acht?",
+      "ru": "Что? Уже половина восьмого?",
+      "replies": [
+       {
+        "de": "Nein, es ist erst Viertel nach sieben.",
+        "ok": true
+       },
+       {
+        "de": "Nein, es ist halb sieben.",
+        "ok": false,
+        "feedback": "Это 6:30, а только что было 7:15. Скажите: es ist erst Viertel nach sieben."
+       }
+      ],
+      "keywords": [
+       [
+        "nein",
+        "erst",
+        "viertel",
+        "sieben"
+       ]
+      ]
+     },
+     {
+      "bot": "Gut! Dann frühstücken wir.",
+      "ru": "Хорошо! Тогда завтракаем.",
+      "replies": [
+       {
+        "de": "Super, ich habe Hunger!",
+        "ok": true
+       },
+       {
+        "de": "Gute Nacht!",
+        "ok": false,
+        "feedback": "Утром? Скажите Super! или Ich habe Hunger!"
+       }
+      ],
+      "keywords": [
+       [
+        "super",
+        "hunger",
+        "gut",
+        "ja",
+        "toll"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05-l3",
+   "title": "Wann fängt der Deutschkurs an?",
+   "titleRu": "Когда начинается курс?",
+   "goal": "Назвать дни недели и договориться о времени: am, um, von … bis.",
+   "textbook": {
+    "part": "C",
+    "pages": "62",
+    "tracks": [
+     "2.15",
+     "2.16"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии про неделю и встречи",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "praefix",
+   "rules": [
+    "zeit-praep",
+    "konj-3"
+   ],
+   "words": [
+    "montag",
+    "dienstag",
+    "mittwoch",
+    "donnerstag",
+    "freitag",
+    "samstag",
+    "sonntag",
+    "woche",
+    "wochenende",
+    "wann",
+    "um",
+    "am",
+    "von-bis",
+    "anfangen",
+    "deutschkurs",
+    "party",
+    "film",
+    "hast-du-zeit",
+    "das-passt"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "montag",
+      "freitag",
+      "woche",
+      "wochenende",
+      "deutschkurs",
+      "party",
+      "zeit"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "Montag",
+       "понедельник"
+      ],
+      [
+       "Mittwoch",
+       "среда"
+      ],
+      [
+       "Donnerstag",
+       "четверг"
+      ],
+      [
+       "Samstag",
+       "суббота"
+      ],
+      [
+       "Sonntag",
+       "воскресенье"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Der Kurs ist ___ Montag.",
+     "options": [
+      "um",
+      "am",
+      "in"
+     ],
+     "answer": 1,
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "choice",
+     "prompt": "Der Kurs fängt ___ sechs Uhr an.",
+     "options": [
+      "um",
+      "am",
+      "von"
+     ],
+     "answer": 0,
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "fill",
+     "text": "Ich arbeite von Montag ___ Freitag.",
+     "hint": "до",
+     "answers": [
+      "bis"
+     ],
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "fill",
+     "text": "Wann ___ der Film an?",
+     "hint": "anfangen",
+     "answers": [
+      "fängt"
+     ],
+     "rule": "konj-3"
+    },
+    {
+     "type": "order",
+     "ru": "Когда начинается курс немецкого?",
+     "answer": [
+      "Wann",
+      "fängt",
+      "der Deutschkurs",
+      "an?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "В пятницу я устраиваю вечеринку.",
+     "answer": [
+      "Am Freitag",
+      "mache",
+      "ich",
+      "eine Party."
+     ],
+     "verbIndex": 1,
+     "rule": "verb-zweit-2"
+    },
+    {
+     "type": "listen_choice",
+     "text": "Der Deutschkurs ist von Montag bis Donnerstag, von halb sieben bis acht.",
+     "question": "По каким дням курс?",
+     "options": [
+      "пн–чт",
+      "пн–пт",
+      "вт–чт"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Hast du am Samstag Zeit?",
+     "ru": "У тебя есть время в субботу?"
+    },
+    {
+     "type": "translate",
+     "ru": "Вечеринка начинается в семь.",
+     "accept": [
+      "Die Party fängt um sieben an.",
+      "Die Party fängt um sieben Uhr an.",
+      "Um sieben fängt die Party an."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Um sieben? Das passt. Ich komme gern.",
+     "ru": "В семь? Мне подходит. С удовольствием приду."
+    },
+    {
+     "type": "dictation",
+     "text": "Am Wochenende habe ich Zeit.",
+     "accept": [
+      "Am Wochenende habe ich Zeit"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «в выходные»?",
+     "options": [
+      "um Wochenende",
+      "am Wochenende",
+      "im Wochenende"
+     ],
+     "answer": 1,
+     "rule": "zeit-praep"
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Приглашение на вечеринку",
+    "turns": [
+     {
+      "bot": "Ich mache am Freitag eine Party. Hast du Zeit?",
+      "ru": "Я устраиваю вечеринку в пятницу. У тебя есть время?",
+      "replies": [
+       {
+        "de": "Am Freitag? Wann fängt die Party an?",
+        "ok": true
+       },
+       {
+        "de": "Am Freitag? Wann fängt die Party?",
+        "ok": false,
+        "feedback": "anfangen — приставка an в конце: Wann fängt die Party an?"
+       }
+      ],
+      "keywords": [
+       [
+        "wann",
+        "fängt",
+        "an",
+        "ja",
+        "zeit"
+       ]
+      ]
+     },
+     {
+      "bot": "Um sieben.",
+      "ru": "В семь.",
+      "replies": [
+       {
+        "de": "Das passt. Ich komme gern!",
+        "ok": true
+       },
+       {
+        "de": "Am sieben? Gut.",
+        "ok": false,
+        "feedback": "Со временем — um: um sieben."
+       }
+      ],
+      "keywords": [
+       [
+        "passt",
+        "komme",
+        "gern",
+        "gut",
+        "super"
+       ]
+      ]
+     },
+     {
+      "bot": "Super! Und hast du am Samstag auch Zeit?",
+      "ru": "Супер! А в субботу у тебя тоже есть время?",
+      "replies": [
+       {
+        "de": "Nein, am Samstag arbeite ich.",
+        "ok": true
+       },
+       {
+        "de": "Nein, am Samstag ich arbeite.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: am Samstag arbeite ich."
+       }
+      ],
+      "keywords": [
+       [
+        "arbeite",
+        "nein",
+        "ja",
+        "samstag",
+        "zeit"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05-l4",
+   "title": "Tageszeiten",
+   "titleRu": "Время суток",
+   "goal": "Рассказать о своём дне по частям: am Morgen, am Nachmittag… и глагол на 2-м месте.",
+   "textbook": {
+    "part": "D",
+    "pages": "63",
+    "tracks": [
+     "2.17"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о распорядке дня",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "intonation",
+   "rules": [
+    "verb-zweit-2",
+    "zeit-praep"
+   ],
+   "words": [
+    "vormittag",
+    "mittag",
+    "nachmittag",
+    "schlafen",
+    "lernen",
+    "spielen",
+    "gehen",
+    "hoeren",
+    "musik",
+    "sport",
+    "sport-machen",
+    "spazieren-gehen",
+    "ins-bett",
+    "kino"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "vormittag",
+      "mittag",
+      "nachmittag",
+      "musik",
+      "sport",
+      "kino"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "am Vormittag",
+       "до обеда"
+      ],
+      [
+       "am Mittag",
+       "в обед"
+      ],
+      [
+       "am Nachmittag",
+       "после обеда"
+      ],
+      [
+       "am Abend",
+       "вечером"
+      ],
+      [
+       "in der Nacht",
+       "ночью"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как правильно?",
+     "options": [
+      "Am Abend ich höre Musik.",
+      "Am Abend höre ich Musik.",
+      "Am Abend Musik ich höre."
+     ],
+     "answer": 1,
+     "rule": "verb-zweit-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Ночью: ___ Nacht",
+     "options": [
+      "am",
+      "in der",
+      "um"
+     ],
+     "answer": 1,
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "fill",
+     "text": "Am Nachmittag ___ Robert Sport.",
+     "hint": "machen",
+     "answers": [
+      "macht"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Am Morgen ___ ich spazieren.",
+     "hint": "gehen",
+     "answers": [
+      "gehe"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "После обеда я учу немецкий.",
+     "answer": [
+      "Am Nachmittag",
+      "lerne",
+      "ich",
+      "Deutsch."
+     ],
+     "verbIndex": 1,
+     "rule": "verb-zweit-2"
+    },
+    {
+     "type": "order",
+     "ru": "В одиннадцать я ложусь спать.",
+     "answer": [
+      "Um elf Uhr",
+      "gehe",
+      "ich",
+      "ins Bett."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Am Vormittag arbeitet Robert. Am Abend geht er ins Kino.",
+     "question": "Что Роберт делает вечером?",
+     "options": [
+      "работает",
+      "идёт в кино",
+      "спит"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Am Abend höre ich Musik.",
+     "ru": "Вечером я слушаю музыку."
+    },
+    {
+     "type": "translate",
+     "ru": "В воскресенье я долго сплю.",
+     "accept": [
+      "Am Sonntag schlafe ich lange.",
+      "Ich schlafe am Sonntag lange."
+     ],
+     "selfCheck": true
+    },
+    {
+     "type": "conjugation",
+     "verb": "schlafen",
+     "ru": "спать",
+     "forms": {
+      "ich": "schlafe",
+      "du": "schläfst",
+      "er/sie": "schläft",
+      "wir": "schlafen"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "konj-3"
+    },
+    {
+     "type": "speak",
+     "text": "Am Mittag spiele ich mit Lili.",
+     "ru": "В обед я играю с Лили."
+    },
+    {
+     "type": "dictation",
+     "text": "Am Abend gehe ich ins Kino.",
+     "accept": [
+      "Am Abend gehe ich ins Kino"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Мой обычный день",
+    "turns": [
+     {
+      "bot": "Wann stehst du auf?",
+      "ru": "Когда ты встаёшь?",
+      "replies": [
+       {
+        "de": "Ich stehe um sieben Uhr auf.",
+        "ok": true
+       },
+       {
+        "de": "Um sieben Uhr ich stehe auf.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Um sieben Uhr stehe ich auf."
+       }
+      ],
+      "keywords": [
+       [
+        "stehe",
+        "auf",
+        "um",
+        "uhr"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was machst du am Nachmittag?",
+      "ru": "А что ты делаешь после обеда?",
+      "replies": [
+       {
+        "de": "Am Nachmittag arbeite ich.",
+        "ok": true
+       },
+       {
+        "de": "Am Nachmittag lerne ich Deutsch.",
+        "ok": true
+       },
+       {
+        "de": "Am Nachmittag ich arbeite.",
+        "ok": false,
+        "feedback": "Начали со времени — глагол сразу после: arbeite ich."
+       }
+      ],
+      "keywords": [
+       [
+        "arbeite",
+        "lerne",
+        "mache",
+        "gehe",
+        "spiele"
+       ]
+      ]
+     },
+     {
+      "bot": "Und am Abend?",
+      "ru": "А вечером?",
+      "replies": [
+       {
+        "de": "Am Abend sehe ich fern und gehe um elf ins Bett.",
+        "ok": true
+       },
+       {
+        "de": "Am Abend ich fernsehe.",
+        "ok": false,
+        "feedback": "Am Abend sehe ich fern: глагол вторым, приставка в конце."
+       }
+      ],
+      "keywords": [
+       [
+        "sehe",
+        "fern",
+        "koche",
+        "bett",
+        "höre",
+        "musik"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05-l5",
+   "title": "Ein Tag in Berlin",
+   "titleRu": "День в Берлине",
+   "goal": "Понять часы работы и официальное время, спланировать день.",
+   "textbook": {
+    "part": "E",
+    "pages": "64–65",
+    "tracks": [
+     "2.18",
+     "2.19",
+     "2.20",
+     "2.21"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о городе и времени",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "intonation",
+   "rules": [
+    "uhr-off",
+    "zeit-praep"
+   ],
+   "words": [
+    "oeffnungszeiten",
+    "geoeffnet",
+    "geschlossen",
+    "taeglich",
+    "museum",
+    "schiff",
+    "tour",
+    "fahrrad",
+    "mit-dem",
+    "fruehstueck",
+    "idee",
+    "zahl-uhr",
+    "kurs-w",
+    "arbeit"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "geöffnet",
+       "открыто"
+      ],
+      [
+       "geschlossen",
+       "закрыто"
+      ],
+      [
+       "täglich",
+       "ежедневно"
+      ],
+      [
+       "die Öffnungszeiten",
+       "часы работы"
+      ],
+      [
+       "das Museum",
+       "музей"
+      ]
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "neunzehn Uhr dreißig",
+     "question": "Какое время?",
+     "options": [
+      "9:30",
+      "19:30",
+      "19:03"
+     ],
+     "answer": 1,
+     "rule": "uhr-off"
+    },
+    {
+     "type": "choice",
+     "prompt": "Официально 20:15 — это …",
+     "options": [
+      "zwanzig Uhr fünfzehn",
+      "Viertel nach zwanzig",
+      "fünfzehn nach acht"
+     ],
+     "answer": 0,
+     "rule": "uhr-off"
+    },
+    {
+     "type": "choice",
+     "prompt": "А в разговоре 20:15 — это …",
+     "options": [
+      "Viertel nach acht",
+      "Viertel vor acht",
+      "halb neun"
+     ],
+     "answer": 0,
+     "rule": "uhr-inoff"
+    },
+    {
+     "type": "reading",
+     "title": "Was ist los in Berlin?",
+     "lines": [
+      "Stadtmuseum: täglich von 10 bis 18 Uhr geöffnet, Montag geschlossen.",
+      "Café Sonne: Frühstück von 8 bis 12 Uhr, Montag bis Samstag. Sonntag geschlossen.",
+      "Tour mit dem Schiff: um 10.30, 13.00 und 15.30 Uhr.",
+      "Tour mit dem Fahrrad: Samstag und Sonntag um 11 Uhr."
+     ],
+     "questions": [
+      {
+       "q": "Можно ли сходить в музей в понедельник?",
+       "options": [
+        "да",
+        "нет"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Когда кафе закрыто?",
+       "options": [
+        "в понедельник",
+        "в воскресенье",
+        "в субботу"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Во сколько последняя поездка на теплоходе?",
+       "options": [
+        "13:00",
+        "15:30",
+        "18:00"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Das Museum ist von zehn ___ achtzehn Uhr geöffnet.",
+     "hint": "до",
+     "answers": [
+      "bis"
+     ],
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "order",
+     "ru": "Кафе в воскресенье закрыто.",
+     "answer": [
+      "Das Café",
+      "ist",
+      "am Sonntag",
+      "geschlossen."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Экскурсия начинается в 10:30.",
+     "answer": [
+      "Die Tour",
+      "fängt",
+      "um zehn Uhr dreißig",
+      "an."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "article",
+     "words": [
+      "museum",
+      "schiff",
+      "tour",
+      "fahrrad",
+      "oeffnungszeiten",
+      "arbeit"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Wann ist das Museum geöffnet?",
+     "ru": "Когда открыт музей?"
+    },
+    {
+     "type": "translate",
+     "ru": "Музей открыт ежедневно с 10 до 18 часов.",
+     "accept": [
+      "Das Museum ist täglich von zehn bis achtzehn Uhr geöffnet.",
+      "Das Museum ist täglich von 10 bis 18 Uhr geöffnet."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Um halb neun frühstücken wir im Café.",
+     "ru": "В половине девятого мы завтракаем в кафе."
+    },
+    {
+     "type": "dictation",
+     "text": "Am Montag geschlossen.",
+     "accept": [
+      "Am Montag geschlossen"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Планируем день в Берлине",
+    "turns": [
+     {
+      "bot": "Heute sind wir in Berlin! Was machen wir am Vormittag?",
+      "ru": "Сегодня мы в Берлине! Что делаем до обеда?",
+      "replies": [
+       {
+        "de": "Am Vormittag gehen wir ins Museum.",
+        "ok": true
+       },
+       {
+        "de": "Am Vormittag wir gehen ins Museum.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: gehen wir."
+       }
+      ],
+      "keywords": [
+       [
+        "museum",
+        "café",
+        "frühstücken",
+        "gehen",
+        "tour"
+       ]
+      ]
+     },
+     {
+      "bot": "Gute Idee! Wann ist das Museum geöffnet?",
+      "ru": "Хорошая идея! Когда открыт музей?",
+      "replies": [
+       {
+        "de": "Täglich von zehn bis achtzehn Uhr.",
+        "ok": true
+       },
+       {
+        "de": "Täglich am zehn bis achtzehn.",
+        "ok": false,
+        "feedback": "Промежуток — von … bis."
+       }
+      ],
+      "keywords": [
+       [
+        "von",
+        "bis",
+        "uhr",
+        "zehn",
+        "täglich"
+       ]
+      ]
+     },
+     {
+      "bot": "Und am Nachmittag?",
+      "ru": "А после обеда?",
+      "replies": [
+       {
+        "de": "Am Nachmittag machen wir eine Tour mit dem Schiff.",
+        "ok": true
+       },
+       {
+        "de": "Am Nachmittag machen wir eine Tour mit dem Fahrrad.",
+        "ok": true
+       },
+       {
+        "de": "Am Nachmittag wir machen eine Tour.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: machen wir."
+       }
+      ],
+      "keywords": [
+       [
+        "tour",
+        "schiff",
+        "fahrrad",
+        "machen",
+        "gehen"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch05-l6",
+   "title": "Meine Woche",
+   "titleRu": "Моя неделя + повторение",
+   "goal": "Рассказать о своей неделе, повторить время и отделяемые приставки.",
+   "textbook": {
+    "part": "Grammatik",
+    "pages": "66–67",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о распорядке дня для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "praefix",
+   "rules": [
+    "trennbar",
+    "verb-zweit-2",
+    "zeit-praep",
+    "uhr-inoff"
+   ],
+   "words": [
+    "spaet",
+    "lange"
+   ],
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Olgas Woche",
+     "lines": [
+      "Von Montag bis Freitag stehe ich um sechs Uhr auf.",
+      "Um halb acht fängt meine Arbeit an. Ich arbeite bis vier.",
+      "Am Dienstag und am Donnerstag lerne ich Deutsch. Der Kurs fängt um sechs an.",
+      "Am Freitag kaufe ich ein und am Abend sehe ich fern.",
+      "Am Wochenende schlafe ich lange und räume die Wohnung auf.",
+      "Am Sonntag rufe ich meine Mutter in Kasan an."
+     ],
+     "questions": [
+      {
+       "q": "Во сколько Ольга встаёт в будни?",
+       "options": [
+        "в 6",
+        "в 7:30",
+        "в 4"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Когда у неё курс немецкого?",
+       "options": [
+        "пн и ср",
+        "вт и чт",
+        "пт"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Что она делает в воскресенье?",
+       "options": [
+        "работает",
+        "звонит маме",
+        "ходит в кино"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Am Sonntag ___ ich meine Mutter ___.",
+     "options": [
+      "anrufe … –",
+      "rufe … an",
+      "rufe an … –"
+     ],
+     "answer": 1,
+     "rule": "trennbar"
+    },
+    {
+     "type": "choice",
+     "prompt": "10:30 в разговоре:",
+     "options": [
+      "halb zehn",
+      "halb elf",
+      "zehn dreißig nach"
+     ],
+     "answer": 1,
+     "rule": "uhr-inoff"
+    },
+    {
+     "type": "fill",
+     "text": "___ Wochenende schlafe ich lange.",
+     "hint": "предлог",
+     "answers": [
+      "Am"
+     ],
+     "rule": "zeit-praep"
+    },
+    {
+     "type": "fill",
+     "text": "Wann ___ du auf? (aufstehen)",
+     "hint": "du …",
+     "answers": [
+      "stehst"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "В субботу я убираю квартиру.",
+     "answer": [
+      "Am Samstag",
+      "räume",
+      "ich",
+      "die Wohnung",
+      "auf."
+     ],
+     "verbIndex": 1,
+     "rule": "verb-zweit-2"
+    },
+    {
+     "type": "order",
+     "ru": "Курс начинается в шесть.",
+     "answer": [
+      "Der Kurs",
+      "fängt",
+      "um sechs",
+      "an."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Es ist spät! Es ist schon halb zwölf. Ich gehe ins Bett.",
+     "question": "Который час?",
+     "options": [
+      "11:30",
+      "12:30",
+      "11:00"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Von Montag bis Freitag stehe ich früh auf.",
+     "ru": "С понедельника по пятницу я встаю рано."
+    },
+    {
+     "type": "translate",
+     "ru": "Когда ты встаёшь? – В половине седьмого.",
+     "accept": [
+      "Wann stehst du auf? – Um halb sieben.",
+      "Wann stehst du auf? Um halb sieben.",
+      "Wann stehst du auf? - Um halb sieben."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Am Wochenende schlafe ich lange.",
+     "ru": "На выходных я долго сплю."
+    },
+    {
+     "type": "dictation",
+     "text": "Er sieht am Abend fern.",
+     "accept": [
+      "Er sieht am Abend fern"
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "arbeiten",
+     "ru": "работать",
+     "forms": {
+      "ich": "arbeite",
+      "du": "arbeitest",
+      "er/sie": "arbeitet",
+      "wir": "arbeiten"
+     },
+     "given": [
+      "wir"
+     ],
+     "rule": "konj-3"
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "früh",
+       "рано"
+      ],
+      [
+       "spät",
+       "поздно"
+      ],
+      [
+       "immer",
+       "всегда"
+      ],
+      [
+       "jeden Tag",
+       "каждый день"
+      ],
+      [
+       "das Wochenende",
+       "выходные"
+      ]
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Расскажи о своей неделе",
+    "turns": [
+     {
+      "bot": "Arbeitest du am Montag?",
+      "ru": "Ты работаешь в понедельник?",
+      "replies": [
+       {
+        "de": "Ja, ich arbeite von Montag bis Freitag.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich arbeitet am Montag.",
+        "ok": false,
+        "feedback": "С ich — arbeite."
+       }
+      ],
+      "keywords": [
+       [
+        "arbeite",
+        "ja",
+        "nein",
+        "montag",
+        "freitag"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wann lernst du Deutsch?",
+      "ru": "А когда ты учишь немецкий?",
+      "replies": [
+       {
+        "de": "Am Abend lerne ich Deutsch.",
+        "ok": true
+       },
+       {
+        "de": "Am Abend ich lerne Deutsch.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Am Abend lerne ich Deutsch."
+       }
+      ],
+      "keywords": [
+       [
+        "lerne",
+        "deutsch",
+        "abend",
+        "jeden",
+        "am"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was machst du am Wochenende?",
+      "ru": "А что ты делаешь на выходных?",
+      "replies": [
+       {
+        "de": "Am Wochenende schlafe ich lange und kaufe ein.",
+        "ok": true
+       },
+       {
+        "de": "Am Wochenende ich schlafe lange.",
+        "ok": false,
+        "feedback": "Начали с времени — глагол вторым: schlafe ich."
+       }
+      ],
+      "keywords": [
+       [
+        "schlafe",
+        "kaufe",
+        "räume",
+        "gehe",
+        "koche",
+        "sehe",
+        "spiele"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

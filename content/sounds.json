@@ -259,6 +259,54 @@
           "Stühle"
         ]
       ]
+    },
+    {
+      "id": "praefix",
+      "title": "Ударение на приставке",
+      "tip": "У глаголов с отделяемой приставкой ударение всегда на приставке: AUFstehen, EINkaufen, FERNsehen, ANrufen. И когда приставка уходит в конец, она остаётся ударной: Ich stehe um sieben AUF. Последнее слово фразы звучит громко и чётко, не глотайте его.",
+      "examples": [
+        "aufstehen",
+        "einkaufen",
+        "fernsehen",
+        "anrufen",
+        "aufräumen",
+        "anfangen"
+      ],
+      "pairs": [
+        [
+          "auf",
+          "aus"
+        ],
+        [
+          "an",
+          "am"
+        ],
+        [
+          "ein",
+          "eins"
+        ]
+      ]
+    },
+    {
+      "id": "intonation",
+      "title": "Интонация вопроса",
+      "tip": "W-вопрос (Wann? Wo? Wie spät?) — голос в конце идёт ВНИЗ, как в утверждении: Wie spät ist es? ↘. Вопрос «да/нет» — голос в конце идёт ВВЕРХ: Hast du Zeit? ↗. Русскому уху W-вопрос с понижением кажется резким, но для немцев это нормально.",
+      "examples": [
+        "Wie spät ist es?",
+        "Hast du Zeit?",
+        "Wann fängt der Kurs an?",
+        "Kommst du?"
+      ],
+      "pairs": [
+        [
+          "Du kommst.",
+          "Du kommst?"
+        ],
+        [
+          "Es ist spät.",
+          "Ist es spät?"
+        ]
+      ]
     }
   ]
 }
