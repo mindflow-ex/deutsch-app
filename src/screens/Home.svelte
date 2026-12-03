@@ -3,7 +3,7 @@
   import { line } from '../mascots/mascots.js';
   import { profile, go } from '../lib/state.svelte.js';
   import { allLessons, lessonsById } from '../lib/content.js';
-  import { all, allKeys, dueCards, streak, get, today } from '../lib/db.js';
+  import { all, allKeys, dueCards, dueRules, streak, get, today } from '../lib/db.js';
   let next = $state(null);
   let due = $state(0);
   let days = $state(0);
@@ -15,7 +15,7 @@
     const done = new Set(keys.filter((_, i) => vals[i]?.done));
     doneCount = done.size;
     next = allLessons.find((l) => !done.has(l.id)) || null;
-    due = (await dueCards()).length;
+    due = (await dueCards()).length + (await dueRules()).length;
     days = await streak();
     todayMin = (await get('days', today()))?.minutes || 0;
   })();
