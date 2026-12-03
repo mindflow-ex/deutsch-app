@@ -1,0 +1,2547 @@
+{
+ "id": "ch04",
+ "number": 4,
+ "title": "Meine Wohnung",
+ "titleRu": "Моя квартира",
+ "textbook": "Schritte International Neu A1.1, Lektion 4, стр. 46–57",
+ "names": [
+  "Anna",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Lili",
+  "Lara",
+  "Jonas",
+  "Julia",
+  "Mia",
+  "Leon",
+  "Kim",
+  "Felix",
+  "Berlin",
+  "Hamburg",
+  "Wien",
+  "Leipzig",
+  "Köln",
+  "München",
+  "Kasan",
+  "Tel",
+  "WG",
+  "qm",
+  "Zi",
+  "Ikea"
+ ],
+ "words": [
+  {
+   "id": "wohnung",
+   "de": "Wohnung",
+   "ru": "квартира",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Wohnungen"
+  },
+  {
+   "id": "haus",
+   "de": "Haus",
+   "ru": "дом",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Häuser"
+  },
+  {
+   "id": "zimmer",
+   "de": "Zimmer",
+   "ru": "комната",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Zimmer"
+  },
+  {
+   "id": "wohnzimmer",
+   "de": "Wohnzimmer",
+   "ru": "гостиная",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Wohnzimmer"
+  },
+  {
+   "id": "schlafzimmer",
+   "de": "Schlafzimmer",
+   "ru": "спальня",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Schlafzimmer"
+  },
+  {
+   "id": "kinderzimmer",
+   "de": "Kinderzimmer",
+   "ru": "детская",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Kinderzimmer"
+  },
+  {
+   "id": "arbeitszimmer",
+   "de": "Arbeitszimmer",
+   "ru": "кабинет",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Arbeitszimmer"
+  },
+  {
+   "id": "kueche",
+   "de": "Küche",
+   "ru": "кухня",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Küchen"
+  },
+  {
+   "id": "bad",
+   "de": "Bad",
+   "ru": "ванная",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Bäder"
+  },
+  {
+   "id": "toilette",
+   "de": "Toilette",
+   "ru": "туалет",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Toiletten"
+  },
+  {
+   "id": "flur",
+   "de": "Flur",
+   "ru": "коридор, прихожая",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Flure"
+  },
+  {
+   "id": "balkon",
+   "de": "Balkon",
+   "ru": "балкон",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Balkone"
+  },
+  {
+   "id": "garten",
+   "de": "Garten",
+   "ru": "сад",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Gärten"
+  },
+  {
+   "id": "moebel",
+   "de": "Möbel",
+   "ru": "мебель (обычно мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Möbel"
+  },
+  {
+   "id": "schrank",
+   "de": "Schrank",
+   "ru": "шкаф",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Schränke"
+  },
+  {
+   "id": "kuehlschrank",
+   "de": "Kühlschrank",
+   "ru": "холодильник",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Kühlschränke"
+  },
+  {
+   "id": "tisch",
+   "de": "Tisch",
+   "ru": "стол",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Tische"
+  },
+  {
+   "id": "schreibtisch",
+   "de": "Schreibtisch",
+   "ru": "письменный стол",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Schreibtische"
+  },
+  {
+   "id": "stuhl",
+   "de": "Stuhl",
+   "ru": "стул",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Stühle"
+  },
+  {
+   "id": "bett",
+   "de": "Bett",
+   "ru": "кровать",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Betten"
+  },
+  {
+   "id": "sofa",
+   "de": "Sofa",
+   "ru": "диван",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Sofas"
+  },
+  {
+   "id": "sessel",
+   "de": "Sessel",
+   "ru": "кресло",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Sessel"
+  },
+  {
+   "id": "lampe",
+   "de": "Lampe",
+   "ru": "лампа",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Lampen"
+  },
+  {
+   "id": "teppich",
+   "de": "Teppich",
+   "ru": "ковёр",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Teppiche"
+  },
+  {
+   "id": "regal",
+   "de": "Regal",
+   "ru": "стеллаж, полка",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Regale"
+  },
+  {
+   "id": "herd",
+   "de": "Herd",
+   "ru": "плита",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Herde"
+  },
+  {
+   "id": "waschmaschine",
+   "de": "Waschmaschine",
+   "ru": "стиральная машина",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Waschmaschinen"
+  },
+  {
+   "id": "fernseher",
+   "de": "Fernseher",
+   "ru": "телевизор",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Fernseher"
+  },
+  {
+   "id": "dusche",
+   "de": "Dusche",
+   "ru": "душ",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Duschen"
+  },
+  {
+   "id": "badewanne",
+   "de": "Badewanne",
+   "ru": "ванна",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Badewannen"
+  },
+  {
+   "id": "computer",
+   "de": "Computer",
+   "ru": "компьютер",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Computer"
+  },
+  {
+   "id": "buch",
+   "de": "Buch",
+   "ru": "книга",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Bücher"
+  },
+  {
+   "id": "miete",
+   "de": "Miete",
+   "ru": "арендная плата",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Mieten"
+  },
+  {
+   "id": "monat",
+   "de": "Monat",
+   "ru": "месяц",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Monate"
+  },
+  {
+   "id": "quadratmeter",
+   "de": "Quadratmeter",
+   "ru": "квадратный метр (m²)",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Quadratmeter"
+  },
+  {
+   "id": "anzeige",
+   "de": "Anzeige",
+   "ru": "объявление",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Anzeigen"
+  },
+  {
+   "id": "farbe",
+   "de": "Farbe",
+   "ru": "цвет; краска",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Farben"
+  },
+  {
+   "id": "die-art",
+   "de": "die",
+   "ru": "определённый артикль ж. р. и мн. ч.",
+   "pos": "func"
+  },
+  {
+   "id": "das-art",
+   "de": "das",
+   "ru": "определённый артикль ср. р.",
+   "pos": "func"
+  },
+  {
+   "id": "hier-dort",
+   "de": "dort",
+   "ru": "там",
+   "pos": "func"
+  },
+  {
+   "id": "denn",
+   "de": "denn",
+   "ru": "же, а (смягчает вопрос)",
+   "pos": "func"
+  },
+  {
+   "id": "ganz",
+   "de": "ganz",
+   "ru": "вполне, совсем",
+   "pos": "func"
+  },
+  {
+   "id": "ziemlich",
+   "de": "ziemlich",
+   "ru": "довольно",
+   "pos": "func"
+  },
+  {
+   "id": "zu",
+   "de": "zu",
+   "ru": "слишком",
+   "pos": "func"
+  },
+  {
+   "id": "im",
+   "de": "im",
+   "ru": "в (in + dem)",
+   "pos": "func"
+  },
+  {
+   "id": "gross",
+   "de": "groß",
+   "ru": "большой",
+   "pos": "adj"
+  },
+  {
+   "id": "klein",
+   "de": "klein",
+   "ru": "маленький",
+   "pos": "adj"
+  },
+  {
+   "id": "neu",
+   "de": "neu",
+   "ru": "новый",
+   "pos": "adj"
+  },
+  {
+   "id": "hell",
+   "de": "hell",
+   "ru": "светлый",
+   "pos": "adj"
+  },
+  {
+   "id": "dunkel",
+   "de": "dunkel",
+   "ru": "тёмный",
+   "pos": "adj"
+  },
+  {
+   "id": "haesslich",
+   "de": "hässlich",
+   "ru": "некрасивый, уродливый",
+   "pos": "adj"
+  },
+  {
+   "id": "modern",
+   "de": "modern",
+   "ru": "современный",
+   "pos": "adj"
+  },
+  {
+   "id": "interessant",
+   "de": "interessant",
+   "ru": "интересный",
+   "pos": "adj"
+  },
+  {
+   "id": "bequem",
+   "de": "bequem",
+   "ru": "удобный",
+   "pos": "adj"
+  },
+  {
+   "id": "praktisch",
+   "de": "praktisch",
+   "ru": "практичный",
+   "pos": "adj"
+  },
+  {
+   "id": "weiss",
+   "de": "weiß",
+   "ru": "белый",
+   "pos": "adj"
+  },
+  {
+   "id": "schwarz",
+   "de": "schwarz",
+   "ru": "чёрный",
+   "pos": "adj"
+  },
+  {
+   "id": "rot",
+   "de": "rot",
+   "ru": "красный",
+   "pos": "adj"
+  },
+  {
+   "id": "blau",
+   "de": "blau",
+   "ru": "синий",
+   "pos": "adj"
+  },
+  {
+   "id": "gruen",
+   "de": "grün",
+   "ru": "зелёный",
+   "pos": "adj"
+  },
+  {
+   "id": "gelb",
+   "de": "gelb",
+   "ru": "жёлтый",
+   "pos": "adj"
+  },
+  {
+   "id": "braun",
+   "de": "braun",
+   "ru": "коричневый",
+   "pos": "adj"
+  },
+  {
+   "id": "grau",
+   "de": "grau",
+   "ru": "серый",
+   "pos": "adj"
+  },
+  {
+   "id": "gefallen",
+   "de": "gefallen",
+   "ru": "нравиться",
+   "pos": "verb",
+   "forms": [
+    "gefällt",
+    "gefallen"
+   ]
+  },
+  {
+   "id": "finden",
+   "de": "finden",
+   "ru": "находить; считать (мнение)",
+   "pos": "verb",
+   "forms": [
+    "finde",
+    "findest",
+    "findet",
+    "finden"
+   ]
+  },
+  {
+   "id": "suchen",
+   "de": "suchen",
+   "ru": "искать",
+   "pos": "verb",
+   "forms": [
+    "suche",
+    "suchst",
+    "sucht",
+    "suchen"
+   ]
+  },
+  {
+   "id": "wie-gefaellt",
+   "de": "Wie gefällt dir …?",
+   "ru": "Как тебе нравится …?",
+   "pos": "phrase"
+  },
+  {
+   "id": "schau-mal",
+   "de": "Schau mal!",
+   "ru": "Смотри!",
+   "pos": "phrase",
+   "forms": [
+    "schau",
+    "mal"
+   ]
+  },
+  {
+   "id": "tausend",
+   "de": "tausend",
+   "ru": "1000",
+   "pos": "num"
+  },
+  {
+   "id": "million",
+   "de": "Million",
+   "ru": "миллион",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Millionen"
+  },
+  {
+   "id": "zahl-100",
+   "de": "zweihundert",
+   "ru": "200 (сотни)",
+   "pos": "num",
+   "forms": [
+    "dreihundert",
+    "vierhundert",
+    "fünfhundert",
+    "sechshundert",
+    "siebenhundert",
+    "achthundert",
+    "neunhundert",
+    "hundertzwanzig",
+    "fünfhundertfünfzig",
+    "dreihundertfünfzig",
+    "zweitausend",
+    "zehntausend",
+    "hunderttausend",
+    "sechzigtausend",
+    "siebenhundertfünfzig",
+    "achthundertneunzig",
+    "achthundertfünfzig",
+    "eintausend"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "bestimmt",
+   "title": "Определённый артикль: der, das, die",
+   "text": [
+    "Когда предмет впервые упоминается — ein / eine. Когда уже известен — der / das / die.",
+    "ein Balkon → der Balkon, ein Bad → das Bad, eine Küche → die Küche.",
+    "Во множественном числе всегда die: die Zimmer, die Stühle.",
+    "Артикль учите вместе со словом: цвет карточки подскажет (синий der, зелёный das, красный die)."
+   ],
+   "table": {
+    "head": [
+     "",
+     "впервые",
+     "уже известно"
+    ],
+    "rows": [
+     [
+      "der",
+      "ein Balkon",
+      "der Balkon"
+     ],
+     [
+      "das",
+      "ein Bad",
+      "das Bad"
+     ],
+     [
+      "die",
+      "eine Küche",
+      "die Küche"
+     ],
+     [
+      "мн. ч.",
+      "Zimmer",
+      "die Zimmer"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Hier ist ein Balkon. Der Balkon ist groß.",
+     "ru": "Здесь есть балкон. Балкон большой."
+    },
+    {
+     "de": "Wo ist das Bad? – Das Bad ist dort.",
+     "ru": "Где ванная? – Ванная там."
+    },
+    {
+     "de": "Die Küche ist sehr schön.",
+     "ru": "Кухня очень красивая."
+    }
+   ]
+  },
+  {
+   "id": "hier-dort",
+   "title": "hier и dort",
+   "text": [
+    "hier — здесь (рядом со мной), dort — там (показываем рукой).",
+    "Вопрос «где?» — wo: Wo ist die Küche? – Hier. / Dort.",
+    "denn в вопросе делает его мягче и живее: Wo ist denn die Toilette? (А где же туалет?)"
+   ],
+   "examples": [
+    {
+     "de": "Hier ist das Wohnzimmer und dort ist die Küche.",
+     "ru": "Здесь гостиная, а там кухня."
+    },
+    {
+     "de": "Wo ist denn das Bad?",
+     "ru": "А где же ванная?"
+    },
+    {
+     "de": "Ist hier auch ein Balkon? – Ja, dort.",
+     "ru": "А здесь есть балкон? – Да, вон там."
+    }
+   ]
+  },
+  {
+   "id": "adj-sein",
+   "title": "Прилагательное после sein. er / es / sie для вещей",
+   "text": [
+    "После sein прилагательное не меняется: Das Zimmer ist groß. Die Küche ist groß. Die Zimmer sind groß.",
+    "Вещи заменяем по роду: der Balkon → er, das Bad → es, die Wohnung → sie, мн. ч. → sie.",
+    "Поэтому по-немецки о кухне говорят «она», об окне — «оно», как в русском (но род может не совпадать!).",
+    "Усилители: sehr (очень), ziemlich (довольно), ganz (вполне), zu (слишком)."
+   ],
+   "table": {
+    "head": [
+     "",
+     "предмет",
+     "заменяем"
+    ],
+    "rows": [
+     [
+      "der",
+      "der Tisch ist neu",
+      "er ist neu"
+     ],
+     [
+      "das",
+      "das Bad ist klein",
+      "es ist klein"
+     ],
+     [
+      "die",
+      "die Küche ist hell",
+      "sie ist hell"
+     ],
+     [
+      "мн. ч.",
+      "die Stühle sind alt",
+      "sie sind alt"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wie ist die Wohnung? – Sie ist hell und ziemlich groß.",
+     "ru": "Какая квартира? – Светлая и довольно большая."
+    },
+    {
+     "de": "Das Bad ist klein, aber es ist neu.",
+     "ru": "Ванная маленькая, но новая."
+    },
+    {
+     "de": "Der Balkon ist toll! Er ist sehr groß.",
+     "ru": "Балкон классный! Он очень большой."
+    }
+   ]
+  },
+  {
+   "id": "nicht-kein",
+   "title": "nicht или kein?",
+   "text": [
+    "kein — отрицает существительное с ein или без артикля: Das ist kein Balkon. Wir haben keine Küche.",
+    "nicht — отрицает всё остальное: прилагательное, глагол, существительное с der/das/die, имя.",
+    "Das Zimmer ist nicht groß. Das ist nicht die Küche, das ist das Bad.",
+    "nicht ставим перед прилагательным: nicht schön, nicht teuer."
+   ],
+   "table": {
+    "head": [
+     "отрицаем",
+     "как"
+    ],
+    "rows": [
+     [
+      "ein Balkon / Balkone",
+      "kein Balkon / keine Balkone"
+     ],
+     [
+      "groß",
+      "nicht groß"
+     ],
+     [
+      "die Küche",
+      "nicht die Küche"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Die Wohnung ist nicht teuer.",
+     "ru": "Квартира не дорогая."
+    },
+    {
+     "de": "Hier ist kein Balkon.",
+     "ru": "Здесь нет балкона."
+    },
+    {
+     "de": "Der Tisch gefällt mir nicht.",
+     "ru": "Стол мне не нравится."
+    }
+   ]
+  },
+  {
+   "id": "komposita",
+   "title": "Сложные слова",
+   "text": [
+    "Немцы склеивают слова: Kühl + Schrank = der Kühlschrank (холодильник = «холод-шкаф»).",
+    "Род и артикль — по последнему слову: das Kind + das Zimmer → das Kinderzimmer; der Schreib + der Tisch → der Schreibtisch.",
+    "Ударение — на первом слове: KÜHLschrank, SCHLAFzimmer, WOHNzimmer.",
+    "Перевод проще собирать с конца: Waschmaschine = машина для стирки."
+   ],
+   "table": {
+    "head": [
+     "слово 1",
+     "слово 2",
+     "вместе"
+    ],
+    "rows": [
+     [
+      "kühl",
+      "der Schrank",
+      "der Kühlschrank"
+     ],
+     [
+      "schlafen",
+      "das Zimmer",
+      "das Schlafzimmer"
+     ],
+     [
+      "waschen",
+      "die Maschine",
+      "die Waschmaschine"
+     ],
+     [
+      "die Bade-",
+      "die Wanne",
+      "die Badewanne"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Das Schlafzimmer ist klein.",
+     "ru": "Спальня маленькая."
+    },
+    {
+     "de": "Der Kühlschrank ist neu.",
+     "ru": "Холодильник новый."
+    },
+    {
+     "de": "Wo ist das Kinderzimmer?",
+     "ru": "Где детская?"
+    }
+   ]
+  },
+  {
+   "id": "gefallen",
+   "title": "Нравится: gefallen и finden",
+   "text": [
+    "Как в русском «мне нравится»: Der Tisch gefällt mir. (Стол нравится мне.)",
+    "Подлежащее — то, что нравится. Одна вещь — gefällt, несколько — gefallen: Die Stühle gefallen mir.",
+    "Вопрос: Wie gefällt dir das Sofa? (на «ты») / Wie gefällt Ihnen das Sofa? (на «Вы»)",
+    "Своё мнение: Ich finde das Sofa schön. — Я считаю диван красивым."
+   ],
+   "table": {
+    "head": [
+     "вопрос",
+     "ответ"
+    ],
+    "rows": [
+     [
+      "Wie gefällt dir der Teppich?",
+      "Gut. / Er gefällt mir nicht."
+     ],
+     [
+      "Wie gefallen dir die Stühle?",
+      "Sehr gut. Sie sind modern."
+     ],
+     [
+      "Wie findest du die Lampe?",
+      "Ich finde sie hässlich."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wie gefällt dir die Lampe? – Sehr gut!",
+     "ru": "Как тебе лампа? – Очень нравится!"
+    },
+    {
+     "de": "Die Stühle gefallen mir nicht.",
+     "ru": "Стулья мне не нравятся."
+    },
+    {
+     "de": "Ich finde das Sofa ganz schön.",
+     "ru": "По-моему, диван вполне красивый."
+    }
+   ]
+  },
+  {
+   "id": "zahlen-mio",
+   "title": "Числа до миллиона",
+   "text": [
+    "Сотни: (ein)hundert, zweihundert, dreihundert … Тысяча: (ein)tausend.",
+    "Большие числа пишутся одним словом: 350 = dreihundertfünfzig, 2000 = zweitausend.",
+    "1 000 000 = eine Million. В Германии тысячи отделяют точкой: 10.000 €.",
+    "В объявлениях: 3-Zi.-Wohnung = трёхкомнатная квартира, 60 m² = sechzig Quadratmeter."
+   ],
+   "examples": [
+    {
+     "de": "Die Miete ist siebenhundertfünfzig Euro.",
+     "ru": "Аренда — 750 евро."
+    },
+    {
+     "de": "Die Wohnung hat sechzig Quadratmeter.",
+     "ru": "Квартира 60 квадратных метров."
+    },
+    {
+     "de": "Das Sofa kostet dreihundertfünfzig Euro.",
+     "ru": "Диван стоит 350 евро."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch04-l1",
+   "title": "Das Bad ist dort.",
+   "titleRu": "Ванная — там",
+   "goal": "Назвать комнаты и показать квартиру: der / das / die, hier / dort.",
+   "textbook": {
+    "part": "A",
+    "pages": "48",
+    "tracks": [
+     "1.79"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о квартире",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "ch-ach",
+   "rules": [
+    "bestimmt",
+    "hier-dort"
+   ],
+   "words": [
+    "wohnung",
+    "haus",
+    "zimmer",
+    "wohnzimmer",
+    "schlafzimmer",
+    "kinderzimmer",
+    "arbeitszimmer",
+    "kueche",
+    "bad",
+    "toilette",
+    "flur",
+    "balkon",
+    "hier-dort",
+    "denn",
+    "die-art",
+    "das-art"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "wohnzimmer",
+      "schlafzimmer",
+      "kueche",
+      "bad",
+      "toilette",
+      "flur",
+      "balkon",
+      "haus"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "das Schlafzimmer",
+       "спальня"
+      ],
+      [
+       "das Wohnzimmer",
+       "гостиная"
+      ],
+      [
+       "die Küche",
+       "кухня"
+      ],
+      [
+       "der Flur",
+       "коридор"
+      ],
+      [
+       "das Bad",
+       "ванная"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Hier ist eine Küche. ___ Küche ist groß.",
+     "options": [
+      "Der",
+      "Das",
+      "Die"
+     ],
+     "answer": 2,
+     "rule": "bestimmt"
+    },
+    {
+     "type": "choice",
+     "prompt": "Hier ist ein Balkon. ___ Balkon ist schön.",
+     "options": [
+      "Der",
+      "Das",
+      "Die"
+     ],
+     "answer": 0,
+     "rule": "bestimmt"
+    },
+    {
+     "type": "fill",
+     "text": "Wo ist ___ Bad?",
+     "hint": "der / das / die",
+     "answers": [
+      "das"
+     ],
+     "rule": "bestimmt"
+    },
+    {
+     "type": "fill",
+     "text": "Wo ist denn ___ Toilette? – Dort.",
+     "hint": "der / das / die",
+     "answers": [
+      "die"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Здесь гостиная, а там кухня.",
+     "answer": [
+      "Hier",
+      "ist",
+      "das Wohnzimmer",
+      "und",
+      "dort",
+      "ist",
+      "die Küche."
+     ],
+     "verbIndex": 1,
+     "rule": "hier-dort"
+    },
+    {
+     "type": "order",
+     "ru": "А где же ванная?",
+     "answer": [
+      "Wo",
+      "ist",
+      "denn",
+      "das Bad?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Das ist das Kinderzimmer und hier ist das Arbeitszimmer.",
+     "question": "Какие комнаты назвали?",
+     "options": [
+      "детская и кабинет",
+      "спальня и кухня",
+      "ванная и коридор"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Wo ist denn die Küche?",
+     "ru": "А где же кухня?"
+    },
+    {
+     "type": "translate",
+     "ru": "Это мой дом. Сад там.",
+     "accept": [
+      "Das ist mein Haus. Der Garten ist dort.",
+      "Das ist mein Haus. Dort ist der Garten."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Hier ist das Schlafzimmer und dort ist das Bad.",
+     "ru": "Здесь спальня, а там ванная."
+    },
+    {
+     "type": "dictation",
+     "text": "Das Bad ist dort.",
+     "accept": [
+      "Das Bad ist dort"
+     ]
+    },
+    {
+     "type": "minimal_pair",
+     "words": [
+      "Dach",
+      "dich"
+     ],
+     "answer": 0,
+     "ru": [
+      "крыша",
+      "тебя"
+     ],
+     "explain": "После a, o, u — глубокое «х» (ach-Laut), после e, i — мягкое «хь» (ich-Laut)."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Показываем квартиру",
+    "turns": [
+     {
+      "bot": "Schön! Ist das die Küche?",
+      "ru": "Красиво! Это кухня?",
+      "replies": [
+       {
+        "de": "Nein, das ist das Wohnzimmer.",
+        "ok": true
+       },
+       {
+        "de": "Nein, das ist der Wohnzimmer.",
+        "ok": false,
+        "feedback": "Zimmer — das, и все «…zimmer» тоже: das Wohnzimmer."
+       }
+      ],
+      "keywords": [
+       [
+        "wohnzimmer",
+        "schlafzimmer",
+        "nein",
+        "das"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wo ist denn die Küche?",
+      "ru": "А где же кухня?",
+      "replies": [
+       {
+        "de": "Die Küche ist dort.",
+        "ok": true
+       },
+       {
+        "de": "Der Küche ist dort.",
+        "ok": false,
+        "feedback": "die Küche — женский род."
+       }
+      ],
+      "keywords": [
+       [
+        "dort",
+        "hier",
+        "küche"
+       ]
+      ]
+     },
+     {
+      "bot": "Ist hier auch ein Balkon?",
+      "ru": "А здесь есть балкон?",
+      "replies": [
+       {
+        "de": "Ja, natürlich! Der Balkon ist hier.",
+        "ok": true
+       },
+       {
+        "de": "Ja, die Balkon ist hier.",
+        "ok": false,
+        "feedback": "der Balkon — мужской род."
+       }
+      ],
+      "keywords": [
+       [
+        "balkon",
+        "ja",
+        "nein",
+        "hier",
+        "dort"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04-l2",
+   "title": "Das Zimmer ist sehr schön.",
+   "titleRu": "Комната очень красивая",
+   "goal": "Описать квартиру прилагательными и заменить вещи на er / es / sie.",
+   "textbook": {
+    "part": "B",
+    "pages": "49",
+    "tracks": [
+     "1.80"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о квартире",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "komposita",
+   "rules": [
+    "adj-sein",
+    "nicht-kein"
+   ],
+   "words": [
+    "gross",
+    "klein",
+    "neu",
+    "hell",
+    "dunkel",
+    "haesslich",
+    "modern",
+    "ziemlich",
+    "zu",
+    "ganz",
+    "garten"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "groß",
+       "большой"
+      ],
+      [
+       "klein",
+       "маленький"
+      ],
+      [
+       "hell",
+       "светлый"
+      ],
+      [
+       "dunkel",
+       "тёмный"
+      ],
+      [
+       "hässlich",
+       "некрасивый"
+      ],
+      [
+       "ziemlich",
+       "довольно"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Das Bad ist klein, aber ___ ist neu.",
+     "options": [
+      "er",
+      "es",
+      "sie"
+     ],
+     "answer": 1,
+     "rule": "adj-sein",
+     "explain": "das Bad → es."
+    },
+    {
+     "type": "choice",
+     "prompt": "Wie ist die Wohnung? – ___ ist hell.",
+     "options": [
+      "Er",
+      "Es",
+      "Sie"
+     ],
+     "answer": 2,
+     "rule": "adj-sein"
+    },
+    {
+     "type": "choice",
+     "prompt": "Der Garten ist toll! ___ ist sehr groß.",
+     "options": [
+      "Er",
+      "Es",
+      "Sie"
+     ],
+     "answer": 0,
+     "rule": "adj-sein"
+    },
+    {
+     "type": "fill",
+     "text": "Die Küche ist ___ schön. (не)",
+     "hint": "nicht / kein",
+     "answers": [
+      "nicht"
+     ],
+     "rule": "nicht-kein"
+    },
+    {
+     "type": "fill",
+     "text": "Hier ist ___ Balkon. (нет)",
+     "hint": "nicht / kein",
+     "answers": [
+      "kein"
+     ],
+     "rule": "nicht-kein"
+    },
+    {
+     "type": "order",
+     "ru": "Квартира довольно большая, но тёмная.",
+     "answer": [
+      "Die Wohnung",
+      "ist",
+      "ziemlich",
+      "groß,",
+      "aber",
+      "dunkel."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Комната не дорогая.",
+     "answer": [
+      "Das Zimmer",
+      "ist",
+      "nicht",
+      "teuer."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Die Wohnung ist schön und hell, aber sie ist zu teuer.",
+     "question": "В чём минус квартиры?",
+     "options": [
+      "тёмная",
+      "слишком дорогая",
+      "маленькая"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Das Zimmer ist klein, aber es ist hell.",
+     "ru": "Комната маленькая, но светлая."
+    },
+    {
+     "type": "translate",
+     "ru": "Кухня новая и очень современная.",
+     "accept": [
+      "Die Küche ist neu und sehr modern."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Die Wohnung ist nicht teuer.",
+     "ru": "Квартира не дорогая."
+    },
+    {
+     "type": "dictation",
+     "text": "Der Balkon ist sehr groß.",
+     "accept": [
+      "Der Balkon ist sehr gross."
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «здесь нет сада»?",
+     "options": [
+      "Hier ist nicht Garten.",
+      "Hier ist kein Garten.",
+      "Hier ist keine Garten."
+     ],
+     "answer": 1,
+     "rule": "nicht-kein"
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Новая квартира друга",
+    "turns": [
+     {
+      "bot": "Hallo! Wie ist deine Wohnung?",
+      "ru": "Привет! Какая у тебя квартира?",
+      "replies": [
+       {
+        "de": "Sie ist groß und hell.",
+        "ok": true
+       },
+       {
+        "de": "Er ist groß und hell.",
+        "ok": false,
+        "feedback": "die Wohnung → sie."
+       }
+      ],
+      "keywords": [
+       [
+        "groß",
+        "hell",
+        "klein",
+        "schön",
+        "dunkel",
+        "sie"
+       ]
+      ]
+     },
+     {
+      "bot": "Und das Bad?",
+      "ru": "А ванная?",
+      "replies": [
+       {
+        "de": "Es ist klein, aber neu.",
+        "ok": true
+       },
+       {
+        "de": "Sie ist klein, aber neu.",
+        "ok": false,
+        "feedback": "das Bad → es."
+       }
+      ],
+      "keywords": [
+       [
+        "es",
+        "klein",
+        "neu",
+        "groß",
+        "alt"
+       ]
+      ]
+     },
+     {
+      "bot": "Ist die Wohnung teuer?",
+      "ru": "Квартира дорогая?",
+      "replies": [
+       {
+        "de": "Nein, sie ist nicht teuer.",
+        "ok": true
+       },
+       {
+        "de": "Nein, sie ist kein teuer.",
+        "ok": false,
+        "feedback": "Прилагательное отрицаем через nicht."
+       }
+      ],
+      "keywords": [
+       [
+        "nicht",
+        "teuer",
+        "billig",
+        "nein",
+        "ja"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04-l3",
+   "title": "Die Möbel sind sehr schön.",
+   "titleRu": "Мебель очень красивая",
+   "goal": "Назвать мебель и технику, понять сложные слова.",
+   "textbook": {
+    "part": "C",
+    "pages": "50",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о квартире и мебели",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "komposita",
+   "rules": [
+    "komposita",
+    "bestimmt"
+   ],
+   "words": [
+    "moebel",
+    "schrank",
+    "kuehlschrank",
+    "tisch",
+    "stuhl",
+    "bett",
+    "sofa",
+    "sessel",
+    "lampe",
+    "teppich",
+    "regal",
+    "herd",
+    "waschmaschine",
+    "fernseher",
+    "dusche",
+    "badewanne"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "schrank",
+      "tisch",
+      "stuhl",
+      "bett",
+      "sofa",
+      "lampe",
+      "teppich",
+      "regal"
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "kuehlschrank",
+      "herd",
+      "waschmaschine",
+      "fernseher",
+      "dusche",
+      "badewanne",
+      "sessel"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Kühlschrank",
+       "холодильник"
+      ],
+      [
+       "der Herd",
+       "плита"
+      ],
+      [
+       "die Waschmaschine",
+       "стиральная машина"
+      ],
+      [
+       "der Fernseher",
+       "телевизор"
+      ],
+      [
+       "die Badewanne",
+       "ванна"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Kinder + Zimmer = ___ Kinderzimmer",
+     "options": [
+      "der",
+      "das",
+      "die"
+     ],
+     "answer": 1,
+     "rule": "komposita",
+     "explain": "Род по последнему слову: das Zimmer."
+    },
+    {
+     "type": "choice",
+     "prompt": "Schreib + Tisch = ___ Schreibtisch",
+     "options": [
+      "der",
+      "das",
+      "die"
+     ],
+     "answer": 0,
+     "rule": "komposita"
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: der Stuhl → die …",
+     "options": [
+      "Stuhls",
+      "Stühle",
+      "Stuhlen"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "text": "Der Kühlschrank ist neu. ___ ist weiß.",
+     "hint": "er / es / sie",
+     "answers": [
+      "Er"
+     ],
+     "rule": "adj-sein"
+    },
+    {
+     "type": "order",
+     "ru": "Кровать и шкаф в спальне.",
+     "answer": [
+      "Das Bett",
+      "und",
+      "der Schrank",
+      "sind",
+      "im Schlafzimmer."
+     ],
+     "verbIndex": 3
+    },
+    {
+     "type": "listen_choice",
+     "text": "Im Bad sind eine Dusche und eine Waschmaschine.",
+     "question": "Что есть в ванной?",
+     "options": [
+      "ванна и душ",
+      "душ и стиральная машина",
+      "плита"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Der Kühlschrank und der Herd sind neu.",
+     "ru": "Холодильник и плита новые."
+    },
+    {
+     "type": "translate",
+     "ru": "Диван новый, а кресло старое.",
+     "accept": [
+      "Das Sofa ist neu, aber der Sessel ist alt.",
+      "Das Sofa ist neu und der Sessel ist alt.",
+      "Das Sofa ist neu, der Sessel ist alt."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Die Möbel sind sehr schön.",
+     "ru": "Мебель очень красивая."
+    },
+    {
+     "type": "dictation",
+     "text": "Wo ist die Waschmaschine?",
+     "accept": [
+      "Wo ist die Waschmaschine"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Где ударение в Kühlschrank?",
+     "options": [
+      "KÜHLschrank",
+      "KühlSCHRANK"
+     ],
+     "answer": 0,
+     "rule": "komposita"
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Обставляем квартиру",
+    "turns": [
+     {
+      "bot": "Was brauchen wir für das Wohnzimmer?",
+      "ru": "Что нам нужно для гостиной?",
+      "replies": [
+       {
+        "de": "Wir brauchen ein Sofa und eine Lampe.",
+        "ok": true
+       },
+       {
+        "de": "Wir brauchen Sofa und Tisch.",
+        "ok": true
+       },
+       {
+        "de": "Wir brauchen ein Kühlschrank.",
+        "ok": false,
+        "feedback": "Холодильник в гостиную? Скорее Sofa, Tisch, Lampe."
+       }
+      ],
+      "keywords": [
+       [
+        "sofa",
+        "tisch",
+        "sessel",
+        "lampe",
+        "teppich",
+        "regal",
+        "fernseher"
+       ]
+      ]
+     },
+     {
+      "bot": "Und für die Küche?",
+      "ru": "А для кухни?",
+      "replies": [
+       {
+        "de": "Kühlschrank und Herd.",
+        "ok": true
+       },
+       {
+        "de": "Ein Bett.",
+        "ok": false,
+        "feedback": "Кровать на кухню? Назовите Kühlschrank, Herd, Tisch."
+       }
+      ],
+      "keywords": [
+       [
+        "kühlschrank",
+        "herd",
+        "tisch",
+        "stuhl",
+        "stühle"
+       ]
+      ]
+     },
+     {
+      "bot": "Und haben wir eine Waschmaschine?",
+      "ru": "А у нас есть стиральная машина?",
+      "replies": [
+       {
+        "de": "Nein, wir haben keine Waschmaschine.",
+        "ok": true
+       },
+       {
+        "de": "Nein, wir haben nicht Waschmaschine.",
+        "ok": false,
+        "feedback": "Существительное без артикля отрицаем через kein: keine Waschmaschine."
+       }
+      ],
+      "keywords": [
+       [
+        "nein",
+        "ja",
+        "keine",
+        "waschmaschine"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04-l4",
+   "title": "Wie gefällt dir das Sofa?",
+   "titleRu": "Как тебе диван?",
+   "goal": "Сказать, что нравится и что нет, назвать цвета.",
+   "textbook": {
+    "part": "C",
+    "pages": "51",
+    "tracks": [
+     "1.81"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о квартире и вкусах",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "ch-ach",
+   "rules": [
+    "gefallen",
+    "nicht-kein"
+   ],
+   "words": [
+    "gefallen",
+    "finden",
+    "wie-gefaellt",
+    "farbe",
+    "weiss",
+    "schwarz",
+    "rot",
+    "blau",
+    "gruen",
+    "gelb",
+    "braun",
+    "grau",
+    "bequem",
+    "praktisch",
+    "schau-mal"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "rot",
+       "красный"
+      ],
+      [
+       "blau",
+       "синий"
+      ],
+      [
+       "grün",
+       "зелёный"
+      ],
+      [
+       "gelb",
+       "жёлтый"
+      ],
+      [
+       "schwarz",
+       "чёрный"
+      ],
+      [
+       "weiß",
+       "белый"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Wie ___ dir die Stühle?",
+     "options": [
+      "gefällt",
+      "gefallen"
+     ],
+     "answer": 1,
+     "rule": "gefallen",
+     "explain": "Нравятся стулья — их много: gefallen."
+    },
+    {
+     "type": "choice",
+     "prompt": "Wie ___ dir der Teppich?",
+     "options": [
+      "gefällt",
+      "gefallen"
+     ],
+     "answer": 0,
+     "rule": "gefallen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как вежливо спросить хозяйку, нравится ли ей лампа?",
+     "options": [
+      "Wie gefällt dir die Lampe?",
+      "Wie gefällt Ihnen die Lampe?",
+      "Wie gefallen Sie die Lampe?"
+     ],
+     "answer": 1,
+     "rule": "gefallen"
+    },
+    {
+     "type": "fill",
+     "text": "Die Lampe gefällt mir ___. (не нравится)",
+     "hint": "nicht / kein",
+     "answers": [
+      "nicht"
+     ],
+     "rule": "nicht-kein"
+    },
+    {
+     "type": "fill",
+     "text": "Wie ___ du das Sofa? – Ich finde es bequem.",
+     "hint": "finden",
+     "answers": [
+      "findest"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Как тебе нравится кровать?",
+     "answer": [
+      "Wie",
+      "gefällt",
+      "dir",
+      "das Bett?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Я считаю диван очень удобным.",
+     "answer": [
+      "Ich",
+      "finde",
+      "das Sofa",
+      "sehr",
+      "bequem."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Schau mal! Wie gefällt dir der Sessel? – Nicht so gut. Er ist hässlich.",
+     "question": "Нравится ли кресло?",
+     "options": [
+      "да, очень",
+      "не очень",
+      "не сказали"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Wie gefällt dir das Sofa?",
+     "ru": "Как тебе диван?"
+    },
+    {
+     "type": "translate",
+     "ru": "Мне нравятся стулья. Они современные.",
+     "accept": [
+      "Die Stühle gefallen mir. Sie sind modern.",
+      "Mir gefallen die Stühle. Sie sind modern."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich finde das Regal sehr praktisch.",
+     "ru": "По-моему, стеллаж очень практичный."
+    },
+    {
+     "type": "dictation",
+     "text": "Der Schrank ist braun.",
+     "accept": [
+      "Der Schrank ist braun"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Mein Kühlschrank ist rot. Und dein Kühlschrank?",
+     "audio": true,
+     "options": [
+      "Er ist weiß.",
+      "Sie ist weiß.",
+      "Es ist weiß."
+     ],
+     "answer": 0
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "В мебельном магазине",
+    "turns": [
+     {
+      "bot": "Schau mal! Wie gefällt dir das Sofa?",
+      "ru": "Смотри! Как тебе диван?",
+      "replies": [
+       {
+        "de": "Sehr gut! Es ist bequem.",
+        "ok": true
+       },
+       {
+        "de": "Nicht so gut. Es ist hässlich.",
+        "ok": true
+       },
+       {
+        "de": "Sehr gut! Er ist bequem.",
+        "ok": false,
+        "feedback": "das Sofa → es."
+       }
+      ],
+      "keywords": [
+       [
+        "gut",
+        "bequem",
+        "schön",
+        "hässlich",
+        "nicht",
+        "es"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wie gefallen dir die Stühle?",
+      "ru": "А как тебе стулья?",
+      "replies": [
+       {
+        "de": "Sie gefallen mir nicht. Sie sind zu teuer.",
+        "ok": true
+       },
+       {
+        "de": "Sie gefällt mir nicht.",
+        "ok": false,
+        "feedback": "Стулья — мн. число: sie gefallen."
+       }
+      ],
+      "keywords": [
+       [
+        "gefallen",
+        "nicht",
+        "gut",
+        "teuer",
+        "modern",
+        "sie"
+       ]
+      ]
+     },
+     {
+      "bot": "Und die Lampe? Sie ist gelb!",
+      "ru": "А лампа? Она жёлтая!",
+      "replies": [
+       {
+        "de": "Ich finde sie super!",
+        "ok": true
+       },
+       {
+        "de": "Ich finde er super!",
+        "ok": false,
+        "feedback": "die Lampe → sie."
+       }
+      ],
+      "keywords": [
+       [
+        "finde",
+        "super",
+        "schön",
+        "toll",
+        "hässlich",
+        "sie"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04-l5",
+   "title": "Wohnungsanzeigen",
+   "titleRu": "Объявления о квартирах",
+   "goal": "Понять объявление: комнаты, метры, аренда; числа до миллиона.",
+   "textbook": {
+    "part": "D",
+    "pages": "52",
+    "tracks": [
+     "1.82",
+     "1.83",
+     "1.84",
+     "1.85"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о поиске квартиры",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "z-zw",
+   "rules": [
+    "zahlen-mio"
+   ],
+   "words": [
+    "miete",
+    "monat",
+    "quadratmeter",
+    "anzeige",
+    "suchen",
+    "tausend",
+    "million",
+    "zahl-100",
+    "im"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "dreihundert",
+       "300"
+      ],
+      [
+       "tausend",
+       "1000"
+      ],
+      [
+       "zweitausend",
+       "2000"
+      ],
+      [
+       "zehntausend",
+       "10 000"
+      ],
+      [
+       "eine Million",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "siebenhundertfünfzig",
+     "question": "Какое число?",
+     "options": [
+      "570",
+      "750",
+      "7500"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Die Miete ist achthundertneunzig Euro im Monat.",
+     "question": "Сколько аренда?",
+     "options": [
+      "980 €",
+      "890 €",
+      "809 €"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choice",
+     "prompt": "Что значит «60 m²»?",
+     "options": [
+      "sechzig Quadratmeter",
+      "sechzehn Quadratmeter",
+      "sechzig Meter"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "text": "350 = dreihundert___",
+     "hint": "50",
+     "answers": [
+      "fünfzig",
+      "fuenfzig"
+     ],
+     "rule": "zahlen-mio"
+    },
+    {
+     "type": "reading",
+     "title": "Anzeigen",
+     "lines": [
+      "A: 3-Zi.-Wohnung, 75 m², Balkon, Küche neu, 890 € im Monat.",
+      "B: Wohnung, 1 Zimmer, 30 m², hell, 450 €. Kein Balkon.",
+      "C: Haus mit Garten, 5 Zimmer, 2 Bäder, 1.500 € im Monat."
+     ],
+     "questions": [
+      {
+       "q": "Где есть сад?",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Какая квартира дешевле всего?",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Есть ли балкон в B?",
+       "options": [
+        "да",
+        "нет"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Я ищу квартиру с балконом.",
+     "answer": [
+      "Ich",
+      "suche",
+      "eine Wohnung",
+      "mit Balkon."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Сколько стоит квартира в месяц?",
+     "answer": [
+      "Was",
+      "kostet",
+      "die Wohnung",
+      "im Monat?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "article",
+     "words": [
+      "miete",
+      "monat",
+      "quadratmeter",
+      "anzeige",
+      "garten",
+      "balkon"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Die Wohnung hat sechzig Quadratmeter.",
+     "ru": "В квартире 60 квадратных метров."
+    },
+    {
+     "type": "translate",
+     "ru": "Аренда — 750 евро в месяц.",
+     "accept": [
+      "Die Miete ist siebenhundertfünfzig Euro im Monat.",
+      "Die Miete ist 750 Euro im Monat.",
+      "Die Miete kostet 750 Euro im Monat."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Wir suchen eine Wohnung in Berlin.",
+     "ru": "Мы ищем квартиру в Берлине."
+    },
+    {
+     "type": "dictation",
+     "text": "Die Miete ist zu teuer.",
+     "accept": [
+      "Die Miete ist zu teuer"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Звонок по объявлению",
+    "turns": [
+     {
+      "bot": "Guten Tag! Sie suchen eine Wohnung?",
+      "ru": "Здравствуйте! Вы ищете квартиру?",
+      "replies": [
+       {
+        "de": "Ja, wir suchen eine Wohnung mit Balkon.",
+        "ok": true
+       },
+       {
+        "de": "Ja, wir sucht eine Wohnung.",
+        "ok": false,
+        "feedback": "wir + -en: wir suchen."
+       }
+      ],
+      "keywords": [
+       [
+        "suchen",
+        "wohnung",
+        "ja",
+        "balkon"
+       ]
+      ]
+     },
+     {
+      "bot": "Die Wohnung hat drei Zimmer und siebzig Quadratmeter.",
+      "ru": "В квартире три комнаты и 70 квадратных метров.",
+      "replies": [
+       {
+        "de": "Toll! Was kostet die Wohnung?",
+        "ok": true
+       },
+       {
+        "de": "Toll! Was kosten die Wohnung?",
+        "ok": false,
+        "feedback": "Одна квартира — kostet."
+       }
+      ],
+      "keywords": [
+       [
+        "kostet",
+        "miete",
+        "was",
+        "wie",
+        "viel"
+       ]
+      ]
+     },
+     {
+      "bot": "Achthundertfünfzig Euro im Monat.",
+      "ru": "850 евро в месяц.",
+      "replies": [
+       {
+        "de": "Das ist nicht so teuer. Super!",
+        "ok": true
+       },
+       {
+        "de": "Das ist zu teuer, tut mir leid.",
+        "ok": true
+       },
+       {
+        "de": "Das ist kein teuer.",
+        "ok": false,
+        "feedback": "Прилагательное отрицаем через nicht."
+       }
+      ],
+      "keywords": [
+       [
+        "teuer",
+        "billig",
+        "super",
+        "gut",
+        "nicht"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch04-l6",
+   "title": "Mein Schreibtisch",
+   "titleRu": "Мой письменный стол + повторение",
+   "goal": "Описать свой стол и комнату, повторить главу.",
+   "textbook": {
+    "part": "E + Grammatik",
+    "pages": "53–55",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о квартире для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "komposita",
+   "rules": [
+    "adj-sein",
+    "gefallen",
+    "komposita",
+    "nicht-kein"
+   ],
+   "words": [
+    "schreibtisch",
+    "computer",
+    "buch",
+    "interessant"
+   ],
+   "exercises": [
+    {
+     "type": "reading",
+     "title": "Mein Schreibtisch",
+     "lines": [
+      "Mein Schreibtisch ist im Arbeitszimmer.",
+      "Er ist groß und braun. Er ist alt, aber schön.",
+      "Hier sind ein Computer, eine Lampe und viele Bücher.",
+      "Die Lampe ist gelb. Sie gefällt mir sehr!",
+      "Der Stuhl ist nicht so bequem. Er gefällt mir nicht."
+     ],
+     "questions": [
+      {
+       "q": "Где стоит стол?",
+       "options": [
+        "в спальне",
+        "в кабинете",
+        "на кухне"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Какого цвета лампа?",
+       "options": [
+        "жёлтая",
+        "коричневая",
+        "белая"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Что не нравится?",
+       "options": [
+        "лампа",
+        "стул",
+        "стол"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "schreibtisch",
+      "computer",
+      "buch",
+      "lampe",
+      "regal",
+      "stuhl"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Der Computer ist neu. ___ ist schwarz.",
+     "options": [
+      "Er",
+      "Es",
+      "Sie"
+     ],
+     "answer": 0,
+     "rule": "adj-sein"
+    },
+    {
+     "type": "choice",
+     "prompt": "Мн. число: das Buch → die …",
+     "options": [
+      "Buchs",
+      "Bücher",
+      "Buchen"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «здесь нет компьютера»?",
+     "options": [
+      "Hier ist kein Computer.",
+      "Hier ist nicht Computer.",
+      "Hier ist keine Computer."
+     ],
+     "answer": 0,
+     "rule": "nicht-kein"
+    },
+    {
+     "type": "fill",
+     "text": "Die Bücher gefallen mir. Sie ___ interessant.",
+     "hint": "sein",
+     "answers": [
+      "sind"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Wie ___ Ihnen der Schreibtisch?",
+     "hint": "gefallen",
+     "answers": [
+      "gefällt"
+     ],
+     "rule": "gefallen"
+    },
+    {
+     "type": "order",
+     "ru": "Мой письменный стол маленький, но практичный.",
+     "answer": [
+      "Mein Schreibtisch",
+      "ist",
+      "klein,",
+      "aber",
+      "praktisch."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Mein Zimmer ist klein, aber hell. Das Bett ist neu und das Regal ist weiß.",
+     "question": "Какой стеллаж?",
+     "options": [
+      "новый",
+      "белый",
+      "маленький"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Mein Schreibtisch ist groß und hell.",
+     "ru": "Мой письменный стол большой и светлый."
+    },
+    {
+     "type": "translate",
+     "ru": "Лампа мне не нравится. Она слишком тёмная.",
+     "accept": [
+      "Die Lampe gefällt mir nicht. Sie ist zu dunkel."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Die Wohnung gefällt mir sehr gut.",
+     "ru": "Квартира мне очень нравится."
+    },
+    {
+     "type": "dictation",
+     "text": "Das Regal ist neu.",
+     "accept": [
+      "Das Regal ist neu"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Schreibtisch",
+       "письменный стол"
+      ],
+      [
+       "das Buch",
+       "книга"
+      ],
+      [
+       "bequem",
+       "удобный"
+      ],
+      [
+       "praktisch",
+       "практичный"
+      ],
+      [
+       "der Computer",
+       "компьютер"
+      ]
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Расскажи о своей комнате",
+    "turns": [
+     {
+      "bot": "Wie ist dein Zimmer?",
+      "ru": "Какая у тебя комната?",
+      "replies": [
+       {
+        "de": "Es ist klein, aber sehr hell.",
+        "ok": true
+       },
+       {
+        "de": "Er ist klein, aber sehr hell.",
+        "ok": false,
+        "feedback": "das Zimmer → es."
+       }
+      ],
+      "keywords": [
+       [
+        "klein",
+        "groß",
+        "hell",
+        "dunkel",
+        "schön",
+        "es"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wie ist dein Schreibtisch?",
+      "ru": "А какой у тебя письменный стол?",
+      "replies": [
+       {
+        "de": "Er ist groß und praktisch.",
+        "ok": true
+       },
+       {
+        "de": "Sie ist groß und praktisch.",
+        "ok": false,
+        "feedback": "der Schreibtisch → er."
+       }
+      ],
+      "keywords": [
+       [
+        "groß",
+        "klein",
+        "praktisch",
+        "neu",
+        "alt",
+        "er"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was gefällt dir nicht?",
+      "ru": "А что тебе не нравится?",
+      "replies": [
+       {
+        "de": "Der Stuhl gefällt mir nicht. Er ist nicht bequem.",
+        "ok": true
+       },
+       {
+        "de": "Der Stuhl gefallen mir nicht.",
+        "ok": false,
+        "feedback": "Один стул — gefällt."
+       }
+      ],
+      "keywords": [
+       [
+        "gefällt",
+        "nicht",
+        "bequem",
+        "hässlich",
+        "stuhl",
+        "lampe",
+        "teppich"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

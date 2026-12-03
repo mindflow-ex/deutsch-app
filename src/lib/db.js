@@ -1,14 +1,18 @@
 // Локальное хранилище прогресса в IndexedDB. Всё работает без сервера.
 import { openDB } from 'idb';
+import { newState, grade as fsrsGrade, isDue } from './srs.js';
 
-const dbp = openDB('deutsch-zu-zweit', 1, {
-  upgrade(db) {
-    db.createObjectStore('kv');
-    db.createObjectStore('progress'); // lessonId -> { done, correct, total, date }
-    db.createObjectStore('cards'); // wordId -> { box, due, seen }
-    db.createObjectStore('mistakes', { keyPath: 'id', autoIncrement: true });
-    db.createObjectStore('days'); // 'YYYY-MM-DD' -> { minutes, lessons }
-    db.createObjectStore('tutor', { keyPath: 'id', autoIncrement: true });
+const dbp = openDB('deutsch-zu-zweit', 2, {
+  upgrade(db, oldVersion) {
+    if (oldVersion < 1) {
+      db.createObjectStore('kv');
+      db.createObjectStore('progress'); // lessonId -> { done, correct, total, date }
+      db.createObjectStore('cards'); // wordId -> { fsrs, seen, word? } (на этапе 1 было { box, due, seen })
+      db.createObjectStore('mistakes', { keyPath: 'id', autoIncrement: true });
+      db.createObjectStore('days'); // 'YYYY-MM-DD' -> { minutes, lessons }
+      db.createObjectStore('tutor', { keyPath: 'id', autoIncrement: true });
+    }
+    if (oldVersion < 2) db.createObjectStore('rules'); // ruleId -> { fsrs, errors, lastError } — правила, в которых были ошибки
   }
 });
 
@@ -55,28 +59,45 @@ function weekKey(d) {
   return t.getFullYear() + '-' + Math.round(((t - w1) / 864e5 - 3 + ((w1.getDay() + 6) % 7)) / 7);
 }
 
-// Простое повторение по коробкам (Лейтнер). На этапе 2 заменим на FSRS (ts-fsrs).
-const BOX_DAYS = [0, 1, 3, 7, 14, 30, 60];
+// Интервальное повторение слов: FSRS (см. srs.js).
 export async function addCards(wordIds) {
   for (const id of wordIds) {
-    if (!(await get('cards', id))) await put('cards', { box: 0, due: today(), seen: 0 }, id);
+    if (!(await get('cards', id))) await put('cards', { fsrs: newState(), seen: 0 }, id);
   }
 }
-export async function gradeCard(id, grade) { // grade: 'know' | 'unsure' | 'forgot'
-  const c = (await get('cards', id)) || { box: 0, seen: 0 };
-  const box = grade === 'know' ? Math.min(c.box + 1, BOX_DAYS.length - 1) : grade === 'unsure' ? Math.max(c.box, 1) : 0;
-  const due = new Date(); due.setDate(due.getDate() + (grade === 'forgot' ? 0 : BOX_DAYS[box]));
-  await put('cards', { ...c, box, due: due.toLocaleDateString('sv-SE'), seen: c.seen + 1 }, id);
+export async function gradeCard(id, grade) { // grade: 'forgot' | 'unsure' | 'know' | 'easy'
+  const c = (await get('cards', id)) || { seen: 0 };
+  const { box, due, ...rest } = c; // поля этапа 1 больше не нужны
+  await put('cards', { ...rest, fsrs: fsrsGrade(c, grade), seen: (c.seen || 0) + 1, last: grade }, id);
 }
-export async function dueCards() {
+async function dueIn(store) {
   const db = await dbp;
-  const keys = await db.getAllKeys('cards');
-  const vals = await db.getAll('cards');
+  const keys = await db.getAllKeys(store);
+  const vals = await db.getAll(store);
+  const now = new Date();
+  return keys.filter((k, i) => isDue(vals[i], now));
+}
+export const dueCards = () => dueIn('cards');
+
+// Повторение правил: ошибка в задании ставит правило в очередь (не чаще одного раза в день).
+export const dueRules = () => dueIn('rules');
+export async function gradeRule(id, grade) {
+  const r = (await get('rules', id)) || { errors: 0 };
+  await put('rules', { ...r, fsrs: fsrsGrade(r, grade) }, id);
+}
+async function flagRule(ruleId) {
+  if (!ruleId) return;
+  const r = await get('rules', ruleId);
   const t = today();
-  return keys.filter((k, i) => vals[i].due <= t);
+  if (!r) return put('rules', { fsrs: newState(), errors: 1, lastError: t }, ruleId);
+  if (r.lastError === t) return put('rules', { ...r, errors: r.errors + 1 }, ruleId);
+  await put('rules', { ...r, fsrs: fsrsGrade(r, 'forgot'), errors: r.errors + 1, lastError: t }, ruleId);
 }
 
-export async function addMistake(m) { await put('mistakes', { ...m, date: today() }); }
+export async function addMistake(m) {
+  await put('mistakes', { ...m, date: today() });
+  await flagRule(m.rule);
+}
 
 export async function exportAll() {
   const db = await dbp;
@@ -102,5 +123,5 @@ export async function importAll(json) {
 }
 export async function addCustomCard(word) {
   const id = 'x:' + word.de.toLowerCase();
-  if (!(await get('cards', id))) await put('cards', { box: 0, due: today(), seen: 0, word }, id);
+  if (!(await get('cards', id))) await put('cards', { fsrs: newState(), seen: 0, word }, id);
 }

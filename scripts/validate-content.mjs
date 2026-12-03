@@ -50,9 +50,9 @@ function checkGerman(where, text, names) {
     const n = nouns.get(noun);
     if (!n) continue;
     if (art !== n.article && !(art === 'die' && noun === n.plural)) {
-      // «aus der Schweiz» и т. п. — датив женского рода допустим после aus
-      const before = text.slice(Math.max(0, m.index - 4), m.index).toLowerCase();
-      if (art === 'der' && n.article === 'die' && before.includes('aus')) continue;
+      // «aus der Schweiz», «in der Nacht», «mit der Familie» — датив женского рода после предлога
+      const before = text.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
+      if (art === 'der' && n.article === 'die' && /\b(aus|in|mit|von|bei|nach|zu)\s+$/.test(before)) continue;
       err(where, `артикль «${art} ${m[2]}», а в словаре ${n.article}`);
     }
   }
@@ -61,8 +61,9 @@ function checkGerman(where, text, names) {
 function germanFields(ex) {
   const out = [];
   switch (ex.type) {
+    // Неверные варианты (choice, dialog) не проверяем: там нарочно бывают несуществующие формы (Eis, Apfels).
     case 'choice':
-      out.push(...ex.options);
+      out.push(ex.options[ex.answer]);
       if (ex.audio) out.push(ex.prompt);
       break;
     case 'pairs':
@@ -91,7 +92,7 @@ function germanFields(ex) {
       out.push(...ex.lines);
       break;
     case 'dialog':
-      for (const t of ex.turns) out.push(t.bot, ...t.replies.map((r) => r.de));
+      for (const t of ex.turns) out.push(t.bot, ...t.replies.filter((r) => r.ok).map((r) => r.de));
       break;
   }
   return out;

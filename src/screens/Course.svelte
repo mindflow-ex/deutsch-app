@@ -27,7 +27,7 @@
     </div>
   {/each}
   {#each PLANNED as t, i}
-    <h2 class="soft">Глава {i + 2}. {t}</h2><p class="soft small">Появится на этапе 2.</p>
+    {#if i + 2 > chapters.length}<h2 class="soft">Глава {i + 2}. {t}</h2><p class="soft small">Скоро появится.</p>{/if}
   {/each}
   <p class="small soft">Видео к курсу: <a href="https://learngerman.dw.com/ru/nicos-weg/c-45476888" target="_blank" rel="noopener">Nicos Weg на DW</a></p>
 </div>
