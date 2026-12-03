@@ -307,6 +307,39 @@
           "Ist es spät?"
         ]
       ]
+    },
+    {
+      "id": "vokalwechsel",
+      "title": "Смена гласной: fahren → fährt",
+      "tip": "У du и er/sie гласная меняется, и звук тоже: a → ä (fahren [фа:рэн] → fährt [фэ:рт]), e → i (nehmen [нэ:мэн] → nimmt [нимт], короткое и!), e → ie (lesen → liest [ли:ст], долгое и). Слушайте разницу: в nimmt и trifft гласная короткая, потому что дальше двойная согласная.",
+      "examples": [
+        "fahren",
+        "fährt",
+        "nehmen",
+        "nimmt",
+        "lesen",
+        "liest",
+        "treffen",
+        "trifft"
+      ],
+      "pairs": [
+        [
+          "fahre",
+          "fährt"
+        ],
+        [
+          "nehme",
+          "nimmt"
+        ],
+        [
+          "lese",
+          "liest"
+        ],
+        [
+          "treffe",
+          "trifft"
+        ]
+      ]
     }
   ]
 }

@@ -1,0 +1,2670 @@
+{
+ "id": "ch06",
+ "number": 6,
+ "title": "Freizeit",
+ "titleRu": "Свободное время",
+ "textbook": "Schritte International Neu A1.1, Lektion 6, стр. 70–81",
+ "names": [
+  "Anna",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Lili",
+  "Lara",
+  "Jonas",
+  "Julia",
+  "Mia",
+  "Leon",
+  "Kim",
+  "Felix",
+  "Robert",
+  "Mark",
+  "Tina",
+  "Berlin",
+  "Hamburg",
+  "Wien",
+  "Köln",
+  "München",
+  "Kasan",
+  "Alpen",
+  "Nordsee",
+  "Ostsee",
+  "Bodensee",
+  "Rhein",
+  "Schwarzwald",
+  "Tirol",
+  "Harry",
+  "Potter",
+  "James",
+  "Bond",
+  "Netflix",
+  "D-A-CH"
+ ],
+ "words": [
+  {
+   "id": "wetter",
+   "de": "Wetter",
+   "ru": "погода",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "sonne",
+   "de": "Sonne",
+   "ru": "солнце",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Sonnen"
+  },
+  {
+   "id": "regen",
+   "de": "Regen",
+   "ru": "дождь",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "schnee",
+   "de": "Schnee",
+   "ru": "снег",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "wind",
+   "de": "Wind",
+   "ru": "ветер",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Winde"
+  },
+  {
+   "id": "grad",
+   "de": "Grad",
+   "ru": "градус",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Grad"
+  },
+  {
+   "id": "es-regnet",
+   "de": "Es regnet.",
+   "ru": "Идёт дождь.",
+   "pos": "phrase",
+   "forms": [
+    "regnet"
+   ]
+  },
+  {
+   "id": "es-schneit",
+   "de": "Es schneit.",
+   "ru": "Идёт снег.",
+   "pos": "phrase",
+   "forms": [
+    "schneit"
+   ]
+  },
+  {
+   "id": "sonne-scheint",
+   "de": "Die Sonne scheint.",
+   "ru": "Светит солнце.",
+   "pos": "phrase",
+   "forms": [
+    "scheint"
+   ]
+  },
+  {
+   "id": "warm",
+   "de": "warm",
+   "ru": "тепло",
+   "pos": "adj"
+  },
+  {
+   "id": "kalt",
+   "de": "kalt",
+   "ru": "холодно",
+   "pos": "adj"
+  },
+  {
+   "id": "heiss",
+   "de": "heiß",
+   "ru": "жарко",
+   "pos": "adj"
+  },
+  {
+   "id": "windig",
+   "de": "windig",
+   "ru": "ветрено",
+   "pos": "adj"
+  },
+  {
+   "id": "bewoelkt",
+   "de": "bewölkt",
+   "ru": "облачно",
+   "pos": "adj"
+  },
+  {
+   "id": "sonnig",
+   "de": "sonnig",
+   "ru": "солнечно",
+   "pos": "adj"
+  },
+  {
+   "id": "minus",
+   "de": "minus",
+   "ru": "минус",
+   "pos": "func"
+  },
+  {
+   "id": "norden",
+   "de": "Norden",
+   "ru": "север",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "sueden",
+   "de": "Süden",
+   "ru": "юг",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "westen",
+   "de": "Westen",
+   "ru": "запад",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "osten",
+   "de": "Osten",
+   "ru": "восток",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "den",
+   "de": "den",
+   "ru": "артикль der в винительном падеже",
+   "pos": "func"
+  },
+  {
+   "id": "einen",
+   "de": "einen",
+   "ru": "ein (м. р.) в винительном падеже",
+   "pos": "func"
+  },
+  {
+   "id": "keinen",
+   "de": "keinen",
+   "ru": "kein (м. р.) в винительном падеже",
+   "pos": "func"
+  },
+  {
+   "id": "meinen",
+   "de": "meinen",
+   "ru": "mein (м. р.) в винительном падеже",
+   "pos": "func",
+   "forms": [
+    "deinen",
+    "Ihren"
+   ]
+  },
+  {
+   "id": "mehr",
+   "de": "mehr",
+   "ru": "больше (kein … mehr — больше не)",
+   "pos": "func"
+  },
+  {
+   "id": "doch-2",
+   "de": "doch",
+   "ru": "нет, да! (возражение на отрицательный вопрос)",
+   "pos": "func"
+  },
+  {
+   "id": "moment-mal",
+   "de": "Moment mal!",
+   "ru": "Минуточку!",
+   "pos": "phrase",
+   "forms": [
+    "moment",
+    "mal"
+   ]
+  },
+  {
+   "id": "sag-mal",
+   "de": "Sag mal, …",
+   "ru": "Скажи-ка…",
+   "pos": "phrase",
+   "forms": [
+    "sag"
+   ]
+  },
+  {
+   "id": "dabei",
+   "de": "dabei",
+   "ru": "с собой",
+   "pos": "func"
+  },
+  {
+   "id": "lieber",
+   "de": "lieber",
+   "ru": "лучше, охотнее",
+   "pos": "func"
+  },
+  {
+   "id": "nehmen",
+   "de": "nehmen",
+   "ru": "брать",
+   "pos": "verb",
+   "forms": [
+    "nehme",
+    "nimmst",
+    "nimmt",
+    "nehmen"
+   ]
+  },
+  {
+   "id": "moechte",
+   "de": "möchte",
+   "ru": "хотел(а) бы",
+   "pos": "verb",
+   "forms": [
+    "möchtest",
+    "möchten",
+    "möchtet"
+   ]
+  },
+  {
+   "id": "lesen",
+   "de": "lesen",
+   "ru": "читать",
+   "pos": "verb",
+   "forms": [
+    "lese",
+    "liest",
+    "lesen"
+   ]
+  },
+  {
+   "id": "treffen",
+   "de": "treffen",
+   "ru": "встречать",
+   "pos": "verb",
+   "forms": [
+    "treffe",
+    "triffst",
+    "trifft",
+    "treffen"
+   ]
+  },
+  {
+   "id": "fahren",
+   "de": "fahren",
+   "ru": "ехать, ездить",
+   "pos": "verb",
+   "forms": [
+    "fahre",
+    "fährst",
+    "fährt",
+    "fahren"
+   ]
+  },
+  {
+   "id": "schwimmen",
+   "de": "schwimmen",
+   "ru": "плавать",
+   "pos": "verb",
+   "forms": [
+    "schwimme",
+    "schwimmst",
+    "schwimmt"
+   ]
+  },
+  {
+   "id": "wandern",
+   "de": "wandern",
+   "ru": "ходить в походы",
+   "pos": "verb",
+   "forms": [
+    "wandere",
+    "wanderst",
+    "wandert"
+   ]
+  },
+  {
+   "id": "tanzen",
+   "de": "tanzen",
+   "ru": "танцевать",
+   "pos": "verb",
+   "forms": [
+    "tanze",
+    "tanzt"
+   ]
+  },
+  {
+   "id": "joggen",
+   "de": "joggen",
+   "ru": "бегать трусцой",
+   "pos": "verb",
+   "forms": [
+    "jogge",
+    "joggst",
+    "joggt"
+   ]
+  },
+  {
+   "id": "grillen",
+   "de": "grillen",
+   "ru": "жарить на гриле",
+   "pos": "verb",
+   "forms": [
+    "grille",
+    "grillst",
+    "grillt"
+   ]
+  },
+  {
+   "id": "fotografieren",
+   "de": "fotografieren",
+   "ru": "фотографировать",
+   "pos": "verb",
+   "forms": [
+    "fotografiere",
+    "fotografierst",
+    "fotografiert"
+   ]
+  },
+  {
+   "id": "surfen",
+   "de": "surfen",
+   "ru": "сёрфить; сидеть в интернете",
+   "pos": "verb",
+   "forms": [
+    "surfe",
+    "surfst",
+    "surft"
+   ]
+  },
+  {
+   "id": "hobby",
+   "de": "Hobby",
+   "ru": "хобби",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Hobbys"
+  },
+  {
+   "id": "freizeit",
+   "de": "Freizeit",
+   "ru": "свободное время",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "gitarre",
+   "de": "Gitarre",
+   "ru": "гитара",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Gitarren"
+  },
+  {
+   "id": "fussball",
+   "de": "Fußball",
+   "ru": "футбол; мяч",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Fußbälle"
+  },
+  {
+   "id": "ski",
+   "de": "Ski",
+   "ru": "лыжи",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Skier"
+  },
+  {
+   "id": "roman",
+   "de": "Roman",
+   "ru": "роман (книга)",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Romane"
+  },
+  {
+   "id": "zeitung",
+   "de": "Zeitung",
+   "ru": "газета",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Zeitungen"
+  },
+  {
+   "id": "internet",
+   "de": "Internet",
+   "ru": "интернет",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "spass",
+   "de": "Spaß",
+   "ru": "удовольствие, веселье",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "macht-spass",
+   "de": "… macht Spaß.",
+   "ru": "… — это весело, мне нравится.",
+   "pos": "phrase"
+  },
+  {
+   "id": "imbiss",
+   "de": "Imbiss",
+   "ru": "закусочная",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Imbisse"
+  },
+  {
+   "id": "speisekarte",
+   "de": "Speisekarte",
+   "ru": "меню",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Speisekarten"
+  },
+  {
+   "id": "pommes",
+   "de": "Pommes",
+   "ru": "картошка фри (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Pommes"
+  },
+  {
+   "id": "hamburger",
+   "de": "Hamburger",
+   "ru": "гамбургер",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Hamburger"
+  },
+  {
+   "id": "cola",
+   "de": "Cola",
+   "ru": "кола",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Colas"
+  },
+  {
+   "id": "ketchup",
+   "de": "Ketchup",
+   "ru": "кетчуп",
+   "pos": "noun",
+   "article": "der",
+   "plural": "–"
+  },
+  {
+   "id": "orangensaft",
+   "de": "Orangensaft",
+   "ru": "апельсиновый сок",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Orangensäfte"
+  },
+  {
+   "id": "apfelstrudel",
+   "de": "Apfelstrudel",
+   "ru": "яблочный штрудель",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Apfelstrudel"
+  },
+  {
+   "id": "fruehling",
+   "de": "Frühling",
+   "ru": "весна",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Frühlinge"
+  },
+  {
+   "id": "sommer",
+   "de": "Sommer",
+   "ru": "лето",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Sommer"
+  },
+  {
+   "id": "herbst",
+   "de": "Herbst",
+   "ru": "осень",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Herbste"
+  },
+  {
+   "id": "winter",
+   "de": "Winter",
+   "ru": "зима",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Winter"
+  },
+  {
+   "id": "urlaub",
+   "de": "Urlaub",
+   "ru": "отпуск",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Urlaube"
+  },
+  {
+   "id": "meer",
+   "de": "Meer",
+   "ru": "море",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Meere"
+  },
+  {
+   "id": "berg",
+   "de": "Berg",
+   "ru": "гора",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Berge"
+  },
+  {
+   "id": "see",
+   "de": "See",
+   "ru": "озеро",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Seen"
+  },
+  {
+   "id": "leute",
+   "de": "Leute",
+   "ru": "люди (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Leute"
+  },
+  {
+   "id": "ans-meer",
+   "de": "ans Meer",
+   "ru": "на море (куда?)",
+   "pos": "phrase",
+   "forms": [
+    "ans"
+   ]
+  },
+  {
+   "id": "wichtig",
+   "de": "wichtig",
+   "ru": "важный",
+   "pos": "adj"
+  },
+  {
+   "id": "natur",
+   "de": "Natur",
+   "ru": "природа",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "es-gibt",
+   "de": "es gibt",
+   "ru": "есть, имеется",
+   "pos": "phrase",
+   "forms": [
+    "gibt"
+   ]
+  },
+  {
+   "id": "wieder",
+   "de": "wieder",
+   "ru": "снова",
+   "pos": "func"
+  },
+  {
+   "id": "oft",
+   "de": "oft",
+   "ru": "часто",
+   "pos": "func"
+  },
+  {
+   "id": "manchmal",
+   "de": "manchmal",
+   "ru": "иногда",
+   "pos": "func"
+  },
+  {
+   "id": "im-sommer",
+   "de": "im Sommer",
+   "ru": "летом (im + времена года)",
+   "pos": "phrase"
+  }
+ ],
+ "rules": [
+  {
+   "id": "wetter",
+   "title": "Погода",
+   "text": [
+    "Погоду описываем через es: Es regnet. Es schneit. Es ist warm / kalt / windig.",
+    "Солнце — исключение: Die Sonne scheint.",
+    "Температура: Es sind 25 Grad. Минус: Es sind minus drei Grad.",
+    "Где? im Norden, im Süden, im Westen, im Osten (im = in dem)."
+   ],
+   "table": {
+    "head": [
+     "по-русски",
+     "по-немецки"
+    ],
+    "rows": [
+     [
+      "идёт дождь",
+      "Es regnet."
+     ],
+     [
+      "идёт снег",
+      "Es schneit."
+     ],
+     [
+      "светит солнце",
+      "Die Sonne scheint."
+     ],
+     [
+      "облачно",
+      "Es ist bewölkt."
+     ],
+     [
+      "+25°",
+      "Es sind 25 Grad."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wie ist das Wetter heute? – Es regnet.",
+     "ru": "Какая сегодня погода? – Идёт дождь."
+    },
+    {
+     "de": "Im Süden scheint die Sonne. Es ist warm.",
+     "ru": "На юге светит солнце. Тепло."
+    },
+    {
+     "de": "Im Norden sind es nur fünf Grad.",
+     "ru": "На севере всего пять градусов."
+    }
+   ]
+  },
+  {
+   "id": "akkusativ",
+   "title": "Винительный падеж (кого? что?)",
+   "text": [
+    "После многих глаголов (haben, brauchen, nehmen, kaufen, möchte…) существительное стоит в аккузативе.",
+    "Меняется только мужской род: der → den, ein → einen, kein → keinen.",
+    "das, die и мн. ч. остаются как есть: Ich nehme das Würstchen, die Cola, die Pommes.",
+    "Подсказка: «кого? что?» + слово der-рода → ставим -en."
+   ],
+   "table": {
+    "head": [
+     "",
+     "der",
+     "das",
+     "die",
+     "мн. ч."
+    ],
+    "rows": [
+     [
+      "Wer? Was?",
+      "der / ein / kein Käse",
+      "das / ein Ei",
+      "die / eine Cola",
+      "die / – Tomaten"
+     ],
+     [
+      "Wen? Was?",
+      "den / einen / keinen Käse",
+      "das / ein Ei",
+      "die / eine Cola",
+      "die / – Tomaten"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Hast du den Käse?",
+     "ru": "Сыр у тебя?"
+    },
+    {
+     "de": "Ich nehme einen Hamburger und eine Cola.",
+     "ru": "Я возьму гамбургер и колу."
+    },
+    {
+     "de": "Wir haben keinen Saft.",
+     "ru": "У нас нет сока."
+    }
+   ]
+  },
+  {
+   "id": "nehmen-moechte",
+   "title": "nehmen и möchte",
+   "text": [
+    "nehmen (брать) меняет основу у du и er/sie: du nimmst, er nimmt.",
+    "möchte (хотел бы) — вежливая форма «хочу». У ich и er/sie одинаково: ich möchte, er möchte. du möchtest, wir/sie/Sie möchten.",
+    "В кафе: Ich nehme … / Ich möchte … — оба варианта вежливые.",
+    "После möchte и nehmen — аккузатив: Ich möchte einen Kaffee."
+   ],
+   "table": {
+    "head": [
+     "",
+     "nehmen",
+     "möchte"
+    ],
+    "rows": [
+     [
+      "ich",
+      "nehme",
+      "möchte"
+     ],
+     [
+      "du",
+      "nimmst",
+      "möchtest"
+     ],
+     [
+      "er/sie",
+      "nimmt",
+      "möchte"
+     ],
+     [
+      "wir",
+      "nehmen",
+      "möchten"
+     ],
+     [
+      "ihr",
+      "nehmt",
+      "möchtet"
+     ],
+     [
+      "sie/Sie",
+      "nehmen",
+      "möchten"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Was nimmst du? – Ich nehme die Würstchen.",
+     "ru": "Что ты возьмёшь? – Я возьму сосиски."
+    },
+    {
+     "de": "Möchtest du einen Kaffee?",
+     "ru": "Хочешь кофе?"
+    },
+    {
+     "de": "Ich möchte lieber einen Tee.",
+     "ru": "Я бы лучше выпил чаю."
+    }
+   ]
+  },
+  {
+   "id": "doch",
+   "title": "ja, nein, doch",
+   "text": [
+    "На обычный вопрос: Ja (да) или Nein (нет).",
+    "На вопрос с отрицанием (kein, nicht) «нет, наоборот, да!» — это doch: Hast du keinen Hunger? – Doch! (Нет, я голоден!)",
+    "Если согласны с отрицанием — nein: Hast du keinen Hunger? – Nein. (Да, не голоден.)",
+    "Русскому уху тут легко запутаться: смотрите на смысл, а не на слово «да»."
+   ],
+   "table": {
+    "head": [
+     "вопрос",
+     "есть",
+     "нет"
+    ],
+    "rows": [
+     [
+      "Hast du Hunger?",
+      "Ja.",
+      "Nein."
+     ],
+     [
+      "Hast du keinen Hunger?",
+      "Doch!",
+      "Nein."
+     ],
+     [
+      "Spielst du nicht gern Fußball?",
+      "Doch!",
+      "Nein."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Hast du keinen Hunger mehr? – Doch!",
+     "ru": "Ты больше не голоден? – Нет, голоден!"
+    },
+    {
+     "de": "Möchtest du kein Würstchen? – Nein, danke.",
+     "ru": "Не хочешь сосиску? – Нет, спасибо."
+    },
+    {
+     "de": "Sprichst du nicht Englisch? – Doch, ein bisschen.",
+     "ru": "Ты не говоришь по-английски? – Говорю, немного."
+    }
+   ]
+  },
+  {
+   "id": "konj-4",
+   "title": "Глаголы со сменой гласной",
+   "text": [
+    "У части глаголов меняется гласная, но только у du и er/sie/es.",
+    "a → ä: fahren → du fährst, er fährt. Так же schlafen (глава 5).",
+    "e → i: treffen → du triffst, er trifft; nehmen → du nimmst, er nimmt; sprechen → spricht.",
+    "e → ie: lesen → du liest, er liest; sehen → sieht."
+   ],
+   "table": {
+    "head": [
+     "",
+     "fahren",
+     "treffen",
+     "lesen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "fahre",
+      "treffe",
+      "lese"
+     ],
+     [
+      "du",
+      "fährst",
+      "triffst",
+      "liest"
+     ],
+     [
+      "er/sie",
+      "fährt",
+      "trifft",
+      "liest"
+     ],
+     [
+      "wir",
+      "fahren",
+      "treffen",
+      "lesen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Im Winter fährt Max Ski.",
+     "ru": "Зимой Макс катается на лыжах."
+    },
+    {
+     "de": "Liest du gern?",
+     "ru": "Ты любишь читать?"
+    },
+    {
+     "de": "Am Wochenende trifft Anna Freunde.",
+     "ru": "На выходных Анна встречается с друзьями."
+    }
+   ]
+  },
+  {
+   "id": "hobbys",
+   "title": "Говорим о хобби",
+   "text": [
+    "Was machst du gern in der Freizeit? — Ich … gern: Ich wandere gern. Ich lese gern.",
+    "Mein Hobby ist … / Meine Hobbys sind …",
+    "… macht Spaß: Tanzen macht Spaß. Ich finde Fußball toll / langweilig.",
+    "Как часто: immer, oft, manchmal, nicht so oft."
+   ],
+   "examples": [
+    {
+     "de": "Was machst du gern in der Freizeit?",
+     "ru": "Что ты любишь делать в свободное время?"
+    },
+    {
+     "de": "Ich fotografiere gern. Das macht Spaß!",
+     "ru": "Я люблю фотографировать. Это весело!"
+    },
+    {
+     "de": "Im Sommer schwimme ich oft.",
+     "ru": "Летом я часто плаваю."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch06-l1",
+   "title": "Das Wetter ist nicht so schön.",
+   "titleRu": "Погода не очень",
+   "goal": "Описать погоду и сказать, где какая погода.",
+   "textbook": {
+    "part": "A",
+    "pages": "72",
+    "tracks": [
+     "2.35",
+     "2.36",
+     "2.37"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о погоде",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "r",
+   "rules": [
+    "wetter"
+   ],
+   "words": [
+    "wetter",
+    "sonne",
+    "regen",
+    "schnee",
+    "wind",
+    "grad",
+    "es-regnet",
+    "es-schneit",
+    "sonne-scheint",
+    "warm",
+    "kalt",
+    "heiss",
+    "windig",
+    "bewoelkt",
+    "sonnig",
+    "minus",
+    "norden",
+    "sueden",
+    "westen",
+    "osten"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "Es regnet.",
+       "Идёт дождь."
+      ],
+      [
+       "Es schneit.",
+       "Идёт снег."
+      ],
+      [
+       "Es ist windig.",
+       "Ветрено."
+      ],
+      [
+       "Es ist bewölkt.",
+       "Облачно."
+      ],
+      [
+       "Die Sonne scheint.",
+       "Светит солнце."
+      ]
+     ]
+    },
+    {
+     "type": "article",
+     "words": [
+      "wetter",
+      "sonne",
+      "regen",
+      "schnee",
+      "wind",
+      "norden"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «идёт дождь»?",
+     "options": [
+      "Der Regen geht.",
+      "Es regnet.",
+      "Es ist Regen."
+     ],
+     "answer": 1,
+     "rule": "wetter"
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «светит солнце»?",
+     "options": [
+      "Es scheint.",
+      "Die Sonne scheint.",
+      "Es ist Sonne."
+     ],
+     "answer": 1,
+     "rule": "wetter"
+    },
+    {
+     "type": "fill",
+     "text": "Im Winter ___ es oft. (идёт снег)",
+     "hint": "schneien",
+     "answers": [
+      "schneit"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Es ___ 25 Grad.",
+     "hint": "sein",
+     "answers": [
+      "sind"
+     ],
+     "rule": "wetter",
+     "explain": "25 градусов — мн. число: es sind."
+    },
+    {
+     "type": "order",
+     "ru": "Какая сегодня погода?",
+     "answer": [
+      "Wie",
+      "ist",
+      "das Wetter",
+      "heute?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "На севере холодно, а на юге тепло.",
+     "answer": [
+      "Im Norden",
+      "ist",
+      "es",
+      "kalt,",
+      "aber",
+      "im Süden",
+      "ist",
+      "es",
+      "warm."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Heute ist es bewölkt und windig. Es sind nur acht Grad.",
+     "question": "Сколько градусов?",
+     "options": [
+      "8",
+      "18",
+      "-8"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "Im Süden scheint die Sonne. Es sind dreißig Grad!",
+     "question": "Какая погода на юге?",
+     "options": [
+      "жарко и солнечно",
+      "дождь",
+      "снег"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Heute regnet es.",
+     "ru": "Сегодня идёт дождь."
+    },
+    {
+     "type": "translate",
+     "ru": "Холодно. Минус пять градусов.",
+     "accept": [
+      "Es ist kalt. Es sind minus fünf Grad.",
+      "Es ist kalt, es sind minus fünf Grad."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Im Norden ist es kalt und windig.",
+     "ru": "На севере холодно и ветрено."
+    },
+    {
+     "type": "minimal_pair",
+     "words": [
+      "Regen",
+      "legen"
+     ],
+     "answer": 0,
+     "ru": [
+      "дождь",
+      "класть"
+     ],
+     "explain": "Немецкое r — из горла, без вибрации языка; l — язык у зубов."
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Звонок из другого города",
+    "turns": [
+     {
+      "bot": "Hallo! Wie ist das Wetter in Hamburg?",
+      "ru": "Привет! Какая погода в Гамбурге?",
+      "replies": [
+       {
+        "de": "Nicht so schön. Es regnet.",
+        "ok": true
+       },
+       {
+        "de": "Gut. Die Sonne scheint.",
+        "ok": true
+       },
+       {
+        "de": "Es ist Regen.",
+        "ok": false,
+        "feedback": "Говорим через глагол: Es regnet."
+       }
+      ],
+      "keywords": [
+       [
+        "regnet",
+        "schneit",
+        "sonne",
+        "scheint",
+        "kalt",
+        "warm",
+        "bewölkt",
+        "windig"
+       ]
+      ]
+     },
+     {
+      "bot": "Wie viel Grad sind es?",
+      "ru": "Сколько градусов?",
+      "replies": [
+       {
+        "de": "Es sind nur zehn Grad.",
+        "ok": true
+       },
+       {
+        "de": "Es ist zehn Grade.",
+        "ok": false,
+        "feedback": "Es sind … Grad (Grad без окончания)."
+       }
+      ],
+      "keywords": [
+       [
+        "grad",
+        "sind",
+        "zehn",
+        "zwanzig",
+        "minus",
+        "fünf"
+       ]
+      ]
+     },
+     {
+      "bot": "Hier im Süden ist es heiß! Dreißig Grad!",
+      "ru": "Здесь на юге жарко! Тридцать градусов!",
+      "replies": [
+       {
+        "de": "Toll! Ich möchte auch Sonne!",
+        "ok": true
+       },
+       {
+        "de": "Gute Nacht!",
+        "ok": false,
+        "feedback": "Не к месту. Порадуйтесь: Toll! или Super!"
+       }
+      ],
+      "keywords": [
+       [
+        "toll",
+        "super",
+        "schön",
+        "sonne"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06-l2",
+   "title": "Hast du den Käse?",
+   "titleRu": "Сыр у тебя?",
+   "goal": "Понять винительный падеж: den, einen, keinen.",
+   "textbook": {
+    "part": "B",
+    "pages": "73",
+    "tracks": [
+     "2.38"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о пикнике и еде",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "r",
+   "rules": [
+    "akkusativ"
+   ],
+   "words": [
+    "den",
+    "einen",
+    "keinen",
+    "meinen",
+    "moment-mal",
+    "sag-mal",
+    "dabei",
+    "orangensaft"
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "Hast du ___ Käse? (der Käse)",
+     "options": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "answer": 1,
+     "rule": "akkusativ"
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich habe ___ Würstchen. (das Würstchen)",
+     "options": [
+      "den",
+      "das",
+      "die"
+     ],
+     "answer": 1,
+     "rule": "akkusativ",
+     "explain": "Средний род в аккузативе не меняется."
+    },
+    {
+     "type": "choice",
+     "prompt": "Wir haben ___ Saft. (нет)",
+     "options": [
+      "kein",
+      "keinen",
+      "keine"
+     ],
+     "answer": 1,
+     "rule": "akkusativ"
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich brauche ___ Tomaten. (мн. ч., определённые)",
+     "options": [
+      "den",
+      "die",
+      "das"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "text": "Ich nehme ___ Apfel. (один)",
+     "hint": "ein → ?",
+     "answers": [
+      "einen"
+     ],
+     "rule": "akkusativ"
+    },
+    {
+     "type": "fill",
+     "text": "Wo ist denn ___ Orangensaft? (der)",
+     "hint": "кто? что? — подлежащее",
+     "answers": [
+      "der"
+     ],
+     "explain": "Здесь Orangensaft — подлежащее (где находится?), поэтому der."
+    },
+    {
+     "type": "fill",
+     "text": "Hast du ___ Orangensaft? (der)",
+     "hint": "кого? что?",
+     "answers": [
+      "den"
+     ],
+     "rule": "akkusativ"
+    },
+    {
+     "type": "order",
+     "ru": "Скажи-ка, сыр у тебя?",
+     "answer": [
+      "Sag mal,",
+      "hast",
+      "du",
+      "den Käse?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "У нас нет сока.",
+     "answer": [
+      "Wir",
+      "haben",
+      "keinen",
+      "Saft."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Moment mal! Wo ist denn der Käse? Ich habe den Käse nicht dabei.",
+     "question": "Что потерялось?",
+     "options": [
+      "сыр",
+      "сок",
+      "сосиски"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Hast du den Käse dabei?",
+     "ru": "Сыр у тебя с собой?"
+    },
+    {
+     "type": "translate",
+     "ru": "Я покупаю торт и кофе.",
+     "accept": [
+      "Ich kaufe einen Kuchen und einen Kaffee.",
+      "Ich kaufe den Kuchen und den Kaffee.",
+      "Ich kaufe Kuchen und Kaffee."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich habe keinen Hunger.",
+     "ru": "Я не голоден."
+    },
+    {
+     "type": "dictation",
+     "text": "Wir haben keinen Saft.",
+     "accept": [
+      "Wir haben keinen Saft"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Собираемся на пикник",
+    "turns": [
+     {
+      "bot": "Sag mal, hast du den Käse?",
+      "ru": "Скажи, сыр у тебя?",
+      "replies": [
+       {
+        "de": "Ja, ich habe den Käse.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe der Käse.",
+        "ok": false,
+        "feedback": "После haben — аккузатив: den Käse."
+       }
+      ],
+      "keywords": [
+       [
+        "käse",
+        "ja",
+        "nein",
+        "habe"
+       ]
+      ]
+     },
+     {
+      "bot": "Und haben wir einen Orangensaft?",
+      "ru": "А апельсиновый сок у нас есть?",
+      "replies": [
+       {
+        "de": "Nein, wir haben keinen Orangensaft.",
+        "ok": true
+       },
+       {
+        "de": "Nein, wir haben kein Orangensaft.",
+        "ok": false,
+        "feedback": "der Saft → keinen Saft."
+       }
+      ],
+      "keywords": [
+       [
+        "keinen",
+        "nein",
+        "ja",
+        "orangensaft",
+        "saft"
+       ]
+      ]
+     },
+     {
+      "bot": "Kein Problem. Ich kaufe einen Saft und eine Cola.",
+      "ru": "Не страшно. Я куплю сок и колу.",
+      "replies": [
+       {
+        "de": "Super! Und ich kaufe die Würstchen.",
+        "ok": true
+       },
+       {
+        "de": "Super! Und ich kaufe den Würstchen.",
+        "ok": false,
+        "feedback": "Würstchen — мн. число (или das): die Würstchen."
+       }
+      ],
+      "keywords": [
+       [
+        "kaufe",
+        "super",
+        "würstchen",
+        "kuchen",
+        "gut"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06-l3",
+   "title": "Was nimmst du?",
+   "titleRu": "Что ты возьмёшь?",
+   "goal": "Заказать еду в закусочной: nehmen, möchte, аккузатив.",
+   "textbook": {
+    "part": "B",
+    "pages": "73",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии «В кафе»",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "vokalwechsel",
+   "rules": [
+    "nehmen-moechte",
+    "akkusativ"
+   ],
+   "words": [
+    "nehmen",
+    "moechte",
+    "lieber",
+    "imbiss",
+    "speisekarte",
+    "pommes",
+    "hamburger",
+    "ketchup",
+    "apfelstrudel",
+    "cola"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "imbiss",
+      "speisekarte",
+      "pommes",
+      "hamburger",
+      "ketchup",
+      "apfelstrudel",
+      "cola"
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "nehmen",
+     "ru": "брать",
+     "forms": {
+      "ich": "nehme",
+      "du": "nimmst",
+      "er/sie": "nimmt",
+      "wir": "nehmen"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "nehmen-moechte"
+    },
+    {
+     "type": "choice",
+     "prompt": "Was ___ du?",
+     "options": [
+      "nehmst",
+      "nimmst",
+      "nimmt"
+     ],
+     "answer": 1,
+     "rule": "nehmen-moechte"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ du einen Kaffee?",
+     "options": [
+      "Möchte",
+      "Möchtest",
+      "Möchten"
+     ],
+     "answer": 1,
+     "rule": "nehmen-moechte"
+    },
+    {
+     "type": "fill",
+     "text": "Ich möchte ___ Hamburger. (один)",
+     "hint": "ein → ?",
+     "answers": [
+      "einen"
+     ],
+     "rule": "akkusativ"
+    },
+    {
+     "type": "fill",
+     "text": "Er ___ die Pommes mit Ketchup.",
+     "hint": "nehmen",
+     "answers": [
+      "nimmt"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Я возьму сосиски и картошку фри.",
+     "answer": [
+      "Ich",
+      "nehme",
+      "die Würstchen",
+      "und",
+      "Pommes."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Я бы лучше взял чай.",
+     "answer": [
+      "Ich",
+      "möchte",
+      "lieber",
+      "einen Tee."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "reading",
+     "title": "Speisekarte",
+     "lines": [
+      "Essen:",
+      "Suppe – 3,20 €",
+      "Hamburger mit Pommes – 7,90 €",
+      "Würstchen mit Salat – 4,50 €",
+      "Kuchen: Apfelstrudel – 3,00 €",
+      "Trinken: Cola – 2,30 €, Tee – 2,00 €, Orangensaft – 2,80 €"
+     ],
+     "questions": [
+      {
+       "q": "Сколько стоит гамбургер с картошкой?",
+       "options": [
+        "3,20 €",
+        "7,90 €",
+        "4,50 €"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Что дешевле всего из напитков?",
+       "options": [
+        "кола",
+        "чай",
+        "сок"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ich nehme einen Hamburger mit Pommes und eine Cola.",
+     "question": "Какой напиток?",
+     "options": [
+      "сок",
+      "кола",
+      "чай"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Ich möchte einen Apfelstrudel, bitte.",
+     "ru": "Я бы хотел яблочный штрудель, пожалуйста."
+    },
+    {
+     "type": "translate",
+     "ru": "Что ты возьмёшь? – Я возьму суп.",
+     "accept": [
+      "Was nimmst du? – Ich nehme die Suppe.",
+      "Was nimmst du? – Ich nehme eine Suppe.",
+      "Was nimmst du? Ich nehme eine Suppe.",
+      "Was nimmst du? Ich nehme die Suppe."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Was nimmst du?",
+     "ru": "Что ты возьмёшь?"
+    },
+    {
+     "type": "minimal_pair",
+     "words": [
+      "nehme",
+      "nimmt"
+     ],
+     "answer": 1,
+     "ru": [
+      "беру",
+      "берёт"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "В закусочной",
+    "turns": [
+     {
+      "bot": "Hallo! Was möchten Sie?",
+      "ru": "Здравствуйте! Что желаете?",
+      "replies": [
+       {
+        "de": "Ich möchte einen Hamburger, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Ich möchte ein Hamburger.",
+        "ok": false,
+        "feedback": "der Hamburger → einen Hamburger."
+       }
+      ],
+      "keywords": [
+       [
+        "hamburger",
+        "suppe",
+        "würstchen",
+        "pommes",
+        "möchte",
+        "nehme"
+       ]
+      ]
+     },
+     {
+      "bot": "Mit Pommes?",
+      "ru": "С картошкой фри?",
+      "replies": [
+       {
+        "de": "Ja, gern. Mit Ketchup, bitte.",
+        "ok": true
+       },
+       {
+        "de": "Nein, danke.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich bin Pommes.",
+        "ok": false,
+        "feedback": "Просто: Ja, gern."
+       }
+      ],
+      "keywords": [
+       [
+        "ja",
+        "nein",
+        "gern",
+        "danke",
+        "ketchup"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was trinken Sie?",
+      "ru": "А что будете пить?",
+      "replies": [
+       {
+        "de": "Ich nehme einen Orangensaft.",
+        "ok": true
+       },
+       {
+        "de": "Ich nimmt einen Orangensaft.",
+        "ok": false,
+        "feedback": "nimmt — для er/sie. С ich: nehme."
+       }
+      ],
+      "keywords": [
+       [
+        "nehme",
+        "möchte",
+        "cola",
+        "saft",
+        "tee",
+        "kaffee",
+        "wasser",
+        "orangensaft"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06-l4",
+   "title": "Hast du keinen Hunger mehr? – Doch!",
+   "titleRu": "Ты больше не голоден? – Голоден!",
+   "goal": "Отвечать на вопросы с отрицанием: ja, nein, doch.",
+   "textbook": {
+    "part": "C",
+    "pages": "74",
+    "tracks": [
+     "2.39"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии с вопросами и ответами",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "r",
+   "rules": [
+    "doch"
+   ],
+   "words": [
+    "doch-2",
+    "mehr"
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "Hast du keinen Hunger? — Я голоден!",
+     "options": [
+      "Ja!",
+      "Doch!",
+      "Nein!"
+     ],
+     "answer": 1,
+     "rule": "doch"
+    },
+    {
+     "type": "choice",
+     "prompt": "Hast du Hunger? — Да.",
+     "options": [
+      "Ja.",
+      "Doch.",
+      "Nein."
+     ],
+     "answer": 0,
+     "rule": "doch",
+     "explain": "Вопрос без отрицания — обычное ja."
+    },
+    {
+     "type": "choice",
+     "prompt": "Spielst du nicht gern Fußball? — Не люблю.",
+     "options": [
+      "Doch.",
+      "Nein.",
+      "Ja."
+     ],
+     "answer": 1,
+     "rule": "doch"
+    },
+    {
+     "type": "choice",
+     "prompt": "Möchtest du kein Würstchen? — Хочу!",
+     "options": [
+      "Doch, gern!",
+      "Ja, gern!",
+      "Nein, danke."
+     ],
+     "answer": 0,
+     "rule": "doch"
+    },
+    {
+     "type": "fill",
+     "text": "Haben wir keinen Käse? – ___! Hier ist er.",
+     "hint": "ja / nein / doch",
+     "answers": [
+      "Doch"
+     ],
+     "rule": "doch"
+    },
+    {
+     "type": "fill",
+     "text": "Trinkst du Kaffee? – ___, ich trinke Tee.",
+     "hint": "ja / nein / doch",
+     "answers": [
+      "Nein"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Ты больше не голоден? – Голоден!",
+     "answer": [
+      "Hast",
+      "du",
+      "keinen Hunger",
+      "mehr?",
+      "Doch!"
+     ],
+     "verbIndex": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "Hast du keine Zeit? – Doch, ich habe Zeit.",
+     "question": "Есть ли у человека время?",
+     "options": [
+      "да",
+      "нет"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "Möchtest du keinen Kuchen? – Nein, danke.",
+     "question": "Хочет ли человек торт?",
+     "options": [
+      "да",
+      "нет"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Doch, ich habe Hunger!",
+     "ru": "Нет-нет, я голоден!"
+    },
+    {
+     "type": "translate",
+     "ru": "Ты не говоришь по-немецки? – Говорю, немного.",
+     "accept": [
+      "Sprichst du nicht Deutsch? – Doch, ein bisschen.",
+      "Sprichst du kein Deutsch? – Doch, ein bisschen.",
+      "Sprichst du nicht Deutsch? Doch, ein bisschen.",
+      "Sprichst du kein Deutsch? Doch, ein bisschen."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Hast du keinen Hunger mehr?",
+     "ru": "Ты больше не голоден?"
+    },
+    {
+     "type": "dictation",
+     "text": "Doch, natürlich!",
+     "accept": [
+      "Doch, natürlich",
+      "Doch natürlich!"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "Hast du Zeit? – Ja.",
+       "есть время"
+      ],
+      [
+       "Hast du keine Zeit? – Doch.",
+       "всё-таки есть время"
+      ],
+      [
+       "Hast du keine Zeit? – Nein.",
+       "времени нет"
+      ]
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "После обеда у бабушки",
+    "turns": [
+     {
+      "bot": "Hast du keinen Hunger mehr?",
+      "ru": "Ты больше не голоден?",
+      "replies": [
+       {
+        "de": "Doch! Ich möchte noch etwas.",
+        "ok": true
+       },
+       {
+        "de": "Nein, danke. Ich habe keinen Hunger mehr.",
+        "ok": true
+       },
+       {
+        "de": "Ja! Ich habe Hunger.",
+        "ok": false,
+        "feedback": "На вопрос с keinen «ещё как голоден» — это Doch!"
+       }
+      ],
+      "keywords": [
+       [
+        "doch",
+        "nein",
+        "hunger",
+        "danke"
+       ]
+      ]
+     },
+     {
+      "bot": "Möchtest du keinen Kuchen?",
+      "ru": "Не хочешь торта?",
+      "replies": [
+       {
+        "de": "Doch, gern!",
+        "ok": true
+       },
+       {
+        "de": "Nein, danke.",
+        "ok": true
+       },
+       {
+        "de": "Ja, gern!",
+        "ok": false,
+        "feedback": "Вопрос с отрицанием (keinen): «хочу» = Doch, gern!"
+       }
+      ],
+      "keywords": [
+       [
+        "doch",
+        "nein",
+        "gern",
+        "danke"
+       ]
+      ]
+     },
+     {
+      "bot": "Trinkst du einen Tee?",
+      "ru": "Выпьешь чаю?",
+      "replies": [
+       {
+        "de": "Ja, gern.",
+        "ok": true
+       },
+       {
+        "de": "Doch, gern.",
+        "ok": false,
+        "feedback": "В вопросе нет отрицания — отвечаем Ja."
+       }
+      ],
+      "keywords": [
+       [
+        "ja",
+        "nein",
+        "gern",
+        "danke"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06-l5",
+   "title": "Freizeit und Hobbys",
+   "titleRu": "Свободное время и хобби",
+   "goal": "Рассказать о хобби: lesen, treffen, fahren, gern, macht Spaß.",
+   "textbook": {
+    "part": "D",
+    "pages": "75",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о хобби",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "vokalwechsel",
+   "rules": [
+    "konj-4",
+    "hobbys"
+   ],
+   "words": [
+    "lesen",
+    "treffen",
+    "fahren",
+    "schwimmen",
+    "wandern",
+    "tanzen",
+    "joggen",
+    "grillen",
+    "fotografieren",
+    "surfen",
+    "hobby",
+    "freizeit",
+    "gitarre",
+    "fussball",
+    "ski",
+    "spass",
+    "macht-spass",
+    "oft",
+    "manchmal",
+    "roman",
+    "zeitung",
+    "internet",
+    "wichtig"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "schwimmen",
+       "плавать"
+      ],
+      [
+       "wandern",
+       "ходить в походы"
+      ],
+      [
+       "tanzen",
+       "танцевать"
+      ],
+      [
+       "lesen",
+       "читать"
+      ],
+      [
+       "Ski fahren",
+       "кататься на лыжах"
+      ],
+      [
+       "Freunde treffen",
+       "встречаться с друзьями"
+      ]
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "fahren",
+     "ru": "ехать",
+     "forms": {
+      "ich": "fahre",
+      "du": "fährst",
+      "er/sie": "fährt",
+      "wir": "fahren"
+     },
+     "given": [
+      "ich"
+     ],
+     "rule": "konj-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "Max ___ gern Romane.",
+     "options": [
+      "lest",
+      "liest",
+      "lesst"
+     ],
+     "answer": 1,
+     "rule": "konj-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "Am Samstag ___ Anna Freunde.",
+     "options": [
+      "treffet",
+      "trefft",
+      "trifft"
+     ],
+     "answer": 2,
+     "rule": "konj-4"
+    },
+    {
+     "type": "fill",
+     "text": "___ du gern Fahrrad? (fahren)",
+     "hint": "du …",
+     "answers": [
+      "Fährst",
+      "Faehrst"
+     ],
+     "rule": "konj-4"
+    },
+    {
+     "type": "fill",
+     "text": "Mein ___ ist Gitarre spielen.",
+     "hint": "хобби",
+     "answers": [
+      "Hobby"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Что ты любишь делать в свободное время?",
+     "answer": [
+      "Was",
+      "machst",
+      "du",
+      "gern",
+      "in der Freizeit?"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Танцы — это весело!",
+     "answer": [
+      "Tanzen",
+      "macht",
+      "Spaß!"
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ich jogge jeden Tag. Und am Wochenende spiele ich Fußball.",
+     "question": "Что человек делает на выходных?",
+     "options": [
+      "бегает",
+      "играет в футбол",
+      "плавает"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "reading",
+     "title": "Mein Profil",
+     "lines": [
+      "Ich heiße Ben und bin 30 Jahre alt.",
+      "Freizeit: Sport ist für mich sehr wichtig. Im Winter fahre ich Ski, im Sommer wandere ich.",
+      "Ich lese auch gern, zum Beispiel Romane.",
+      "Tanzen finde ich nicht so toll. Aber ich spiele gern Gitarre.",
+      "Am Wochenende treffe ich oft Freunde. Wir grillen oder gehen ins Kino."
+     ],
+     "questions": [
+      {
+       "q": "Что Бен делает зимой?",
+       "options": [
+        "ходит в походы",
+        "катается на лыжах",
+        "плавает"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Что Бен не очень любит?",
+       "options": [
+        "танцы",
+        "гитару",
+        "чтение"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich lese gern. Das macht Spaß!",
+     "ru": "Я люблю читать. Это весело!"
+    },
+    {
+     "type": "translate",
+     "ru": "Летом я часто плаваю.",
+     "accept": [
+      "Im Sommer schwimme ich oft.",
+      "Ich schwimme im Sommer oft."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Am Wochenende treffe ich Freunde.",
+     "ru": "На выходных я встречаюсь с друзьями."
+    },
+    {
+     "type": "dictation",
+     "text": "Er fährt gern Ski.",
+     "accept": [
+      "Er faehrt gern Ski."
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Знакомство: хобби",
+    "turns": [
+     {
+      "bot": "Was machst du gern in der Freizeit?",
+      "ru": "Что ты любишь делать в свободное время?",
+      "replies": [
+       {
+        "de": "Ich lese gern und ich wandere gern.",
+        "ok": true
+       },
+       {
+        "de": "Ich gern lese.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Ich lese gern."
+       }
+      ],
+      "keywords": [
+       [
+        "gern",
+        "lese",
+        "wandere",
+        "schwimme",
+        "tanze",
+        "jogge",
+        "spiele",
+        "koche",
+        "fotografiere"
+       ]
+      ]
+     },
+     {
+      "bot": "Toll! Fährst du auch Ski?",
+      "ru": "Здорово! А на лыжах катаешься?",
+      "replies": [
+       {
+        "de": "Nein, ich fahre nicht Ski.",
+        "ok": true
+       },
+       {
+        "de": "Ja, im Winter fahre ich oft Ski.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich fährt Ski.",
+        "ok": false,
+        "feedback": "fährt — для er/sie. С ich: fahre."
+       }
+      ],
+      "keywords": [
+       [
+        "fahre",
+        "ski",
+        "nein",
+        "ja",
+        "winter"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was macht dein Mann oder deine Frau gern?",
+      "ru": "А что любит твой муж или жена?",
+      "replies": [
+       {
+        "de": "Mein Mann spielt gern Gitarre.",
+        "ok": true
+       },
+       {
+        "de": "Meine Frau liest gern.",
+        "ok": true
+       },
+       {
+        "de": "Meine Frau lest gern.",
+        "ok": false,
+        "feedback": "lesen: er/sie liest."
+       }
+      ],
+      "keywords": [
+       [
+        "gern",
+        "spielt",
+        "liest",
+        "kocht",
+        "tanzt",
+        "fährt",
+        "trifft"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch06-l6",
+   "title": "Reiseland D-A-CH",
+   "titleRu": "Путешествие по D-A-CH + повторение",
+   "goal": "Назвать времена года, прочитать о поездках, повторить главу.",
+   "textbook": {
+    "part": "E",
+    "pages": "76–77",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о путешествиях для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "r",
+   "rules": [
+    "akkusativ",
+    "konj-4",
+    "wetter",
+    "doch"
+   ],
+   "words": [
+    "fruehling",
+    "sommer",
+    "herbst",
+    "winter",
+    "urlaub",
+    "meer",
+    "berg",
+    "see",
+    "natur",
+    "es-gibt",
+    "wieder",
+    "im-sommer",
+    "leute",
+    "ans-meer"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "fruehling",
+      "sommer",
+      "herbst",
+      "winter",
+      "urlaub",
+      "meer",
+      "berg",
+      "see"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "der Frühling",
+       "весна"
+      ],
+      [
+       "der Sommer",
+       "лето"
+      ],
+      [
+       "der Herbst",
+       "осень"
+      ],
+      [
+       "der Winter",
+       "зима"
+      ],
+      [
+       "das Meer",
+       "море"
+      ],
+      [
+       "die Berge",
+       "горы"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Как сказать «зимой»?",
+     "options": [
+      "am Winter",
+      "im Winter",
+      "um Winter"
+     ],
+     "answer": 1,
+     "explain": "С временами года — im: im Sommer, im Winter."
+    },
+    {
+     "type": "reading",
+     "title": "Urlaub in D-A-CH",
+     "lines": [
+      "Im Norden von Deutschland gibt es das Meer: die Nordsee und die Ostsee.",
+      "Im Sommer schwimmen viele Leute dort. Aber es ist oft windig und nicht so warm.",
+      "Im Süden gibt es die Alpen. Im Winter fahren viele Leute dort Ski.",
+      "Im Sommer wandern sie oder fahren Fahrrad.",
+      "In Österreich und in der Schweiz gibt es viele Berge und Seen.",
+      "D-A-CH macht Spaß – im Frühling, im Sommer, im Herbst und im Winter!"
+     ],
+     "questions": [
+      {
+       "q": "Где море?",
+       "options": [
+        "на севере",
+        "на юге",
+        "в Австрии"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Что делают в Альпах зимой?",
+       "options": [
+        "плавают",
+        "катаются на лыжах",
+        "загорают"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Какая погода на море?",
+       "options": [
+        "часто ветрено",
+        "всегда жарко",
+        "всегда снег"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich möchte ___ Urlaub machen. (der Urlaub, один)",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "answer": 1,
+     "rule": "akkusativ"
+    },
+    {
+     "type": "fill",
+     "text": "Im Winter ___ Igor Ski. (fahren)",
+     "hint": "er …",
+     "answers": [
+      "fährt",
+      "faehrt"
+     ],
+     "rule": "konj-4"
+    },
+    {
+     "type": "fill",
+     "text": "Hast du keinen Urlaub? – ___, im Sommer!",
+     "hint": "ja / nein / doch",
+     "answers": [
+      "Doch"
+     ],
+     "rule": "doch",
+     "explain": "Вопрос с отрицанием (keinen), а отпуск есть — Doch."
+    },
+    {
+     "type": "order",
+     "ru": "В Австрии много гор.",
+     "answer": [
+      "In Österreich",
+      "gibt",
+      "es",
+      "viele Berge."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Летом мы едем на море.",
+     "answer": [
+      "Im Sommer",
+      "fahren",
+      "wir",
+      "ans Meer."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Im Herbst ist es oft bewölkt und es regnet.",
+     "question": "О каком времени года речь?",
+     "options": [
+      "весна",
+      "осень",
+      "лето"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Im Sommer fahren wir ans Meer.",
+     "ru": "Летом мы едем на море."
+    },
+    {
+     "type": "translate",
+     "ru": "Зимой я снова еду в горы.",
+     "accept": [
+      "Im Winter fahre ich wieder in die Berge.",
+      "Ich fahre im Winter wieder in die Berge."
+     ],
+     "selfCheck": true
+    },
+    {
+     "type": "speak",
+     "text": "In der Schweiz gibt es viele Seen.",
+     "ru": "В Швейцарии много озёр."
+    },
+    {
+     "type": "dictation",
+     "text": "Im Winter schneit es.",
+     "accept": [
+      "Im Winter schneit es"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Планируем отпуск",
+    "turns": [
+     {
+      "bot": "Wir machen Urlaub! Fahren wir ans Meer oder in die Berge?",
+      "ru": "Мы едем в отпуск! К морю или в горы?",
+      "replies": [
+       {
+        "de": "Ich möchte lieber in die Berge.",
+        "ok": true
+       },
+       {
+        "de": "Ans Meer! Ich schwimme gern.",
+        "ok": true
+       },
+       {
+        "de": "Ich möchte lieber in den Meer.",
+        "ok": false,
+        "feedback": "das Meer → ans Meer (к морю)."
+       }
+      ],
+      "keywords": [
+       [
+        "meer",
+        "berge",
+        "lieber",
+        "möchte",
+        "schwimme",
+        "wandere"
+       ]
+      ]
+     },
+     {
+      "bot": "Gut! Und was machen wir dort?",
+      "ru": "Хорошо! А что мы там будем делать?",
+      "replies": [
+       {
+        "de": "Wir wandern und fotografieren.",
+        "ok": true
+       },
+       {
+        "de": "Wir wandert und fotografiert.",
+        "ok": false,
+        "feedback": "wir + -en: wandern, fotografieren."
+       }
+      ],
+      "keywords": [
+       [
+        "wandern",
+        "schwimmen",
+        "fotografieren",
+        "fahren",
+        "grillen"
+       ]
+      ]
+     },
+     {
+      "bot": "Und es regnet oft. Hast du keine Idee?",
+      "ru": "А дожди часто идут. Нет идей?",
+      "replies": [
+       {
+        "de": "Doch! Dann lesen wir oder gehen ins Kino.",
+        "ok": true
+       },
+       {
+        "de": "Ja! Dann lesen wir.",
+        "ok": false,
+        "feedback": "Вопрос с отрицанием (keine Idee) — «есть идея!» = Doch!"
+       }
+      ],
+      "keywords": [
+       [
+        "doch",
+        "lesen",
+        "kino",
+        "spielen",
+        "nein"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
