@@ -1,0 +1,2421 @@
+{
+ "id": "ch07",
+ "number": 7,
+ "title": "Lernen – ein Leben lang",
+ "titleRu": "Учиться всю жизнь",
+ "textbook": "Schritte International Neu A1.1, Lektion 7, стр. 82–93",
+ "names": [
+  "Anna",
+  "Tim",
+  "Paul",
+  "Eva",
+  "Max",
+  "Weber",
+  "Müller",
+  "Sofia",
+  "Olga",
+  "Igor",
+  "Anton",
+  "Maria",
+  "Nico",
+  "Emma",
+  "Ben",
+  "Lili",
+  "Lara",
+  "Jonas",
+  "Julia",
+  "Mia",
+  "Leon",
+  "Kim",
+  "Felix",
+  "Robert",
+  "Mark",
+  "Tina",
+  "Berlin",
+  "Hamburg",
+  "Wien",
+  "Köln",
+  "München",
+  "Kasan",
+  "Italien",
+  "Salzburg",
+  "Hula-Hoop",
+  "Duolingo",
+  "Nicos",
+  "Weg",
+  "Schritte",
+  "Walter"
+ ],
+ "words": [
+  {
+   "id": "koennen",
+   "de": "können",
+   "ru": "мочь, уметь",
+   "pos": "verb",
+   "forms": [
+    "kann",
+    "kannst",
+    "können",
+    "könnt"
+   ]
+  },
+  {
+   "id": "wollen",
+   "de": "wollen",
+   "ru": "хотеть (твёрдо)",
+   "pos": "verb",
+   "forms": [
+    "will",
+    "willst",
+    "wollen",
+    "wollt"
+   ]
+  },
+  {
+   "id": "singen",
+   "de": "singen",
+   "ru": "петь",
+   "pos": "verb",
+   "forms": [
+    "singe",
+    "singst",
+    "singt"
+   ]
+  },
+  {
+   "id": "malen",
+   "de": "malen",
+   "ru": "рисовать (красками)",
+   "pos": "verb",
+   "forms": [
+    "male",
+    "malst",
+    "malt"
+   ]
+  },
+  {
+   "id": "backen",
+   "de": "backen",
+   "ru": "печь",
+   "pos": "verb",
+   "forms": [
+    "backe",
+    "backst",
+    "backt"
+   ]
+  },
+  {
+   "id": "ueben",
+   "de": "üben",
+   "ru": "упражняться, тренировать",
+   "pos": "verb",
+   "forms": [
+    "übe",
+    "übst",
+    "übt",
+    "üben"
+   ]
+  },
+  {
+   "id": "helfen",
+   "de": "helfen",
+   "ru": "помогать",
+   "pos": "verb",
+   "forms": [
+    "helfe",
+    "hilfst",
+    "hilft",
+    "helfen"
+   ]
+  },
+  {
+   "id": "verstehen",
+   "de": "verstehen",
+   "ru": "понимать",
+   "pos": "verb",
+   "forms": [
+    "verstehe",
+    "verstehst",
+    "versteht",
+    "verstehen"
+   ]
+  },
+  {
+   "id": "klavier",
+   "de": "Klavier",
+   "ru": "пианино",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Klaviere"
+  },
+  {
+   "id": "tennis",
+   "de": "Tennis",
+   "ru": "теннис",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "auto",
+   "de": "Auto",
+   "ru": "машина",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Autos"
+  },
+  {
+   "id": "gar-nicht",
+   "de": "gar nicht",
+   "ru": "совсем не",
+   "pos": "phrase",
+   "forms": [
+    "gar"
+   ]
+  },
+  {
+   "id": "wirklich",
+   "de": "wirklich",
+   "ru": "действительно",
+   "pos": "func"
+  },
+  {
+   "id": "richtig-2",
+   "de": "richtig gut",
+   "ru": "по-настоящему хорошо",
+   "pos": "phrase"
+  },
+  {
+   "id": "weiterbildung",
+   "de": "Weiterbildung",
+   "ru": "повышение квалификации, доп. обучение",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Weiterbildungen"
+  },
+  {
+   "id": "ferien",
+   "de": "Ferien",
+   "ru": "каникулы, отпуск (мн. ч.)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Ferien"
+  },
+  {
+   "id": "vokabel",
+   "de": "Vokabel",
+   "ru": "слово (для заучивания)",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Vokabeln"
+  },
+  {
+   "id": "grammatik",
+   "de": "Grammatik",
+   "ru": "грамматика",
+   "pos": "noun",
+   "article": "die",
+   "plural": "–"
+  },
+  {
+   "id": "tipp",
+   "de": "Tipp",
+   "ru": "совет",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Tipps"
+  },
+  {
+   "id": "fehler",
+   "de": "Fehler",
+   "ru": "ошибка",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Fehler"
+  },
+  {
+   "id": "text",
+   "de": "Text",
+   "ru": "текст",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Texte"
+  },
+  {
+   "id": "bus",
+   "de": "Bus",
+   "ru": "автобус",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Busse"
+  },
+  {
+   "id": "park",
+   "de": "Park",
+   "ru": "парк",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Parks"
+  },
+  {
+   "id": "stunde",
+   "de": "Stunde",
+   "ru": "час (60 минут); урок",
+   "pos": "noun",
+   "article": "die",
+   "plural": "Stunden"
+  },
+  {
+   "id": "tandempartner",
+   "de": "Tandempartner",
+   "ru": "партнёр по языковому обмену",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Tandempartner"
+  },
+  {
+   "id": "kapitel",
+   "de": "Kapitel",
+   "ru": "глава",
+   "pos": "noun",
+   "article": "das",
+   "plural": "Kapitel"
+  },
+  {
+   "id": "perfekt",
+   "de": "Perfekt",
+   "ru": "прошедшее время Perfekt",
+   "pos": "noun",
+   "article": "das",
+   "plural": "–"
+  },
+  {
+   "id": "ohne",
+   "de": "ohne",
+   "ru": "без",
+   "pos": "func"
+  },
+  {
+   "id": "ueber",
+   "de": "über",
+   "ru": "о, про; над",
+   "pos": "func"
+  },
+  {
+   "id": "weiter",
+   "de": "weiter",
+   "ru": "дальше",
+   "pos": "func"
+  },
+  {
+   "id": "schwer",
+   "de": "schwer",
+   "ru": "трудный; тяжёлый",
+   "pos": "adj"
+  },
+  {
+   "id": "leicht",
+   "de": "leicht",
+   "ru": "лёгкий",
+   "pos": "adj"
+  },
+  {
+   "id": "gestern",
+   "de": "gestern",
+   "ru": "вчера",
+   "pos": "func"
+  },
+  {
+   "id": "schon-mal",
+   "de": "schon mal",
+   "ru": "когда-нибудь (уже)",
+   "pos": "phrase"
+  },
+  {
+   "id": "noch-nie",
+   "de": "noch nie",
+   "ru": "ещё ни разу",
+   "pos": "phrase",
+   "forms": [
+    "nie"
+   ]
+  },
+  {
+   "id": "zuerst",
+   "de": "zuerst",
+   "ru": "сначала",
+   "pos": "func"
+  },
+  {
+   "id": "nach-hause",
+   "de": "nach Hause",
+   "ru": "домой",
+   "pos": "phrase"
+  },
+  {
+   "id": "stadt-in-die",
+   "de": "in die Stadt",
+   "ru": "в город (куда?)",
+   "pos": "phrase"
+  },
+  {
+   "id": "kilometer",
+   "de": "Kilometer",
+   "ru": "километр",
+   "pos": "noun",
+   "article": "der",
+   "plural": "Kilometer"
+  },
+  {
+   "id": "perfekt-haben",
+   "de": "haben + Partizip",
+   "ru": "прошедшее время с haben",
+   "pos": "phrase",
+   "forms": [
+    "gemacht",
+    "gelernt",
+    "gekauft",
+    "gespielt",
+    "gekocht",
+    "gehört",
+    "gefrühstückt",
+    "gearbeitet",
+    "geübt",
+    "gemalt",
+    "gesucht",
+    "gewohnt",
+    "gebraucht",
+    "gebacken",
+    "gegrillt",
+    "getanzt",
+    "gejoggt",
+    "gesurft",
+    "fotografiert"
+   ]
+  },
+  {
+   "id": "partizip-en",
+   "de": "gesehen",
+   "ru": "увидел; неправильные причастия на -en",
+   "pos": "verb",
+   "forms": [
+    "gegessen",
+    "getrunken",
+    "geschlafen",
+    "getroffen",
+    "gelesen",
+    "geschrieben",
+    "gesprochen",
+    "genommen",
+    "gefunden",
+    "gesungen",
+    "geholfen",
+    "verstanden"
+   ]
+  },
+  {
+   "id": "partizip-trenn",
+   "de": "eingekauft",
+   "ru": "причастия глаголов с приставкой",
+   "pos": "verb",
+   "forms": [
+    "aufgeräumt",
+    "ferngesehen",
+    "angerufen",
+    "angefangen"
+   ]
+  },
+  {
+   "id": "perfekt-sein",
+   "de": "sein + Partizip",
+   "ru": "прошедшее время с sein (движение)",
+   "pos": "phrase",
+   "forms": [
+    "gegangen",
+    "gefahren",
+    "gekommen",
+    "aufgestanden",
+    "geschwommen",
+    "gewandert",
+    "geflogen"
+   ]
+  },
+  {
+   "id": "spass-gemacht",
+   "de": "Das hat Spaß gemacht!",
+   "ru": "Было весело!",
+   "pos": "phrase"
+  }
+ ],
+ "rules": [
+  {
+   "id": "koennen",
+   "title": "können — мочь, уметь",
+   "text": [
+    "können — модальный глагол. У ich и er/sie одинаково и без окончания: ich kann, er kann.",
+    "Второй глагол стоит в самом конце в инфинитиве: Ich kann gut schwimmen.",
+    "Умение по-русски «я умею плавать», по-немецки тоже можно с können. Языки: Ich kann Deutsch (можно без sprechen).",
+    "Как хорошо: sehr gut, gut, nicht so gut, gar nicht."
+   ],
+   "table": {
+    "head": [
+     "лицо",
+     "können"
+    ],
+    "rows": [
+     [
+      "ich",
+      "kann"
+     ],
+     [
+      "du",
+      "kannst"
+     ],
+     [
+      "er/sie",
+      "kann"
+     ],
+     [
+      "wir",
+      "können"
+     ],
+     [
+      "ihr",
+      "könnt"
+     ],
+     [
+      "sie/Sie",
+      "können"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Kannst du gut kochen?",
+     "ru": "Ты хорошо готовишь?"
+    },
+    {
+     "de": "Lara kann wirklich gut singen.",
+     "ru": "Лара по-настоящему хорошо поёт."
+    },
+    {
+     "de": "Ich kann gar nicht tanzen.",
+     "ru": "Я совсем не умею танцевать."
+    }
+   ]
+  },
+  {
+   "id": "wollen",
+   "title": "wollen — хотеть",
+   "text": [
+    "wollen — твёрдое желание, план: Ich will Deutsch lernen.",
+    "Тоже без окончания у ich и er/sie: ich will, er will. du willst.",
+    "Не путайте: ich will = я хочу (а не «я буду», как в английском will).",
+    "möchte — мягче и вежливее (в кафе, в просьбах); will — о планах и решениях."
+   ],
+   "table": {
+    "head": [
+     "лицо",
+     "wollen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "will"
+     ],
+     [
+      "du",
+      "willst"
+     ],
+     [
+      "er/sie",
+      "will"
+     ],
+     [
+      "wir",
+      "wollen"
+     ],
+     [
+      "ihr",
+      "wollt"
+     ],
+     [
+      "sie/Sie",
+      "wollen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wir wollen in den Ferien Italienisch lernen.",
+     "ru": "Мы хотим на каникулах учить итальянский."
+    },
+    {
+     "de": "Was willst du am Wochenende machen?",
+     "ru": "Что ты хочешь делать на выходных?"
+    },
+    {
+     "de": "Er will nicht früh aufstehen.",
+     "ru": "Он не хочет рано вставать."
+    }
+   ]
+  },
+  {
+   "id": "satzklammer",
+   "title": "Рамка предложения",
+   "text": [
+    "С können, wollen, möchte предложение берётся в «рамку»: модальный глагол на 2-м месте, второй глагол — в самом конце.",
+    "Ich kann gut Fahrrad fahren. Wir wollen am Samstag Freunde treffen.",
+    "Так же устроено прошедшее время: Ich habe Deutsch gelernt.",
+    "Всё остальное — между двумя частями рамки."
+   ],
+   "table": {
+    "head": [
+     "1",
+     "2",
+     "…",
+     "конец"
+    ],
+    "rows": [
+     [
+      "Ich",
+      "kann",
+      "sehr gut",
+      "schwimmen."
+     ],
+     [
+      "Am Abend",
+      "will",
+      "ich",
+      "lesen."
+     ],
+     [
+      "Wir",
+      "haben",
+      "gestern",
+      "Pizza gegessen."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Ich will heute nicht kochen.",
+     "ru": "Я не хочу сегодня готовить."
+    },
+    {
+     "de": "Kannst du mir helfen?",
+     "ru": "Ты можешь мне помочь?"
+    },
+    {
+     "de": "Morgen wollen wir in den Park gehen.",
+     "ru": "Завтра мы хотим пойти в парк."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-haben",
+   "title": "Прошедшее время (Perfekt) с haben",
+   "text": [
+    "В разговоре о прошлом немцы используют Perfekt: haben на 2-м месте + причастие в конце.",
+    "Причастие правильных глаголов: ge + основа + t: machen → gemacht, lernen → gelernt.",
+    "Основа на -t: ge-arbeit-et (gearbeitet). Глаголы на -ieren без ge-: fotografiert.",
+    "Отделяемые приставки: ge между приставкой и основой: eingekauft, aufgeräumt."
+   ],
+   "table": {
+    "head": [
+     "инфинитив",
+     "причастие"
+    ],
+    "rows": [
+     [
+      "machen",
+      "gemacht"
+     ],
+     [
+      "kaufen",
+      "gekauft"
+     ],
+     [
+      "arbeiten",
+      "gearbeitet"
+     ],
+     [
+      "fotografieren",
+      "fotografiert"
+     ],
+     [
+      "einkaufen",
+      "eingekauft"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Was hast du gestern gemacht?",
+     "ru": "Что ты делал вчера?"
+    },
+    {
+     "de": "Ich habe Deutsch gelernt.",
+     "ru": "Я учил немецкий."
+    },
+    {
+     "de": "Das hat Spaß gemacht!",
+     "ru": "Было весело!"
+    }
+   ]
+  },
+  {
+   "id": "partizip-en",
+   "title": "Неправильные причастия на -en",
+   "text": [
+    "Многие частые глаголы образуют причастие на -en, иногда с другой гласной. Их учим наизусть, как слова.",
+    "essen → gegessen, trinken → getrunken, schlafen → geschlafen, lesen → gelesen, sehen → gesehen.",
+    "treffen → getroffen, sprechen → gesprochen, schreiben → geschrieben, nehmen → genommen.",
+    "fernsehen → ferngesehen, anrufen → angerufen."
+   ],
+   "table": {
+    "head": [
+     "инфинитив",
+     "причастие"
+    ],
+    "rows": [
+     [
+      "essen",
+      "gegessen"
+     ],
+     [
+      "trinken",
+      "getrunken"
+     ],
+     [
+      "sehen",
+      "gesehen"
+     ],
+     [
+      "treffen",
+      "getroffen"
+     ],
+     [
+      "schreiben",
+      "geschrieben"
+     ],
+     [
+      "anrufen",
+      "angerufen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Wir haben Pizza gegessen.",
+     "ru": "Мы ели пиццу."
+    },
+    {
+     "de": "Hast du den Film gesehen?",
+     "ru": "Ты видел фильм?"
+    },
+    {
+     "de": "Ich habe meine Mutter angerufen.",
+     "ru": "Я позвонил маме."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-sein",
+   "title": "Perfekt с sein",
+   "text": [
+    "Глаголы движения из точки А в точку Б образуют Perfekt с sein: gehen, fahren, kommen, fliegen.",
+    "Также aufstehen: Ich bin um sieben aufgestanden.",
+    "Ich bin in die Stadt gegangen. Er ist nach Hause gekommen.",
+    "Вопрос об опыте: Bist du schon mal … gefahren? – Ja, schon einmal. / Nein, noch nie."
+   ],
+   "table": {
+    "head": [
+     "инфинитив",
+     "Perfekt"
+    ],
+    "rows": [
+     [
+      "gehen",
+      "ist gegangen"
+     ],
+     [
+      "fahren",
+      "ist gefahren"
+     ],
+     [
+      "kommen",
+      "ist gekommen"
+     ],
+     [
+      "aufstehen",
+      "ist aufgestanden"
+     ],
+     [
+      "schwimmen",
+      "ist geschwommen"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "de": "Ich bin heute in die Stadt gegangen.",
+     "ru": "Сегодня я ходил в город."
+    },
+    {
+     "de": "Bist du schon mal Ski gefahren? – Nein, noch nie.",
+     "ru": "Ты когда-нибудь катался на лыжах? – Нет, ни разу."
+    },
+    {
+     "de": "Am Abend sind wir nach Hause gekommen.",
+     "ru": "Вечером мы пришли домой."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ch07-l1",
+   "title": "Ich kann gut schwimmen.",
+   "titleRu": "Я хорошо плаваю",
+   "goal": "Сказать, что умеешь и что нет: können.",
+   "textbook": {
+    "part": "A",
+    "pages": "84",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии об умениях",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "rhythmus",
+   "rules": [
+    "koennen",
+    "satzklammer"
+   ],
+   "words": [
+    "koennen",
+    "singen",
+    "malen",
+    "backen",
+    "klavier",
+    "tennis",
+    "auto",
+    "gar-nicht",
+    "wirklich",
+    "richtig-2"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "singen",
+       "петь"
+      ],
+      [
+       "malen",
+       "рисовать"
+      ],
+      [
+       "Kuchen backen",
+       "печь пирог"
+      ],
+      [
+       "Klavier spielen",
+       "играть на пианино"
+      ],
+      [
+       "Auto fahren",
+       "водить машину"
+      ]
+     ]
+    },
+    {
+     "type": "conjugation",
+     "verb": "können",
+     "ru": "мочь, уметь",
+     "forms": {
+      "ich": "kann",
+      "du": "kannst",
+      "er/sie": "kann",
+      "wir": "können",
+      "ihr": "könnt",
+      "sie/Sie": "können"
+     },
+     "given": [
+      "wir"
+     ],
+     "rule": "koennen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Lara ___ gut singen.",
+     "options": [
+      "kannt",
+      "kann",
+      "kannst"
+     ],
+     "answer": 1,
+     "rule": "koennen",
+     "explain": "У er/sie нет окончания: sie kann."
+    },
+    {
+     "type": "choice",
+     "prompt": "Как правильно?",
+     "options": [
+      "Ich kann schwimmen gut.",
+      "Ich kann gut schwimmen.",
+      "Ich schwimmen kann gut."
+     ],
+     "answer": 1,
+     "rule": "satzklammer"
+    },
+    {
+     "type": "fill",
+     "text": "___ du Klavier spielen?",
+     "hint": "können",
+     "answers": [
+      "Kannst"
+     ],
+     "rule": "koennen"
+    },
+    {
+     "type": "fill",
+     "text": "Wir ___ gut Tennis spielen.",
+     "hint": "können",
+     "answers": [
+      "können"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Я совсем не умею танцевать.",
+     "answer": [
+      "Ich",
+      "kann",
+      "gar nicht",
+      "tanzen."
+     ],
+     "verbIndex": 1,
+     "rule": "satzklammer"
+    },
+    {
+     "type": "order",
+     "ru": "Ты хорошо водишь машину?",
+     "answer": [
+      "Kannst",
+      "du",
+      "gut",
+      "Auto fahren?"
+     ],
+     "verbIndex": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "Ich kann gut kochen, aber ich kann nicht so gut backen.",
+     "question": "Что получается хуже?",
+     "options": [
+      "готовить",
+      "печь",
+      "петь"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Ich kann ein bisschen Deutsch.",
+     "ru": "Я немного знаю немецкий."
+    },
+    {
+     "type": "translate",
+     "ru": "Мой муж по-настоящему хорошо готовит.",
+     "accept": [
+      "Mein Mann kann richtig gut kochen.",
+      "Mein Mann kocht richtig gut."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Kannst du gut singen? – Nein, gar nicht!",
+     "ru": "Ты хорошо поёшь? – Нет, совсем нет!"
+    },
+    {
+     "type": "dictation",
+     "text": "Er kann gut malen.",
+     "accept": [
+      "Er kann gut malen"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Kannst du Fahrrad fahren?",
+     "audio": true,
+     "options": [
+      "Ja, sehr gut.",
+      "Ja, ich fahre gestern.",
+      "Ja, ich kann Fahrrad."
+     ],
+     "answer": 0
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Игра «Кто что умеет?»",
+    "turns": [
+     {
+      "bot": "Kannst du gut schwimmen?",
+      "ru": "Ты хорошо плаваешь?",
+      "replies": [
+       {
+        "de": "Ja, ich kann sehr gut schwimmen.",
+        "ok": true
+       },
+       {
+        "de": "Nein, nicht so gut.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich kann schwimme.",
+        "ok": false,
+        "feedback": "После kann — инфинитив: schwimmen."
+       }
+      ],
+      "keywords": [
+       [
+        "kann",
+        "schwimmen",
+        "gut",
+        "ja",
+        "nein"
+       ]
+      ]
+     },
+     {
+      "bot": "Und kannst du Gitarre spielen?",
+      "ru": "А на гитаре играешь?",
+      "replies": [
+       {
+        "de": "Nein, ich kann gar nicht Gitarre spielen.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ein bisschen.",
+        "ok": true
+       },
+       {
+        "de": "Nein, ich nicht kann Gitarre spielen.",
+        "ok": false,
+        "feedback": "kann на 2-м месте, nicht после: ich kann nicht …"
+       }
+      ],
+      "keywords": [
+       [
+        "kann",
+        "gitarre",
+        "nein",
+        "ja",
+        "bisschen",
+        "gar"
+       ]
+      ]
+     },
+     {
+      "bot": "Was kann dein Partner oder deine Partnerin gut?",
+      "ru": "А что хорошо умеет твой партнёр или партнёрша?",
+      "replies": [
+       {
+        "de": "Meine Frau kann richtig gut malen.",
+        "ok": true
+       },
+       {
+        "de": "Mein Mann kann gut kochen.",
+        "ok": true
+       },
+       {
+        "de": "Mein Mann kannst gut kochen.",
+        "ok": false,
+        "feedback": "er kann (без -st)."
+       }
+      ],
+      "keywords": [
+       [
+        "kann",
+        "gut",
+        "kochen",
+        "malen",
+        "singen",
+        "tanzen",
+        "backen"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07-l2",
+   "title": "Ich will das so gern lernen!",
+   "titleRu": "Я так хочу этому научиться!",
+   "goal": "Рассказать о планах и желаниях: wollen, рамка предложения.",
+   "textbook": {
+    "part": "B",
+    "pages": "85",
+    "tracks": [
+     "2.52"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о планах",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "rhythmus",
+   "rules": [
+    "wollen",
+    "satzklammer"
+   ],
+   "words": [
+    "wollen",
+    "weiterbildung",
+    "ferien",
+    "helfen",
+    "park"
+   ],
+   "exercises": [
+    {
+     "type": "conjugation",
+     "verb": "wollen",
+     "ru": "хотеть",
+     "forms": {
+      "ich": "will",
+      "du": "willst",
+      "er/sie": "will",
+      "wir": "wollen",
+      "ihr": "wollt",
+      "sie/Sie": "wollen"
+     },
+     "given": [
+      "wir"
+     ],
+     "rule": "wollen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Was ___ du in den Ferien machen?",
+     "options": [
+      "will",
+      "willst",
+      "wollt"
+     ],
+     "answer": 1,
+     "rule": "wollen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich will — это …",
+     "options": [
+      "я буду",
+      "я хочу",
+      "я могу"
+     ],
+     "answer": 1,
+     "rule": "wollen",
+     "explain": "Не путать с английским will: ich will = я хочу."
+    },
+    {
+     "type": "fill",
+     "text": "Lili und Tim ___ im Park Fußball spielen.",
+     "hint": "wollen",
+     "answers": [
+      "wollen"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Er ___ nicht früh aufstehen.",
+     "hint": "wollen",
+     "answers": [
+      "will"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Мы хотим на каникулах встречаться с друзьями.",
+     "answer": [
+      "Wir",
+      "wollen",
+      "in den Ferien",
+      "Freunde",
+      "treffen."
+     ],
+     "verbIndex": 1,
+     "rule": "satzklammer"
+    },
+    {
+     "type": "order",
+     "ru": "Ты можешь мне помочь?",
+     "answer": [
+      "Kannst",
+      "du",
+      "mir",
+      "helfen?"
+     ],
+     "verbIndex": 0
+    },
+    {
+     "type": "listen_choice",
+     "text": "In den Ferien will ich Freunde treffen. Ich will nicht früh aufstehen!",
+     "question": "Чего человек НЕ хочет?",
+     "options": [
+      "встречаться с друзьями",
+      "рано вставать",
+      "отдыхать"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "article",
+     "words": [
+      "weiterbildung",
+      "ferien",
+      "park",
+      "klavier",
+      "auto"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Ich will Deutsch richtig gut lernen.",
+     "ru": "Я хочу по-настоящему хорошо выучить немецкий."
+    },
+    {
+     "type": "translate",
+     "ru": "Что ты хочешь делать на выходных?",
+     "accept": [
+      "Was willst du am Wochenende machen?"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Am Wochenende wollen wir in den Park gehen.",
+     "ru": "На выходных мы хотим пойти в парк."
+    },
+    {
+     "type": "dictation",
+     "text": "Ich will das lernen!",
+     "accept": [
+      "Ich will das lernen"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "В кафе вежливее сказать:",
+     "options": [
+      "Ich will einen Kaffee.",
+      "Ich möchte einen Kaffee."
+     ],
+     "answer": 1,
+     "rule": "wollen"
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Планы на каникулы",
+    "turns": [
+     {
+      "bot": "Was willst du in den Ferien machen?",
+      "ru": "Что ты хочешь делать на каникулах?",
+      "replies": [
+       {
+        "de": "Ich will viel lesen und schwimmen.",
+        "ok": true
+       },
+       {
+        "de": "Ich will lese viel.",
+        "ok": false,
+        "feedback": "После will — инфинитив в конце: Ich will viel lesen."
+       }
+      ],
+      "keywords": [
+       [
+        "will",
+        "lesen",
+        "schwimmen",
+        "wandern",
+        "lernen",
+        "treffen",
+        "fahren"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was willst du nicht machen?",
+      "ru": "А чего ты делать не хочешь?",
+      "replies": [
+       {
+        "de": "Ich will nicht früh aufstehen!",
+        "ok": true
+       },
+       {
+        "de": "Ich will nicht arbeiten.",
+        "ok": true
+       },
+       {
+        "de": "Ich nicht will arbeiten.",
+        "ok": false,
+        "feedback": "will на 2-м месте: Ich will nicht arbeiten."
+       }
+      ],
+      "keywords": [
+       [
+        "nicht",
+        "will",
+        "aufstehen",
+        "arbeiten"
+       ]
+      ]
+     },
+     {
+      "bot": "Willst du auch Deutsch lernen?",
+      "ru": "А немецкий учить хочешь?",
+      "replies": [
+       {
+        "de": "Ja, natürlich! Jeden Tag ein bisschen.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich will Deutsch lerne.",
+        "ok": false,
+        "feedback": "Инфинитив: lernen."
+       }
+      ],
+      "keywords": [
+       [
+        "ja",
+        "natürlich",
+        "lernen",
+        "jeden",
+        "deutsch"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07-l3",
+   "title": "Das hat richtig Spaß gemacht.",
+   "titleRu": "Было по-настоящему весело",
+   "goal": "Рассказать о прошлом: haben + ge…t.",
+   "textbook": {
+    "part": "C",
+    "pages": "86",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии с прошедшим временем",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "partizip",
+   "rules": [
+    "perfekt-haben"
+   ],
+   "words": [
+    "perfekt-haben",
+    "gestern",
+    "spass-gemacht",
+    "ueben",
+    "perfekt"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "machen",
+       "gemacht"
+      ],
+      [
+       "lernen",
+       "gelernt"
+      ],
+      [
+       "kaufen",
+       "gekauft"
+      ],
+      [
+       "spielen",
+       "gespielt"
+      ],
+      [
+       "arbeiten",
+       "gearbeitet"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Причастие от kochen:",
+     "options": [
+      "gekocht",
+      "gekochen",
+      "kochte"
+     ],
+     "answer": 0,
+     "rule": "perfekt-haben"
+    },
+    {
+     "type": "choice",
+     "prompt": "Причастие от fotografieren:",
+     "options": [
+      "gefotografiert",
+      "fotografiert",
+      "fotografieren"
+     ],
+     "answer": 1,
+     "rule": "perfekt-haben",
+     "explain": "Глаголы на -ieren — без ge-."
+    },
+    {
+     "type": "choice",
+     "prompt": "Причастие от einkaufen:",
+     "options": [
+      "geeinkauft",
+      "eingekauft",
+      "einkauft"
+     ],
+     "answer": 1,
+     "rule": "perfekt-haben"
+    },
+    {
+     "type": "fill",
+     "text": "Ich habe gestern Deutsch ___. (lernen)",
+     "hint": "Partizip",
+     "answers": [
+      "gelernt"
+     ],
+     "rule": "perfekt-haben"
+    },
+    {
+     "type": "fill",
+     "text": "Was ___ du gestern gemacht?",
+     "hint": "haben",
+     "answers": [
+      "hast"
+     ]
+    },
+    {
+     "type": "fill",
+     "text": "Wir haben am Abend ___. (arbeiten)",
+     "hint": "Partizip",
+     "answers": [
+      "gearbeitet"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Что ты делал вчера?",
+     "answer": [
+      "Was",
+      "hast",
+      "du",
+      "gestern",
+      "gemacht?"
+     ],
+     "verbIndex": 1,
+     "rule": "satzklammer"
+    },
+    {
+     "type": "order",
+     "ru": "Мы вчера играли в футбол.",
+     "answer": [
+      "Wir",
+      "haben",
+      "gestern",
+      "Fußball",
+      "gespielt."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Gestern habe ich gekocht und am Abend habe ich Gitarre geübt.",
+     "question": "Что было вечером?",
+     "options": [
+      "готовка",
+      "гитара",
+      "покупки"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Das hat richtig Spaß gemacht!",
+     "ru": "Было по-настоящему весело!"
+    },
+    {
+     "type": "translate",
+     "ru": "Я вчера купил торт.",
+     "accept": [
+      "Ich habe gestern einen Kuchen gekauft.",
+      "Ich habe gestern Kuchen gekauft.",
+      "Gestern habe ich einen Kuchen gekauft."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Am Samstag haben wir gegrillt.",
+     "ru": "В субботу мы жарили на гриле."
+    },
+    {
+     "type": "dictation",
+     "text": "Was hast du gemacht?",
+     "accept": [
+      "Was hast du gemacht"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Как прошли выходные?",
+    "turns": [
+     {
+      "bot": "Hallo! Was hast du am Samstag gemacht?",
+      "ru": "Привет! Что ты делал в субботу?",
+      "replies": [
+       {
+        "de": "Ich habe eingekauft und gekocht.",
+        "ok": true
+       },
+       {
+        "de": "Ich habe einkaufen und kochen.",
+        "ok": false,
+        "feedback": "После habe нужно причастие: eingekauft, gekocht."
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "gekocht",
+        "eingekauft",
+        "gemacht",
+        "gespielt",
+        "gearbeitet",
+        "gelernt"
+       ]
+      ]
+     },
+     {
+      "bot": "Und am Sonntag?",
+      "ru": "А в воскресенье?",
+      "replies": [
+       {
+        "de": "Am Sonntag habe ich Fußball gespielt.",
+        "ok": true
+       },
+       {
+        "de": "Am Sonntag ich habe Fußball gespielt.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Am Sonntag habe ich …"
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "gespielt",
+        "gearbeitet",
+        "gelernt",
+        "gemacht"
+       ]
+      ]
+     },
+     {
+      "bot": "Super! Hat es Spaß gemacht?",
+      "ru": "Супер! Было весело?",
+      "replies": [
+       {
+        "de": "Ja, das hat richtig Spaß gemacht!",
+        "ok": true
+       },
+       {
+        "de": "Ja, das hat Spaß gemachen.",
+        "ok": false,
+        "feedback": "Причастие от machen — gemacht."
+       }
+      ],
+      "keywords": [
+       [
+        "spaß",
+        "gemacht",
+        "ja",
+        "nein"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07-l4",
+   "title": "Was hast du gestern gemacht?",
+   "titleRu": "Что ты делал вчера?",
+   "goal": "Неправильные причастия: gegessen, getroffen, gesehen…",
+   "textbook": {
+    "part": "C",
+    "pages": "86–87",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии с прошедшим временем",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "partizip",
+   "rules": [
+    "partizip-en",
+    "perfekt-haben"
+   ],
+   "words": [
+    "partizip-en",
+    "partizip-trenn",
+    "zuerst"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "essen",
+       "gegessen"
+      ],
+      [
+       "trinken",
+       "getrunken"
+      ],
+      [
+       "schlafen",
+       "geschlafen"
+      ],
+      [
+       "treffen",
+       "getroffen"
+      ],
+      [
+       "lesen",
+       "gelesen"
+      ],
+      [
+       "sehen",
+       "gesehen"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Причастие от schreiben:",
+     "options": [
+      "geschreibt",
+      "geschrieben",
+      "geschriebt"
+     ],
+     "answer": 1,
+     "rule": "partizip-en"
+    },
+    {
+     "type": "choice",
+     "prompt": "Причастие от fernsehen:",
+     "options": [
+      "gefernsehen",
+      "ferngesehen",
+      "ferngesieht"
+     ],
+     "answer": 1,
+     "rule": "partizip-en"
+    },
+    {
+     "type": "fill",
+     "text": "Ich habe meine Mutter ___. (anrufen)",
+     "hint": "Partizip",
+     "answers": [
+      "angerufen"
+     ],
+     "rule": "partizip-en"
+    },
+    {
+     "type": "fill",
+     "text": "Wir haben Pizza ___. (essen)",
+     "hint": "Partizip",
+     "answers": [
+      "gegessen"
+     ],
+     "rule": "partizip-en"
+    },
+    {
+     "type": "fill",
+     "text": "Hast du gut ___? (schlafen)",
+     "hint": "Partizip",
+     "answers": [
+      "geschlafen"
+     ]
+    },
+    {
+     "type": "order",
+     "ru": "Вчера я встретил Анну.",
+     "answer": [
+      "Gestern",
+      "habe",
+      "ich",
+      "Anna",
+      "getroffen."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Сначала мы завтракали, потом читали газету.",
+     "answer": [
+      "Zuerst",
+      "haben",
+      "wir",
+      "gefrühstückt,",
+      "dann",
+      "haben",
+      "wir",
+      "Zeitung",
+      "gelesen."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Am Abend habe ich ferngesehen und dann habe ich ein Buch gelesen.",
+     "question": "Что было после телевизора?",
+     "options": [
+      "книга",
+      "звонок",
+      "ужин"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "reading",
+     "title": "Ein Tag von Walter",
+     "lines": [
+      "Um acht Uhr hat Walter gefrühstückt.",
+      "Am Vormittag hat er eine E-Mail geschrieben und Anna angerufen.",
+      "Am Mittag hat er mit Eva im Restaurant gegessen.",
+      "Am Nachmittag hat er geschlafen.",
+      "Am Abend hat er im Park Freunde getroffen. Das hat Spaß gemacht!"
+     ],
+     "questions": [
+      {
+       "q": "Что Вальтер делал после обеда?",
+       "options": [
+        "спал",
+        "работал",
+        "читал"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "С кем он обедал?",
+       "options": [
+        "с друзьями",
+        "с Евой",
+        "один"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Gestern habe ich einen Film gesehen.",
+     "ru": "Вчера я посмотрел фильм."
+    },
+    {
+     "type": "translate",
+     "ru": "Мы пили кофе и говорили по-немецки.",
+     "accept": [
+      "Wir haben Kaffee getrunken und Deutsch gesprochen."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Hast du gut geschlafen?",
+     "ru": "Ты хорошо спал?"
+    },
+    {
+     "type": "dictation",
+     "text": "Ich habe ein Buch gelesen.",
+     "accept": [
+      "Ich habe ein Buch gelesen"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Утро понедельника",
+    "turns": [
+     {
+      "bot": "Guten Morgen! Hast du gut geschlafen?",
+      "ru": "Доброе утро! Хорошо спал?",
+      "replies": [
+       {
+        "de": "Ja, danke. Ich habe sehr gut geschlafen.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe gut geschlaft.",
+        "ok": false,
+        "feedback": "schlafen → geschlafen."
+       }
+      ],
+      "keywords": [
+       [
+        "geschlafen",
+        "ja",
+        "nein",
+        "gut"
+       ]
+      ]
+     },
+     {
+      "bot": "Was hast du gestern gemacht?",
+      "ru": "Что ты делал вчера?",
+      "replies": [
+       {
+        "de": "Ich habe Freunde getroffen.",
+        "ok": true
+       },
+       {
+        "de": "Ich habe ferngesehen und gelesen.",
+        "ok": true
+       },
+       {
+        "de": "Ich habe Freunde getreffen.",
+        "ok": false,
+        "feedback": "treffen → getroffen."
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "getroffen",
+        "gesehen",
+        "gelesen",
+        "gegessen",
+        "ferngesehen",
+        "gekocht"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was habt ihr gegessen?",
+      "ru": "А что вы ели?",
+      "replies": [
+       {
+        "de": "Wir haben Pizza gegessen.",
+        "ok": true
+       },
+       {
+        "de": "Wir haben Pizza geesst.",
+        "ok": false,
+        "feedback": "essen → gegessen."
+       }
+      ],
+      "keywords": [
+       [
+        "gegessen",
+        "pizza",
+        "suppe",
+        "salat",
+        "haben"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07-l5",
+   "title": "Ich bin in die Stadt gegangen.",
+   "titleRu": "Я ходил в город",
+   "goal": "Perfekt с sein и вопрос об опыте: Bist du schon mal …?",
+   "textbook": {
+    "part": "D",
+    "pages": "88",
+    "tracks": [
+     "2.53",
+     "2.54"
+    ]
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: серии о поездках и прошлом",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "partizip",
+   "rules": [
+    "perfekt-sein"
+   ],
+   "words": [
+    "perfekt-sein",
+    "schon-mal",
+    "noch-nie",
+    "nach-hause",
+    "stadt-in-die",
+    "kilometer",
+    "bus"
+   ],
+   "exercises": [
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "gehen",
+       "ist gegangen"
+      ],
+      [
+       "fahren",
+       "ist gefahren"
+      ],
+      [
+       "kommen",
+       "ist gekommen"
+      ],
+      [
+       "aufstehen",
+       "ist aufgestanden"
+      ],
+      [
+       "schwimmen",
+       "ist geschwommen"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich ___ in die Stadt gegangen.",
+     "options": [
+      "habe",
+      "bin"
+     ],
+     "answer": 1,
+     "rule": "perfekt-sein",
+     "explain": "gehen — движение, поэтому sein."
+    },
+    {
+     "type": "choice",
+     "prompt": "Ich ___ Pizza gegessen.",
+     "options": [
+      "habe",
+      "bin"
+     ],
+     "answer": 0,
+     "rule": "perfekt-sein",
+     "explain": "essen — не движение, haben."
+    },
+    {
+     "type": "choice",
+     "prompt": "Er ___ um sechs aufgestanden.",
+     "options": [
+      "hat",
+      "ist"
+     ],
+     "answer": 1,
+     "rule": "perfekt-sein"
+    },
+    {
+     "type": "fill",
+     "text": "Wir ___ nach Hause gekommen.",
+     "hint": "haben / sein",
+     "answers": [
+      "sind"
+     ],
+     "rule": "perfekt-sein"
+    },
+    {
+     "type": "fill",
+     "text": "___ du schon mal Ski gefahren?",
+     "hint": "haben / sein",
+     "answers": [
+      "Bist"
+     ],
+     "rule": "perfekt-sein"
+    },
+    {
+     "type": "order",
+     "ru": "Ты когда-нибудь был в Италии? (ездил)",
+     "answer": [
+      "Bist",
+      "du",
+      "schon mal",
+      "nach Italien",
+      "gefahren?"
+     ],
+     "verbIndex": 0
+    },
+    {
+     "type": "order",
+     "ru": "Нет, ещё ни разу.",
+     "answer": [
+      "Nein,",
+      "noch nie."
+     ]
+    },
+    {
+     "type": "listen_choice",
+     "text": "Am Nachmittag bin ich nach Hause gekommen und am Abend bin ich noch in den Park gefahren.",
+     "question": "Куда человек поехал вечером?",
+     "options": [
+      "домой",
+      "в парк",
+      "в город"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "text": "Ich bin heute in die Stadt gegangen.",
+     "ru": "Сегодня я ходил в город."
+    },
+    {
+     "type": "translate",
+     "ru": "Ты когда-нибудь проезжал 100 километров на велосипеде?",
+     "accept": [
+      "Bist du schon mal hundert Kilometer Fahrrad gefahren?",
+      "Bist du schon mal 100 Kilometer Fahrrad gefahren?",
+      "Bist du schon einmal hundert Kilometer Fahrrad gefahren?"
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Nein, noch nie! Und du?",
+     "ru": "Нет, ни разу! А ты?"
+    },
+    {
+     "type": "dictation",
+     "text": "Er ist nach Hause gekommen.",
+     "accept": [
+      "Er ist nach Hause gekommen"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Bist du schon mal nach Wien gefahren?",
+     "audio": true,
+     "options": [
+      "Ja, schon einmal.",
+      "Ja, ich bin Wien.",
+      "Nein, ich habe nie."
+     ],
+     "answer": 0
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Игра «Ты когда-нибудь…?»",
+    "turns": [
+     {
+      "bot": "Bist du schon mal Ski gefahren?",
+      "ru": "Ты когда-нибудь катался на лыжах?",
+      "replies": [
+       {
+        "de": "Ja, schon einmal.",
+        "ok": true
+       },
+       {
+        "de": "Nein, noch nie.",
+        "ok": true
+       },
+       {
+        "de": "Ja, ich habe Ski gefahren.",
+        "ok": false,
+        "feedback": "fahren — движение: ich bin gefahren."
+       }
+      ],
+      "keywords": [
+       [
+        "ja",
+        "nein",
+        "nie",
+        "schon",
+        "einmal"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was hast du heute gemacht?",
+      "ru": "А что ты делал сегодня?",
+      "replies": [
+       {
+        "de": "Ich bin in die Stadt gegangen.",
+        "ok": true
+       },
+       {
+        "de": "Ich habe in die Stadt gegangen.",
+        "ok": false,
+        "feedback": "gehen → ich bin gegangen."
+       }
+      ],
+      "keywords": [
+       [
+        "bin",
+        "gegangen",
+        "gefahren",
+        "habe",
+        "gemacht",
+        "gearbeitet"
+       ]
+      ]
+     },
+     {
+      "bot": "Und wann bist du nach Hause gekommen?",
+      "ru": "А когда ты пришёл домой?",
+      "replies": [
+       {
+        "de": "Ich bin um sechs nach Hause gekommen.",
+        "ok": true
+       },
+       {
+        "de": "Ich bin um sechs nach Hause gekommt.",
+        "ok": false,
+        "feedback": "kommen → gekommen."
+       }
+      ],
+      "keywords": [
+       [
+        "gekommen",
+        "um",
+        "uhr",
+        "sechs",
+        "sieben",
+        "acht",
+        "fünf"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch07-l6",
+   "title": "Eine Sprache lernen",
+   "titleRu": "Как учить язык + повторение",
+   "goal": "Обсудить способы учить язык, повторить модальные глаголы и Perfekt.",
+   "textbook": {
+    "part": "E",
+    "pages": "89",
+    "tracks": []
+   },
+   "nicos": [
+    {
+     "title": "Курс A1: финальные серии для повторения",
+     "url": "https://learngerman.dw.com/ru/nicos-weg/c-45476888"
+    }
+   ],
+   "sound": "rhythmus",
+   "rules": [
+    "koennen",
+    "wollen",
+    "perfekt-haben",
+    "perfekt-sein"
+   ],
+   "words": [
+    "vokabel",
+    "grammatik",
+    "tipp",
+    "fehler",
+    "text",
+    "schwer",
+    "leicht",
+    "verstehen",
+    "stunde",
+    "tandempartner",
+    "kapitel",
+    "ohne",
+    "ueber",
+    "weiter"
+   ],
+   "exercises": [
+    {
+     "type": "article",
+     "words": [
+      "vokabel",
+      "grammatik",
+      "tipp",
+      "fehler",
+      "text",
+      "bus"
+     ]
+    },
+    {
+     "type": "pairs",
+     "pairs": [
+      [
+       "die Vokabeln",
+       "слова"
+      ],
+      [
+       "die Grammatik",
+       "грамматика"
+      ],
+      [
+       "der Tipp",
+       "совет"
+      ],
+      [
+       "der Fehler",
+       "ошибка"
+      ],
+      [
+       "schwer",
+       "трудный"
+      ],
+      [
+       "leicht",
+       "лёгкий"
+      ]
+     ]
+    },
+    {
+     "type": "reading",
+     "title": "Tipps fürs Deutschlernen",
+     "lines": [
+      "Olga: Ich lerne jeden Tag zehn Vokabeln, im Bus oder am Abend.",
+      "Igor: Ich sehe Filme auf Deutsch. Zuerst habe ich nicht viel verstanden, jetzt verstehe ich viel!",
+      "Anna: Fehler sind kein Problem. Ich spreche immer viel Deutsch.",
+      "Max: Ich habe einen Tandempartner. Wir sprechen eine Stunde Deutsch und eine Stunde Russisch."
+     ],
+     "questions": [
+      {
+       "q": "Когда Ольга учит слова?",
+       "options": [
+        "в автобусе или вечером",
+        "только утром",
+        "на работе"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Что делает Игорь?",
+       "options": [
+        "смотрит фильмы на немецком",
+        "читает газету",
+        "поёт"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Что думает Анна об ошибках?",
+       "options": [
+        "это страшно",
+        "это не проблема",
+        "надо молчать"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Deutsch ist schwer, aber ich ___ es lernen!",
+     "options": [
+      "will",
+      "wollen",
+      "willst"
+     ],
+     "answer": 0,
+     "rule": "wollen"
+    },
+    {
+     "type": "choice",
+     "prompt": "Gestern ___ ich zehn Vokabeln gelernt.",
+     "options": [
+      "bin",
+      "habe"
+     ],
+     "answer": 1,
+     "rule": "perfekt-haben"
+    },
+    {
+     "type": "fill",
+     "text": "___ du das verstehen? (können)",
+     "hint": "du …",
+     "answers": [
+      "Kannst"
+     ],
+     "rule": "koennen"
+    },
+    {
+     "type": "fill",
+     "text": "Ich habe den Text nicht ___. (verstehen)",
+     "hint": "Partizip (без ge-!)",
+     "answers": [
+      "verstanden"
+     ],
+     "explain": "У глаголов с безударной приставкой ver- нет ge-: verstanden."
+    },
+    {
+     "type": "order",
+     "ru": "Я каждый день учу десять слов.",
+     "answer": [
+      "Ich",
+      "lerne",
+      "jeden Tag",
+      "zehn",
+      "Vokabeln."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "order",
+     "ru": "Мы хотим говорить по-немецки без ошибок.",
+     "answer": [
+      "Wir",
+      "wollen",
+      "Deutsch",
+      "ohne Fehler",
+      "sprechen."
+     ],
+     "verbIndex": 1
+    },
+    {
+     "type": "listen_choice",
+     "text": "Mein Tipp: Hören Sie jeden Tag Deutsch, zum Beispiel im Bus.",
+     "question": "Какой совет?",
+     "options": [
+      "каждый день слушать немецкий",
+      "учить грамматику",
+      "писать тексты"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "text": "Fehler sind kein Problem!",
+     "ru": "Ошибки — это не проблема!"
+    },
+    {
+     "type": "translate",
+     "ru": "Немецкий трудный, но интересный.",
+     "accept": [
+      "Deutsch ist schwer, aber interessant.",
+      "Deutsch ist schwer aber interessant."
+     ]
+    },
+    {
+     "type": "speak",
+     "text": "Wir lernen jeden Tag zusammen Deutsch.",
+     "ru": "Мы каждый день учим немецкий вместе."
+    },
+    {
+     "type": "dictation",
+     "text": "Ich verstehe das nicht.",
+     "accept": [
+      "Ich verstehe das nicht"
+     ]
+    }
+   ],
+   "dialog": {
+    "type": "dialog",
+    "title": "Итог курса A1.1 с маскотом",
+    "turns": [
+     {
+      "bot": "Du hast jetzt schon sieben Kapitel gelernt! Was kannst du jetzt?",
+      "ru": "Ты уже прошёл семь глав! Что ты теперь умеешь?",
+      "replies": [
+       {
+        "de": "Ich kann über meine Familie und meinen Tag sprechen.",
+        "ok": true
+       },
+       {
+        "de": "Ich kann ein bisschen Deutsch sprechen.",
+        "ok": true
+       },
+       {
+        "de": "Ich kann Deutsch spreche.",
+        "ok": false,
+        "feedback": "После kann — инфинитив: sprechen."
+       }
+      ],
+      "keywords": [
+       [
+        "kann",
+        "sprechen",
+        "deutsch",
+        "verstehen",
+        "lesen"
+       ]
+      ]
+     },
+     {
+      "bot": "Super! Und was hast du heute gelernt?",
+      "ru": "Супер! А что ты выучил сегодня?",
+      "replies": [
+       {
+        "de": "Heute habe ich das Perfekt gelernt.",
+        "ok": true
+       },
+       {
+        "de": "Heute habe ich Vokabeln gelernt.",
+        "ok": true
+       },
+       {
+        "de": "Heute ich habe gelernt.",
+        "ok": false,
+        "feedback": "Глагол на 2-м месте: Heute habe ich … gelernt."
+       }
+      ],
+      "keywords": [
+       [
+        "habe",
+        "gelernt",
+        "perfekt",
+        "vokabeln",
+        "grammatik"
+       ]
+      ]
+     },
+     {
+      "bot": "Und was willst du jetzt machen?",
+      "ru": "А что ты хочешь делать дальше?",
+      "replies": [
+       {
+        "de": "Ich will weiter Deutsch lernen!",
+        "ok": true
+       },
+       {
+        "de": "Ich will jeden Tag Deutsch sprechen.",
+        "ok": true
+       },
+       {
+        "de": "Ich will lerne weiter.",
+        "ok": false,
+        "feedback": "will + инфинитив в конце: Ich will weiter lernen."
+       }
+      ],
+      "keywords": [
+       [
+        "will",
+        "lernen",
+        "sprechen",
+        "weiter",
+        "deutsch"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

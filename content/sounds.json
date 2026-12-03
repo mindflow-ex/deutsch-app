@@ -340,6 +340,54 @@
           "trifft"
         ]
       ]
+    },
+    {
+      "id": "partizip",
+      "title": "Ударение в причастии",
+      "tip": "Приставка ge- в причастии всегда безударная и короткая, почти «гэ»: geMACHT, geLERNT, geGESsen. Ударение — на основе глагола. У отделяемых приставок ударение остаётся на приставке: EINgekauft, FERNgesehen, ANgerufen.",
+      "examples": [
+        "gemacht",
+        "gelernt",
+        "gegessen",
+        "getroffen",
+        "eingekauft",
+        "angerufen"
+      ],
+      "pairs": [
+        [
+          "gemacht",
+          "machen"
+        ],
+        [
+          "gelernt",
+          "lernen"
+        ],
+        [
+          "gekauft",
+          "kaufen"
+        ]
+      ]
+    },
+    {
+      "id": "rhythmus",
+      "title": "Ритм фразы",
+      "tip": "В немецкой фразе ударные слоги звучат примерно через равные промежутки, безударные проговариваются быстрее. Главное ударение — на новом, важном слове, часто в конце: Ich kann gut SCHWIMmen. Ich will Deutsch LERnen. Отстукивайте ритм пальцами: та-ТА-та-та-ТА.",
+      "examples": [
+        "Ich kann gut schwimmen.",
+        "Ich will Deutsch lernen.",
+        "Was hast du gemacht?",
+        "Das hat Spaß gemacht!"
+      ],
+      "pairs": [
+        [
+          "kann",
+          "kannst"
+        ],
+        [
+          "will",
+          "willst"
+        ]
+      ]
     }
   ]
 }
